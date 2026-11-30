@@ -6657,6 +6657,72 @@
         }
       ]
     },
+    "v-01037": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "093c4a6ae9739b8ca6f6eb5dbdeba2abee4ff6780f556d54854656c2d6e38891",
+      "antonyms": [
+        {
+          "meaning": "not liked",
+          "word": "least liked"
+        },
+        {
+          "meaning": "not favored",
+          "word": "disliked"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "favorite color",
+        "favorite song",
+        "favorite book",
+        "favorite place",
+        "favorite hobby"
+      ],
+      "common_mistake_correct": "favorite (US spelling)",
+      "common_mistake_wrong": "favourite",
+      "definition_en": "Someone or something that is liked most above all others.",
+      "example_bn": "চকলেট আইসক্রিম আমার প্রিয় ডেজার্ট।",
+      "example_en": "Chocolate ice cream is my favorite dessert.",
+      "memory_hook": "Favorite starts with “fav‑” like “fav‑orite” – the one you favor most.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "favorite",
+        "ordinary",
+        "unusual",
+        "rare"
+      ],
+      "quiz_question": "Which word describes something you like the most?",
+      "short_meaning_en": "most liked",
+      "synonyms": [
+        {
+          "meaning": "chosen above others",
+          "word": "preferred"
+        },
+        {
+          "meaning": "deeply loved",
+          "word": "beloved"
+        },
+        {
+          "meaning": "held dear",
+          "word": "cherished"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "favor"
+        },
+        {
+          "type": "adverb",
+          "word": "favorably"
+        },
+        {
+          "type": "noun",
+          "word": "favoritism"
+        }
+      ]
+    },
     "v-01038": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "d7295557a3c450f834f7939665861b3a3b4ab71fabc4eb73067df81def4ea510",
@@ -9824,6 +9890,72 @@
         }
       ]
     },
+    "v-01472": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "3b93bcb39253414d6c00e75359a5cda09687bf619d1398d818271680524275e4",
+      "antonyms": [
+        {
+          "meaning": "someone who is killed",
+          "word": "victim"
+        },
+        {
+          "meaning": "one who saves",
+          "word": "savior"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "serial killer",
+        "cold-blooded killer",
+        "professional killer",
+        "killer instinct",
+        "killer whale"
+      ],
+      "common_mistake_correct": "killer",
+      "common_mistake_wrong": "kiler",
+      "definition_en": "A person who kills another person.",
+      "example_bn": "পুলিশ গভীর তদন্তের পরে হত্যাকারীকে গ্রেফতার করেছে।",
+      "example_en": "The police arrested the killer after a thorough investigation.",
+      "memory_hook": "Think of “kill‑er” – the one who does the killing.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "killer",
+        "driver",
+        "baker",
+        "teacher"
+      ],
+      "quiz_question": "Which term describes a person who commits murder?",
+      "short_meaning_en": "homicidal person",
+      "synonyms": [
+        {
+          "meaning": "someone who commits murder",
+          "word": "murderer"
+        },
+        {
+          "meaning": "a person who kills deliberately",
+          "word": "assassin"
+        },
+        {
+          "meaning": "one who kills",
+          "word": "slayer"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "kill"
+        },
+        {
+          "type": "noun",
+          "word": "killing"
+        },
+        {
+          "type": "adjective",
+          "word": "killable"
+        }
+      ]
+    },
     "v-01473": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "39a5218f45acba9e62f63f167777483303a50bf89963e935d7d2be2caed0595d",
@@ -11324,6 +11456,72 @@
         }
       ]
     },
+    "v-01646": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "a5213414568109e60f7b3f65123ce199bbe187e3777d1be71ac32b3978f77419",
+      "antonyms": [
+        {
+          "meaning": "loss of memory",
+          "word": "amnesia"
+        },
+        {
+          "meaning": "tendency to forget",
+          "word": "forgetfulness"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "long-term memory",
+        "photographic memory",
+        "memory loss",
+        "memory lane",
+        "memory bank"
+      ],
+      "common_mistake_correct": "memory",
+      "common_mistake_wrong": "memorie",
+      "definition_en": "The ability to store and recall past experiences and information.",
+      "example_bn": "তার তারিখ ও নামের স্মৃতিশক্তি চমৎকার।",
+      "example_en": "She has an excellent memory for dates and names.",
+      "memory_hook": "Think of a \"mem‑o\" note you keep to remember things.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "memory",
+        "manner",
+        "measure",
+        "motive"
+      ],
+      "quiz_question": "Which word means the ability to recall past events?",
+      "short_meaning_en": "recall ability",
+      "synonyms": [
+        {
+          "meaning": "the act of remembering",
+          "word": "recollection"
+        },
+        {
+          "meaning": "the process of recalling",
+          "word": "remembrance"
+        },
+        {
+          "meaning": "the ability to keep information",
+          "word": "retention"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "memorial"
+        },
+        {
+          "type": "verb",
+          "word": "memorialize"
+        },
+        {
+          "type": "adjective",
+          "word": "memorable"
+        }
+      ]
+    },
     "v-01659": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "5407b3ab85d5cf82d7bb7e4b90b443ee1e0ab9fa888e340e7bf4077c09f18494",
@@ -12152,6 +12350,72 @@
         {
           "type": "noun",
           "word": "notion"
+        }
+      ]
+    },
+    "v-01792": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "0fcf437335df7c51fd72a2f79027c464a0e83514418874f0feadd952575e14f9",
+      "antonyms": [
+        {
+          "meaning": "to pay no attention",
+          "word": "ignore"
+        },
+        {
+          "meaning": "to miss noticing",
+          "word": "overlook"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "observe a rule",
+        "observe the sky",
+        "observe carefully",
+        "observe changes",
+        "observe behavior"
+      ],
+      "common_mistake_correct": "observe",
+      "common_mistake_wrong": "obseve",
+      "definition_en": "To watch something carefully in order to gain information.",
+      "example_bn": "বিজ্ঞানীরা কীটের আচরণ পর্যবেক্ষণ করে কীভাবে তারা যোগাযোগ করে তা জানার জন্য।",
+      "example_en": "Scientists observe the behavior of ants to learn how they communicate.",
+      "memory_hook": "Observe = “ob‑serve” – you see something and then “serve” the info to yourself.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "to ignore it",
+        "to watch it carefully",
+        "to destroy it",
+        "to forget it"
+      ],
+      "quiz_question": "What does it mean to observe something?",
+      "short_meaning_en": "watch closely",
+      "synonyms": [
+        {
+          "meaning": "to look at attentively",
+          "word": "watch"
+        },
+        {
+          "meaning": "to keep under observation",
+          "word": "monitor"
+        },
+        {
+          "meaning": "to examine closely",
+          "word": "scrutinize"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "observation"
+        },
+        {
+          "type": "adjective",
+          "word": "observant"
+        },
+        {
+          "type": "noun",
+          "word": "observer"
         }
       ]
     },
@@ -20795,6 +21059,59 @@
         }
       ]
     },
+    "v-03921": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "2e1b6d13ff5274041198981f7556e85ecd0c97b6c20e781e44c6ebb8d544b31c",
+      "antonyms": [],
+      "cefr": "B2",
+      "collocations": [
+        "minar of the mosque",
+        "tall minar",
+        "historic minar",
+        "minar silhouette",
+        "minar height"
+      ],
+      "common_mistake_correct": "",
+      "common_mistake_wrong": "",
+      "definition_en": "A tall, slender tower, often part of a mosque or a monument.",
+      "example_bn": "মসজিদের মিনারটি শহরের অন্য পাশে থেকেও দেখা যেত।",
+      "example_en": "The minar of the mosque could be seen from across the city.",
+      "memory_hook": "Minar sounds like “minor” but is a major tower.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "a short bench",
+        "a tall tower",
+        "a type of food",
+        "a musical instrument"
+      ],
+      "quiz_question": "What does the word \"minar\" refer to?",
+      "short_meaning_en": "tall tower",
+      "synonyms": [
+        {
+          "meaning": "a high structure",
+          "word": "tower"
+        },
+        {
+          "meaning": "a tapering pointed top",
+          "word": "spire"
+        },
+        {
+          "meaning": "a tall, pointed structure",
+          "word": "steeple"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "minaret"
+        },
+        {
+          "type": "adjective",
+          "word": "minareted"
+        }
+      ]
+    },
     "v-03923": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "bf617c549adc7686bdf685953621033359f981f8d7156e1a373d3340492cb33d",
@@ -22422,6 +22739,14 @@
       "source_fingerprint": "c6202a64643a295cbe14b25941a031a08f690ccee5f507202b14e96226dfec1f",
       "status": "valid"
     },
+    "v-01037": {
+      "audited_at": "2026-11-30T11:09:00.481804+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "প্রিয়, সমাদৃত",
+      "reason": "The Bangla meaning accurately reflects the adjective sense of 'favorite'.",
+      "source_fingerprint": "093c4a6ae9739b8ca6f6eb5dbdeba2abee4ff6780f556d54854656c2d6e38891",
+      "status": "valid"
+    },
     "v-01038": {
       "audited_at": "2026-09-27T07:39:03.577521+00:00",
       "confidence": 0.99,
@@ -22822,6 +23147,14 @@
       "source_fingerprint": "5d0a388889b7642ad8491c51807686d481af207b2ba815e0395b87b646d71b0c",
       "status": "valid"
     },
+    "v-01472": {
+      "audited_at": "2026-11-30T11:09:00.481753+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "হত্যাকারী, ঘাতক",
+      "reason": "The Bangla meaning correctly captures the noun sense of 'killer'.",
+      "source_fingerprint": "3b93bcb39253414d6c00e75359a5cda09687bf619d1398d818271680524275e4",
+      "status": "valid"
+    },
     "v-01473": {
       "audited_at": "2026-10-09T08:32:28.223146+00:00",
       "confidence": 0.99,
@@ -23006,6 +23339,14 @@
       "source_fingerprint": "16ca9245bd4dfc3abd7e7dbc2aff70d76014cce0968908fce811662bfcf54895",
       "status": "valid"
     },
+    "v-01646": {
+      "audited_at": "2026-11-30T11:09:00.481675+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "স্মৃতিশক্তি, স্মরণকাল",
+      "reason": "The supplied Bangla meaning accurately reflects the common senses of the English word 'memory'.",
+      "source_fingerprint": "a5213414568109e60f7b3f65123ce199bbe187e3777d1be71ac32b3978f77419",
+      "status": "valid"
+    },
     "v-01659": {
       "audited_at": "2026-10-05T08:26:36.600075+00:00",
       "confidence": 0.99,
@@ -23108,6 +23449,14 @@
       "meaning_bn": "না • নয়",
       "reason": "The source meaning 'এই নয় যে' is not a proper Bangla translation of the negation particle 'not'. The appropriate Bangla equivalents are 'না' or 'নয়'.",
       "source_fingerprint": "427683e2f0a5738742d6b7af3ced5b7c72b5911bac4f1650749ef8ffbbd44531",
+      "status": "corrected"
+    },
+    "v-01792": {
+      "audited_at": "2026-11-30T11:09:00.481782+00:00",
+      "confidence": 0.96,
+      "meaning_bn": "পর্যবেক্ষণ করা, লক্ষ্য করা",
+      "reason": "The supplied meaning mixes noun and unrelated sense ('মন্তব্য'); the verb 'observe' should be rendered as 'পর্যবেক্ষণ করা, লক্ষ্য করা'.",
+      "source_fingerprint": "021c4231be7808d72e78eeeb832016585d8d0272d4308bfe94a731eb5a226c2c",
       "status": "corrected"
     },
     "v-01802": {
@@ -24198,6 +24547,14 @@
       "source_fingerprint": "cfa9fbbf86c66557feac333698d21b613b0852defaa471e9fe4c60cf29c96eb5",
       "status": "corrected"
     },
+    "v-03921": {
+      "audited_at": "2026-11-30T11:09:00.481729+00:00",
+      "confidence": 0.97,
+      "meaning_bn": "মিনার, মিনারেট (উচ্চ টাওয়ার)",
+      "reason": "The source provides only a transliteration without a proper meaning; the correct Bangla meaning for 'Minar' is a tower or minaret.",
+      "source_fingerprint": "09222be4973be89373ca3953694bbc70847d5f03ee35b58336c30c2284972a80",
+      "status": "corrected"
+    },
     "v-03923": {
       "audited_at": "2026-11-01T08:46:46.907491+00:00",
       "confidence": 0.98,
@@ -25012,6 +25369,12 @@
       "photo_file_id": "AgACAgUAAxUHav7Hx4AAAYgAAd9dWrLcWaOwQ1MTcQAC0BRrG4Sj-FeZNUUNOI_AKgEAAwIAA3MAAz0E",
       "version": "1.2.5"
     },
+    "v-01037": {
+      "audio_file_id": "CQACAgUAAxUHaw1ZWyAxw4GDK0xApHBK2grwWKMAAoQmAALYemhUXdQy3xng17Y9BA",
+      "cached_at": "2026-11-30T11:09:16.342692+00:00",
+      "photo_file_id": "AgACAgUAAxUHaw1ZW3cAAd9z4J-q3rTtrZlnK_SYAAJxE2sb2HpoVP_YejomoyvQAQADAgADcwADPQQ",
+      "version": "1.2.5"
+    },
     "v-01038": {
       "audio_file_id": "CQACAgUAAxUHarjII82LdTlNLUW5xOK02ebQpkIAAsYiAAKcC8lVQDkstueo8wU9BA",
       "cached_at": "2026-09-27T07:39:16.190151+00:00",
@@ -25335,6 +25698,12 @@
       "photo_file_id": "AgACAgUAAxUHar9kU4hstccmYjzJ6o17MkWgLQkAAtYRaxuXRvhVmig1-m-jU_kBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-01472": {
+      "audio_file_id": "CQACAgUAAxUHaw1ZVpdOJGslHqB670q5IReMz-YAAoImAALYemhU6fNV5xbsEwE9BA",
+      "cached_at": "2026-11-30T11:09:10.688042+00:00",
+      "photo_file_id": "AgACAgUAAxUHaw1ZVrngYauSNBTswHf5KqAssuMAAm4TaxvYemhUGQJqF_I-rLoBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-01473": {
       "audio_file_id": "CQACAgUAAxUHasimpoLZBUKXbQYcoNxU3pPWtKkAApYmAALvcUlWKxomzCv-ais9BA",
       "cached_at": "2026-10-09T08:32:39.639310+00:00",
@@ -25483,6 +25852,12 @@
       "cached_at": "2026-09-25T11:21:30.767200+00:00",
       "photo_file_id": "AgACAgUAAxUHarZZOminK8xgIQRjk8VYUThGqAQAAl0RaxvpIbFV3-JfJte5vbEBAAMCAANzAAM9BA"
     },
+    "v-01646": {
+      "audio_file_id": "CQACAgUAAxUHaw1ZT-jUuzoLKPtwltvBza-HJcsAAoAmAALYemhUlOxyHH5xceg9BA",
+      "cached_at": "2026-11-30T11:09:04.563447+00:00",
+      "photo_file_id": "AgACAgUAAxUHaw1ZUG1TSS7Tk45lj7CZLKOW4qoAAmwTaxvYemhUmk-fHDWgEyEBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-01659": {
       "audio_file_id": "CQACAgUAAxUHasNfP9tFfFt5Aw1isjs6b-vULmAAAhshAAJCJRhWIt4u3yPJrb09BA",
       "cached_at": "2026-10-05T08:26:40.389064+00:00",
@@ -25570,6 +25945,12 @@
       "audio_file_id": "CQACAgUAAxUHav7HwbSuUNVAo_5XrFVnmR2Z9ZYAAsAlAAKEo_hXObIoIJSpXFM9BA",
       "cached_at": "2026-11-19T09:56:17.725920+00:00",
       "photo_file_id": "AgACAgUAAxUHav7HwRlTy_WydTV4uN63rjQB1NYAAs4UaxuEo_hXX2W2-R-ssTYBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01792": {
+      "audio_file_id": "CQACAgUAAxUHaw1ZWA1JXsg1Y_8PvD5DNfNtN7wAAoMmAALYemhUB-Xw0TIGY7c9BA",
+      "cached_at": "2026-11-30T11:09:13.279130+00:00",
+      "photo_file_id": "AgACAgUAAxUHaw1ZWB3RbdC81FmnZkLFQS3v7NAAAnATaxvYemhUQ7qUlNt2HyQBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01802": {
@@ -26471,6 +26852,12 @@
       "photo_file_id": "AgACAgUAAxUHat2tcmxqs4BRfAjGcpC2xN49DGgAAgYRaxv30ehWMWZ5fB23KBsBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-03921": {
+      "audio_file_id": "CQACAgUAAxUHaw1ZUwpjBPaHWNjg0j6moSiVa6YAAoEmAALYemhUjG0VGqGR3CA9BA",
+      "cached_at": "2026-11-30T11:09:07.997626+00:00",
+      "photo_file_id": "AgACAgUAAxUHaw1ZU66iF7-PJHopyAusKr9cV0wAAm0TaxvYemhUtGTb9gLN42QBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-03923": {
       "audio_file_id": "CQACAgUAAxUHaub8gYRWyiAqLWabE3yIHrCamjIAAhYlAAKd3zlXd1Yc_RQc9ak9BA",
       "cached_at": "2026-11-01T08:46:57.913384+00:00",
@@ -27266,6 +27653,12 @@
       "last_message_id": 351,
       "published_at": "2026-11-19T09:56:23.546753+00:00"
     },
+    "v-01037": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 407,
+      "published_at": "2026-11-30T11:09:16.342719+00:00"
+    },
     "v-01038": {
       "count": 1,
       "last_cycle": 1,
@@ -27594,6 +27987,12 @@
       "last_message_id": 117,
       "published_at": "2026-10-02T07:59:16.358333+00:00"
     },
+    "v-01472": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 405,
+      "published_at": "2026-11-30T11:09:10.688067+00:00"
+    },
     "v-01473": {
       "count": 1,
       "last_cycle": 1,
@@ -27746,6 +28145,12 @@
       "published_at": "2026-09-25T11:21:30.767226+00:00",
       "quiz_message_id": 15
     },
+    "v-01646": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 403,
+      "published_at": "2026-11-30T11:09:04.563474+00:00"
+    },
     "v-01659": {
       "count": 1,
       "last_cycle": 1,
@@ -27837,6 +28242,12 @@
       "last_cycle": 1,
       "last_message_id": 349,
       "published_at": "2026-11-19T09:56:17.725949+00:00"
+    },
+    "v-01792": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 406,
+      "published_at": "2026-11-30T11:09:13.279155+00:00"
     },
     "v-01802": {
       "count": 1,
@@ -28745,6 +29156,12 @@
       "last_message_id": 226,
       "published_at": "2026-10-25T07:19:14.917475+00:00"
     },
+    "v-03921": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 404,
+      "published_at": "2026-11-30T11:09:07.997656+00:00"
+    },
     "v-03923": {
       "count": 1,
       "last_cycle": 1,
@@ -28850,11 +29267,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-01646",
-    "v-03921",
-    "v-01472",
-    "v-01792",
-    "v-01037",
     "v-02977",
     "v-02798",
     "v-02890",
@@ -31980,41 +32392,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261031T080201Z-fd97e2b2": {
-      "completed_at": "2026-10-31T08:02:17.092054+00:00",
-      "created_at": "2026-10-31T08:02:01.001553+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-02103"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02091"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00475"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00796"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01551"
-        }
-      ],
-      "published_ids": [
-        "v-02103",
-        "v-02091",
-        "v-00475",
-        "v-00796",
-        "v-01551"
-      ],
-      "status": "completed"
-    },
     "20261101T084646Z-7e98c0c9": {
       "completed_at": "2026-11-01T08:47:00.015713+00:00",
       "created_at": "2026-11-01T08:46:46.423791+00:00",
@@ -33027,6 +33404,41 @@
         "v-00721",
         "v-00455",
         "v-04271"
+      ],
+      "status": "completed"
+    },
+    "20261130T110859Z-700607ec": {
+      "completed_at": "2026-11-30T11:09:16.384652+00:00",
+      "created_at": "2026-11-30T11:08:59.951602+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-01646"
+        },
+        {
+          "cycle": 1,
+          "id": "v-03921"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01472"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01792"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01037"
+        }
+      ],
+      "published_ids": [
+        "v-01646",
+        "v-03921",
+        "v-01472",
+        "v-01792",
+        "v-01037"
       ],
       "status": "completed"
     }
@@ -35912,6 +36324,43 @@
         "v-04271"
       ],
       "run_id": "20261129T095400Z-73e3fd22",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-11-30T11:09:16.384652+00:00",
+      "created_at": "2026-11-30T11:08:59.951602+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-01646"
+        },
+        {
+          "cycle": 1,
+          "id": "v-03921"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01472"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01792"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01037"
+        }
+      ],
+      "published_ids": [
+        "v-01646",
+        "v-03921",
+        "v-01472",
+        "v-01792",
+        "v-01037"
+      ],
+      "run_id": "20261130T110859Z-700607ec",
       "status": "completed",
       "unknown_ids": []
     }
