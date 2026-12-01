@@ -16418,6 +16418,64 @@
         }
       ]
     },
+    "v-02412": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "4f923bfcd7206155d0ee0840258e021ac1559d2f6cad4d0063845546ca63fb25",
+      "antonyms": [
+        {
+          "meaning": "not closed",
+          "word": "open"
+        },
+        {
+          "meaning": "reveal",
+          "word": "uncover"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "shut the door",
+        "shut down",
+        "shut up",
+        "shut off",
+        "shut out"
+      ],
+      "common_mistake_correct": "Use “shut” only as verb or adjective; the noun is “shut‑door”.",
+      "common_mistake_wrong": "Using “shut” as a noun (“the shut”).",
+      "definition_en": "To close something so that it is no longer open.",
+      "example_bn": "বৃষ্টি হওয়ার আগে দয়া করে জানালাটি বন্ধ করুন।",
+      "example_en": "Please shut the window before it rains.",
+      "memory_hook": "Shut = “shut‑it” – close it!",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "open",
+        "close",
+        "paint",
+        "repair"
+      ],
+      "quiz_question": "What does “shut the window” mean?",
+      "short_meaning_en": "close",
+      "synonyms": [
+        {
+          "meaning": "bring together",
+          "word": "close"
+        },
+        {
+          "meaning": "make airtight",
+          "word": "seal"
+        },
+        {
+          "meaning": "prevent opening",
+          "word": "block"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "shutting"
+        }
+      ]
+    },
     "v-02421": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "43b7760ec6bc779a70adbd309f156dd4410a2a611b4d0ced2ee214fa71a06dc2",
@@ -18295,6 +18353,72 @@
         }
       ]
     },
+    "v-02772": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "08efbd077390cd314cf56abe0b3549d1379aed711e8036b568fa9489c4c02b6f",
+      "antonyms": [
+        {
+          "meaning": "keep unchanged",
+          "word": "preserve"
+        },
+        {
+          "meaning": "keep as is",
+          "word": "maintain"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "transform into",
+        "transform the landscape",
+        "transform society",
+        "transform your life",
+        "transform quickly"
+      ],
+      "common_mistake_correct": "Use “translate” for changing language, not form.",
+      "common_mistake_wrong": "Confusing “transform” with “translate”.",
+      "definition_en": "To change something’s form or appearance dramatically.",
+      "example_bn": "শুঁয়োপোকা একটি প্রজাপতিতে রূপান্তরিত হবে।",
+      "example_en": "The caterpillar will transform into a butterfly.",
+      "memory_hook": "Transform = “trans‑form” – change the form across.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "grow",
+        "change",
+        "die",
+        "sleep"
+      ],
+      "quiz_question": "What does “transform” mean in “The caterpillar will transform into a butterfly”?",
+      "short_meaning_en": "change",
+      "synonyms": [
+        {
+          "meaning": "change into something else",
+          "word": "convert"
+        },
+        {
+          "meaning": "make different",
+          "word": "alter"
+        },
+        {
+          "meaning": "form anew",
+          "word": "reshape"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "transformation"
+        },
+        {
+          "type": "adjective",
+          "word": "transformative"
+        },
+        {
+          "type": "adjective",
+          "word": "transformed"
+        }
+      ]
+    },
     "v-02776": {
       "_content_version": "1.1.0",
       "antonyms": [
@@ -18592,6 +18716,68 @@
         {
           "type": "adjective",
           "word": "tubular"
+        }
+      ]
+    },
+    "v-02798": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "3140d2b9fb48037fb615f3e7b735da77b83ba55b269a4aa5641225eff86fc714",
+      "antonyms": [
+        {
+          "meaning": "cease moving",
+          "word": "stop"
+        },
+        {
+          "meaning": "remain in place",
+          "word": "stay"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "turn the knob",
+        "turn left",
+        "turn around",
+        "turn on",
+        "turn off"
+      ],
+      "common_mistake_correct": "Use “switch” or “change” for changing jobs.",
+      "common_mistake_wrong": "Using “turn” for “change job” (e.g., “turn a new career”).",
+      "definition_en": "To cause something to move around an axis or to change direction.",
+      "example_bn": "ভ্যালভ খুলতে ধীরে ধীরে নোবটি ঘোরাও।",
+      "example_en": "Turn the knob slowly to open the valve.",
+      "memory_hook": "Turn = twist like turning a key.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "open",
+        "rotate",
+        "push",
+        "pull"
+      ],
+      "quiz_question": "What does “turn” mean in “Turn the knob slowly”?",
+      "short_meaning_en": "rotate",
+      "synonyms": [
+        {
+          "meaning": "move in a circle",
+          "word": "rotate"
+        },
+        {
+          "meaning": "turn quickly",
+          "word": "spin"
+        },
+        {
+          "meaning": "turn around a fixed point",
+          "word": "swivel"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "turning"
+        },
+        {
+          "type": "adjective",
+          "word": "turned"
         }
       ]
     },
@@ -18992,6 +19178,72 @@
         {
           "type": "adjective",
           "word": "voluntary"
+        }
+      ]
+    },
+    "v-02890": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "f5015b35be9d71665a728b1feffeb5edaad0c829da5b2f1e06222648a1b45356",
+      "antonyms": [
+        {
+          "meaning": "protected",
+          "word": "safe"
+        },
+        {
+          "meaning": "shielded",
+          "word": "protected"
+        },
+        {
+          "meaning": "cannot be harmed",
+          "word": "invulnerable"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "vulnerable population",
+        "vulnerable position",
+        "feel vulnerable",
+        "vulnerable to attack",
+        "vulnerable child"
+      ],
+      "common_mistake_correct": "“Vulnerable” means unprotected; “vulnerary” relates to medicine.",
+      "common_mistake_wrong": "Confusing “vulnerable” with “vulnerary” (a medicinal term).",
+      "definition_en": "Not protected; open to being hurt or attacked.",
+      "example_bn": "ছোট দ্বীপটি সাগরের স্তর বাড়ার ফলে অরক্ষিত।",
+      "example_en": "The small island is vulnerable to rising sea levels.",
+      "memory_hook": "Vulnerable sounds like “vulner‑able” – able to be hurt.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "secure",
+        "vulnerable",
+        "stable",
+        "strong"
+      ],
+      "quiz_question": "Which word describes someone who is not protected?",
+      "short_meaning_en": "unprotected",
+      "synonyms": [
+        {
+          "meaning": "open to danger",
+          "word": "exposed"
+        },
+        {
+          "meaning": "without defense",
+          "word": "defenseless"
+        },
+        {
+          "meaning": "easily affected",
+          "word": "susceptible"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "vulnerability"
+        },
+        {
+          "type": "adverb",
+          "word": "vulnerably"
         }
       ]
     },
@@ -19589,6 +19841,68 @@
         {
           "type": "preposition",
           "word": "within"
+        }
+      ]
+    },
+    "v-02977": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "e8c1a86293beb9ef1242358501a743bf2b275491d3418133f940eb560ececbc4",
+      "antonyms": [
+        {
+          "meaning": "made of artificial fibers",
+          "word": "synthetic"
+        },
+        {
+          "meaning": "made of cotton fibers",
+          "word": "cotton"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "woolen coat",
+        "woolen sweater",
+        "woolen blanket",
+        "woolen scarf",
+        "woolen fabric"
+      ],
+      "common_mistake_correct": "Correct spelling is “woolen”.",
+      "common_mistake_wrong": "Often written as “woollen”.",
+      "definition_en": "Made of wool or having the texture of wool.",
+      "example_bn": "সে শিশুটিকে উষ্ণ উলনিত কম্বল দিয়ে মোড়িয়ে দিল।",
+      "example_en": "She wrapped the baby in a warm woolen blanket.",
+      "memory_hook": "Think of “wool‑en” – the material is en‑wrapped in wool.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "silken",
+        "woolen",
+        "leather",
+        "plastic"
+      ],
+      "quiz_question": "Which word means “made of wool”?",
+      "short_meaning_en": "made of wool",
+      "synonyms": [
+        {
+          "meaning": "covered with wool",
+          "word": "woolly"
+        },
+        {
+          "meaning": "made of woolen material",
+          "word": "fleece"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "wool"
+        },
+        {
+          "type": "noun",
+          "word": "woolens"
+        },
+        {
+          "type": "adverb",
+          "word": "woolenly"
         }
       ]
     },
@@ -23979,6 +24293,14 @@
       "source_fingerprint": "fe5aacbbc19ee070b57f36f9053e8bbb5e83bfc819a90fcc9922f33f81fe7df6",
       "status": "valid"
     },
+    "v-02412": {
+      "audited_at": "2026-12-01T18:48:24.908500+00:00",
+      "confidence": 0.98,
+      "meaning_bn": "বন্ধ করা, বন্ধ করতে",
+      "reason": "The Bangla meaning accurately reflects the verb ‘shut’.",
+      "source_fingerprint": "4f923bfcd7206155d0ee0840258e021ac1559d2f6cad4d0063845546ca63fb25",
+      "status": "valid"
+    },
     "v-02421": {
       "audited_at": "2026-11-24T12:03:04.519540+00:00",
       "confidence": 0.95,
@@ -24227,6 +24549,14 @@
       "source_fingerprint": "90dd6309dd60bf510a2d116ef69b37e9553c86fbd4f6968c72ac5b02367e2151",
       "status": "valid"
     },
+    "v-02772": {
+      "audited_at": "2026-12-01T18:48:24.908514+00:00",
+      "confidence": 0.98,
+      "meaning_bn": "রূপান্তরিত করা",
+      "reason": "The meaning correctly corresponds to the verb ‘transform’.",
+      "source_fingerprint": "08efbd077390cd314cf56abe0b3549d1379aed711e8036b568fa9489c4c02b6f",
+      "status": "valid"
+    },
     "v-02784": {
       "audited_at": "2026-10-21T07:08:01.699603+00:00",
       "confidence": 0.99,
@@ -24258,6 +24588,14 @@
       "reason": "The fragment 'চোঙ' is not a valid Bangla translation for 'tube'; the correct meaning is simply 'নল'.",
       "source_fingerprint": "a5c994fafec10638daaf56248d3dfd7eaf53adc15e247ba0edec3080e78d88fd",
       "status": "corrected"
+    },
+    "v-02798": {
+      "audited_at": "2026-12-01T18:48:24.908461+00:00",
+      "confidence": 0.98,
+      "meaning_bn": "ঘোরানো বা আবর্তিত করা, ঘুরতে",
+      "reason": "The Bangla meaning accurately captures the verb ‘turn’ and matches the source context.",
+      "source_fingerprint": "3140d2b9fb48037fb615f3e7b735da77b83ba55b269a4aa5641225eff86fc714",
+      "status": "valid"
     },
     "v-02806": {
       "audited_at": "2026-09-26T23:32:05.945752+00:00",
@@ -24298,6 +24636,14 @@
       "reason": "The second fragment contains a typo ('স্বৈচ্ছায়'); corrected to the proper Bangla phrase for the verb sense.",
       "source_fingerprint": "afa3aaa80b5d125f2dd15be793ebf5a4cbf4183fadd87cce4350576504c8ea4c",
       "status": "corrected"
+    },
+    "v-02890": {
+      "audited_at": "2026-12-01T18:48:24.908482+00:00",
+      "confidence": 0.98,
+      "meaning_bn": "সুরক্ষিত নয় এমন, অরক্ষিত",
+      "reason": "The meaning correctly defines ‘vulnerable’ and aligns with the source.",
+      "source_fingerprint": "f5015b35be9d71665a728b1feffeb5edaad0c829da5b2f1e06222648a1b45356",
+      "status": "valid"
     },
     "v-02893": {
       "audited_at": "2026-11-05T09:00:40.477944+00:00",
@@ -24370,6 +24716,14 @@
       "reason": "The meaning correctly matches the preposition 'with'.",
       "source_fingerprint": "0537efba372fe267848e7f60866b0e2ac6695eaf76c1b9b6f2c283cfd695aa18",
       "status": "valid"
+    },
+    "v-02977": {
+      "audited_at": "2026-12-01T18:48:24.908406+00:00",
+      "confidence": 0.95,
+      "meaning_bn": "উলনিত",
+      "reason": "The supplied Bangla meaning \"পশমী\" means ‘sheep’, which does not correspond to the English word ‘woolen’ (made of wool). The correct Bengali meaning should reflect the material property, e.g., ‘উলনিত’.",
+      "source_fingerprint": "3116c654e34aced75bb02963849c2e3404f34b64d42329b9301bdeb115e761fe",
+      "status": "corrected"
     },
     "v-02992": {
       "audited_at": "2026-10-01T08:22:36.860633+00:00",
@@ -26367,6 +26721,12 @@
       "photo_file_id": "AgACAgUAAxUHawV9AXDwgUmQDRof_bS093_W1QsAAt0VaxtagChUtIZa57QbQdQBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02412": {
+      "audio_file_id": "CQACAgUAAxUHaw8WhFDjzWSgbTt0OjnOP335zrUAAv8kAAI_GnlU-ZloFvFyoxk9BA",
+      "cached_at": "2026-12-01T18:48:36.494255+00:00",
+      "photo_file_id": "AgACAgUAAxUHaw8Wg38CVzBwvjX3OY2Vmc0ULQEAAr8Waxs_GnlUwpKIJNTXYtIBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02421": {
       "audio_file_id": "CQACAgUAAxUHawV8_BEEB4AOwDB734OCdQdviLkAAiElAAJagChUrG74UxPZdsM9BA",
       "cached_at": "2026-11-24T12:03:09.010791+00:00",
@@ -26559,6 +26919,12 @@
       "photo_file_id": "AgACAgUAAxUHauL-WHc82ZbagmyH_SIGDmbN9bgAAroTaxstxxhXeVppQlPGz1wBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02772": {
+      "audio_file_id": "CQACAgUAAxUHaw8WhvQo2APezTqqDYni0ulQTykAAyUAAj8aeVT2hSZN2xi2aT0E",
+      "cached_at": "2026-12-01T18:48:38.808489+00:00",
+      "photo_file_id": "AgACAgUAAxUHaw8WhiFUX69wykDR_gbCYDyaB2YAAsAWaxs_GnlU7-IadnQvBfgBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02776": {
       "cached_at": "2026-09-26T07:07:19.472187+00:00",
       "photo_file_id": "AgACAgUAAxUHardvJ5YOOxsLeANVNcuuu-cbED4AAuERaxvpIcFV8i4M8l2QfIoBAAMCAANzAAM9BA",
@@ -26587,6 +26953,12 @@
       "audio_file_id": "CQACAgUAAxUHas3zTfvMuSv2ILrkJVlRrgh2PjYAApYkAAI8CXFW2MJBRfQnNDc9BA",
       "cached_at": "2026-10-13T09:01:02.398669+00:00",
       "photo_file_id": "AgACAgUAAxUHas3zTUbhM3scaK91vL0qiPwlktoAAlwTaxs8CXFWO-cvkENg10sBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-02798": {
+      "audio_file_id": "CQACAgUAAxUHaw8Wfn0vBWyEq8AFJeLZYInnleIAAv0kAAI_GnlUqbYW2Fr1b_g9BA",
+      "cached_at": "2026-12-01T18:48:31.872739+00:00",
+      "photo_file_id": "AgACAgUAAxUHaw8Wf302TPyiCrqSHiB0X_opw7EAAr0Waxs_GnlUoAABVQciPkGgAQADAgADcwADPQQ",
       "version": "1.2.5"
     },
     "v-02806": {
@@ -26628,6 +27000,12 @@
       "audio_file_id": "CQACAgUAAxUHauRQVTBsMltxJvZM8JkYzSVXJXcAAmYgAALv5yBXoRAtzZ12fSA9BA",
       "cached_at": "2026-10-30T08:07:50.437245+00:00",
       "photo_file_id": "AgACAgUAAxUHauRQVtz5dgPZ7IwRF53PuojXKUgAAqESaxvv5yBXw5pUcUpqCroBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-02890": {
+      "audio_file_id": "CQACAgUAAxUHaw8Wgc014Z5HeBJIC08vaOswb4YAAv4kAAI_GnlUxsZew6n6O-w9BA",
+      "cached_at": "2026-12-01T18:48:34.425164+00:00",
+      "photo_file_id": "AgACAgUAAxUHaw8WgqNX2Wi9o5AzGvBdlQuX4fQAAr4Waxs_GnlUAAEoEq6uxBBMAQADAgADcwADPQQ",
       "version": "1.2.5"
     },
     "v-02893": {
@@ -26688,6 +27066,12 @@
       "audio_file_id": "CQACAgUAAxUHavLh_kA-EC1Yo_xpdjaBehOKMD4AAtkiAAJ6EZlXyQNkX2AePQY9BA",
       "cached_at": "2026-11-10T09:21:03.350030+00:00",
       "photo_file_id": "AgACAgUAAxUHavLh_ndgjzTds5rmpNhPlQrVex8AAiEXaxt6EZlXrXj39uOZuHgBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-02977": {
+      "audio_file_id": "CQACAgUAAxUHaw8WfLz5DBgQkShxe3teWgqWqBIAAvwkAAI_GnlUu6F7TTKhits9BA",
+      "cached_at": "2026-12-01T18:48:29.044555+00:00",
+      "photo_file_id": "AgACAgUAAxUHaw8WfN2AL_qWUeRlLnvRm0QoZEgAArwWaxs_GnlUbI7BVMvCyD8BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-02992": {
@@ -28664,6 +29048,12 @@
       "last_message_id": 375,
       "published_at": "2026-11-24T12:03:13.809118+00:00"
     },
+    "v-02412": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 411,
+      "published_at": "2026-12-01T18:48:36.494284+00:00"
+    },
     "v-02421": {
       "count": 1,
       "last_cycle": 1,
@@ -28856,6 +29246,12 @@
       "last_message_id": 246,
       "published_at": "2026-10-29T08:05:44.811947+00:00"
     },
+    "v-02772": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 412,
+      "published_at": "2026-12-01T18:48:38.808517+00:00"
+    },
     "v-02776": {
       "count": 1,
       "last_cycle": 1,
@@ -28885,6 +29281,12 @@
       "last_cycle": 1,
       "last_message_id": 169,
       "published_at": "2026-10-13T09:01:02.398696+00:00"
+    },
+    "v-02798": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 409,
+      "published_at": "2026-12-01T18:48:31.872768+00:00"
     },
     "v-02806": {
       "count": 1,
@@ -28929,6 +29331,12 @@
       "last_cycle": 1,
       "last_message_id": 250,
       "published_at": "2026-10-30T08:07:50.437268+00:00"
+    },
+    "v-02890": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 410,
+      "published_at": "2026-12-01T18:48:34.425190+00:00"
     },
     "v-02893": {
       "count": 1,
@@ -28990,6 +29398,12 @@
       "last_cycle": 1,
       "last_message_id": 304,
       "published_at": "2026-11-10T09:21:03.350055+00:00"
+    },
+    "v-02977": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 408,
+      "published_at": "2026-12-01T18:48:29.044587+00:00"
     },
     "v-02992": {
       "count": 1,
@@ -29267,11 +29681,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-02977",
-    "v-02798",
-    "v-02890",
-    "v-02412",
-    "v-02772",
     "v-02419",
     "v-04257",
     "v-02470",
@@ -32392,41 +32801,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261101T084646Z-7e98c0c9": {
-      "completed_at": "2026-11-01T08:47:00.015713+00:00",
-      "created_at": "2026-11-01T08:46:46.423791+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-01122"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02210"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01272"
-        },
-        {
-          "cycle": 1,
-          "id": "v-03923"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00902"
-        }
-      ],
-      "published_ids": [
-        "v-01122",
-        "v-02210",
-        "v-01272",
-        "v-03923",
-        "v-00902"
-      ],
-      "status": "completed"
-    },
     "20261102T085600Z-115ae68b": {
       "completed_at": "2026-11-02T08:56:16.933771+00:00",
       "created_at": "2026-11-02T08:56:00.699769+00:00",
@@ -33439,6 +33813,41 @@
         "v-01472",
         "v-01792",
         "v-01037"
+      ],
+      "status": "completed"
+    },
+    "20261201T184824Z-6d9fedd0": {
+      "completed_at": "2026-12-01T18:48:38.840832+00:00",
+      "created_at": "2026-12-01T18:48:24.425653+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-02977"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02798"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02890"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02412"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02772"
+        }
+      ],
+      "published_ids": [
+        "v-02977",
+        "v-02798",
+        "v-02890",
+        "v-02412",
+        "v-02772"
       ],
       "status": "completed"
     }
@@ -36361,6 +36770,43 @@
         "v-01037"
       ],
       "run_id": "20261130T110859Z-700607ec",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-01T18:48:38.840832+00:00",
+      "created_at": "2026-12-01T18:48:24.425653+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-02977"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02798"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02890"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02412"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02772"
+        }
+      ],
+      "published_ids": [
+        "v-02977",
+        "v-02798",
+        "v-02890",
+        "v-02412",
+        "v-02772"
+      ],
+      "run_id": "20261201T184824Z-6d9fedd0",
       "status": "completed",
       "unknown_ids": []
     }
