@@ -1869,6 +1869,64 @@
       "synonyms": [],
       "word_family": []
     },
+    "v-00278": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "c1a5df9ac31e38bad11bca867813a473ab3402afc981be02d65ba01956a5cde7",
+      "antonyms": [
+        {
+          "meaning": "excluding",
+          "word": "except"
+        },
+        {
+          "meaning": "however",
+          "word": "but"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "besides that",
+        "besides me",
+        "besides the point",
+        "besides the fact",
+        "besides everything"
+      ],
+      "common_mistake_correct": "besides (adverb)",
+      "common_mistake_wrong": "besides (preposition)",
+      "definition_en": "In addition to; also.",
+      "example_bn": "কেকের পাশাপাশি আমরা আইসক্রিমও পরিবেশন করেছি।",
+      "example_en": "Besides the cake, we also served ice cream.",
+      "memory_hook": "\"Besides\" sounds like \"by side\" – think of something extra beside the main thing.",
+      "part_of_speech": "adverb",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "because of",
+        "in addition to",
+        "despite",
+        "nearby"
+      ],
+      "quiz_question": "What does \"besides\" mean in the sentence: \"Besides the rain, we had a great day\"?",
+      "short_meaning_en": "also",
+      "synonyms": [
+        {
+          "meaning": "in addition",
+          "word": "also"
+        },
+        {
+          "meaning": "moreover",
+          "word": "additionally"
+        },
+        {
+          "meaning": "moreover",
+          "word": "furthermore"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "preposition",
+          "word": "beside"
+        }
+      ]
+    },
     "v-00279": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "3e1e2ac5ba6b98e20f94c4575cc8db50004cad3137980353dce1f25b59f6f3c6",
@@ -12037,6 +12095,64 @@
         }
       ]
     },
+    "v-01738": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "a5d5c9e3aa73e8334564e9c71da2cece6a8d3397c14863371274d3dc098bcb9d",
+      "antonyms": [
+        {
+          "meaning": "if you choose",
+          "word": "optionally"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "necessarily true",
+        "not necessarily",
+        "necessarily required",
+        "necessarily implied",
+        "necessarily leads to"
+      ],
+      "common_mistake_correct": "necessarily (adverb)",
+      "common_mistake_wrong": "necessarily (verb)",
+      "definition_en": "In a way that is unavoidable or inevitable.",
+      "example_bn": "যদি তুমি নাস্তা না খাও, তবে পরে অবশ্যই ক্ষুধা লাগবে।",
+      "example_en": "If you skip breakfast, you will necessarily feel hungry later.",
+      "memory_hook": "Think of \"necessary\" plus \"ly\" to make it an adverb – necessarily.",
+      "part_of_speech": "adverb",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "He necessarily went home early.",
+        "She necessarily likes coffee.",
+        "It is not necessarily true.",
+        "They necessarily will win."
+      ],
+      "quiz_question": "Which sentence uses \"necessarily\" correctly?",
+      "short_meaning_en": "inevitably",
+      "synonyms": [
+        {
+          "meaning": "unavoidably",
+          "word": "inevitably"
+        },
+        {
+          "meaning": "necessarily",
+          "word": "unavoidably"
+        },
+        {
+          "meaning": "certainly",
+          "word": "surely"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "necessary"
+        },
+        {
+          "type": "noun",
+          "word": "necessity"
+        }
+      ]
+    },
     "v-01744": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "2dd3f41677fc15dba8270065492d62f96101e17cd64ffc69d10164789254d08d",
@@ -16476,6 +16592,64 @@
         }
       ]
     },
+    "v-02419": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "945c857c92536e9f38749179edadc48fc43c3c709d07e9b59e3563375ea878ca",
+      "antonyms": [
+        {
+          "meaning": "lack of importance",
+          "word": "triviality"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "of great significance",
+        "historical significance",
+        "significance level",
+        "cultural significance",
+        "significance to"
+      ],
+      "common_mistake_correct": "significance",
+      "common_mistake_wrong": "significant",
+      "definition_en": "The importance or meaning of something.",
+      "example_bn": "গবেষণার গুরুত্ব সকল গবেষকের কাছে স্পষ্ট ছিল।",
+      "example_en": "The significance of the study was clear to all the researchers.",
+      "memory_hook": "Think of a SIGN that shows why something matters.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "a small detail",
+        "the importance of something",
+        "a type of fruit",
+        "a musical note"
+      ],
+      "quiz_question": "What does \"significance\" mean?",
+      "short_meaning_en": "importance",
+      "synonyms": [
+        {
+          "meaning": "importance",
+          "word": "importance"
+        },
+        {
+          "meaning": "meaning",
+          "word": "meaning"
+        },
+        {
+          "meaning": "importance",
+          "word": "weight"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "significant"
+        },
+        {
+          "type": "adverb",
+          "word": "significantly"
+        }
+      ]
+    },
     "v-02421": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "43b7760ec6bc779a70adbd309f156dd4410a2a611b4d0ced2ee214fa71a06dc2",
@@ -16782,6 +16956,60 @@
         {
           "type": "noun",
           "word": "societies"
+        }
+      ]
+    },
+    "v-02470": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "cfabe70bc7301ba85a5f18294ddd09438c535ad41ee8c2852d386733d8ff22be",
+      "antonyms": [
+        {
+          "meaning": "hard, non‑soil material",
+          "word": "rock"
+        }
+      ],
+      "cefr": "A1",
+      "collocations": [
+        "fertile soil",
+        "topsoil",
+        "soil erosion",
+        "soil moisture",
+        "soil health"
+      ],
+      "common_mistake_correct": "soil (noun)",
+      "common_mistake_wrong": "soil (verb)",
+      "definition_en": "The upper layer of earth in which plants grow.",
+      "example_bn": "বীজ রোপণের আগে কৃষক মাটি উল্টে দিলেন।",
+      "example_en": "The farmer turned over the soil before planting seeds.",
+      "memory_hook": "Soil = the ground you stand on; think of 'soil' as 'soil‑ground'.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "a type of clothing",
+        "the upper layer of earth",
+        "a musical instrument",
+        "a weather pattern"
+      ],
+      "quiz_question": "What does \"soil\" refer to?",
+      "short_meaning_en": "earth",
+      "synonyms": [
+        {
+          "meaning": "ground",
+          "word": "earth"
+        },
+        {
+          "meaning": "soil",
+          "word": "dirt"
+        },
+        {
+          "meaning": "soil",
+          "word": "ground"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "soiliness"
         }
       ]
     },
@@ -21921,6 +22149,46 @@
         }
       ]
     },
+    "v-04257": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "94b86e687808eba6f60395faed9dce0d04537d06181357c27853f08996bb62af",
+      "antonyms": [],
+      "cefr": "A2",
+      "collocations": [
+        "black currant",
+        "red currant",
+        "currant jam",
+        "currant bun",
+        "currant jelly"
+      ],
+      "common_mistake_correct": "",
+      "common_mistake_wrong": "",
+      "definition_en": "A small dried grape, often used in baking.",
+      "example_bn": "সে স্কোনের ব্যাটারে এক মুঠো কিসমিস যোগ করল।",
+      "example_en": "She added a handful of currants to the scone batter.",
+      "memory_hook": "Currant sounds like \"current\" – think of a current of sweet flavor.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "a fresh apple",
+        "a dried grape",
+        "a type of cheese",
+        "a vegetable"
+      ],
+      "quiz_question": "Which food item is a currant?",
+      "short_meaning_en": "dried grape",
+      "synonyms": [
+        {
+          "meaning": "dried grape",
+          "word": "raisin"
+        },
+        {
+          "meaning": "type of raisin",
+          "word": "sultana"
+        }
+      ],
+      "word_family": []
+    },
     "v-04265": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "da83360f6d762994f2abd75033e1dbce14547b9b6d36af1f52cbfc5f4c269e52",
@@ -22459,6 +22727,14 @@
       "meaning_bn": "আচরণ, স্বভাব",
       "reason": "The Bangla meanings accurately capture the sense of 'behavior'.",
       "source_fingerprint": "860cad96b599e14306ea3f175ae1222e70ae9ce930c2c527666abffb679cd843",
+      "status": "valid"
+    },
+    "v-00278": {
+      "audited_at": "2026-12-02T23:56:18.981575+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "আরও, তাছাড়া",
+      "reason": "The Bangla meanings correctly represent the adverb 'besides'.",
+      "source_fingerprint": "c1a5df9ac31e38bad11bca867813a473ab3402afc981be02d65ba01956a5cde7",
       "status": "valid"
     },
     "v-00279": {
@@ -23725,6 +24001,14 @@
       "source_fingerprint": "f53e799a35e880e761c703231a09c507cb7c53b3b9a411defcd15bfea59831c2",
       "status": "valid"
     },
+    "v-01738": {
+      "audited_at": "2026-12-02T23:56:18.981556+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "অপরিহার্য ফলস্বরূপ",
+      "reason": "The meaning accurately reflects the adverb 'necessarily'.",
+      "source_fingerprint": "a5d5c9e3aa73e8334564e9c71da2cece6a8d3397c14863371274d3dc098bcb9d",
+      "status": "valid"
+    },
     "v-01744": {
       "audited_at": "2026-11-24T12:03:04.834300+00:00",
       "confidence": 0.95,
@@ -24301,6 +24585,14 @@
       "source_fingerprint": "4f923bfcd7206155d0ee0840258e021ac1559d2f6cad4d0063845546ca63fb25",
       "status": "valid"
     },
+    "v-02419": {
+      "audited_at": "2026-12-02T23:56:18.981456+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "মানে, মৰ্য্যব, গুরুত্ব",
+      "reason": "The supplied Bangla meanings accurately capture the senses of 'significance' as meaning, importance, and significance.",
+      "source_fingerprint": "945c857c92536e9f38749179edadc48fc43c3c709d07e9b59e3563375ea878ca",
+      "status": "valid"
+    },
     "v-02421": {
       "audited_at": "2026-11-24T12:03:04.519540+00:00",
       "confidence": 0.95,
@@ -24339,6 +24631,14 @@
       "meaning_bn": "সমাজ, সম্প্রদায়",
       "reason": "The provided Bengali meaning accurately reflects the noun \"society\".",
       "source_fingerprint": "9f3a9ee166503d67a79a78f96fc5d6464060968a3e6b478a0f195eeebe1dc8e2",
+      "status": "valid"
+    },
+    "v-02470": {
+      "audited_at": "2026-12-02T23:56:18.981536+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "মাটি, মৃত্তিকা",
+      "reason": "The Bangla meanings correctly correspond to the noun 'soil'.",
+      "source_fingerprint": "cfabe70bc7301ba85a5f18294ddd09438c535ad41ee8c2852d386733d8ff22be",
       "status": "valid"
     },
     "v-02486": {
@@ -24981,6 +25281,14 @@
       "source_fingerprint": "b8274d4937d69ea5741e09ed2985848d708d2052cf15d0d4fb7ac6e89536a5db",
       "status": "valid"
     },
+    "v-04257": {
+      "audited_at": "2026-12-02T23:56:18.981511+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "কিসমিস",
+      "reason": "'Currant' can refer to the dried berry similar to raisin; the Bangla meaning 'কিসমিস' is appropriate.",
+      "source_fingerprint": "94b86e687808eba6f60395faed9dce0d04537d06181357c27853f08996bb62af",
+      "status": "valid"
+    },
     "v-04265": {
       "audited_at": "2026-11-15T08:52:39.010538+00:00",
       "confidence": 0.97,
@@ -25236,6 +25544,12 @@
       "photo_file_id": "AgACAgUAAxUHarZ_QXx2P3r_Y6fLpAF-hu9ACrYAAicRaxvpIblVa34lqLZpW_ABAAMCAANzAAM9BA",
       "version": "1.0.4",
       "voice_file_id": "AwACAgUAAxUHarZ_QcD--VbbBOZ2GO1NlV0avrMAAtQeAALpIblVpGEoZMWRsrw9BA"
+    },
+    "v-00278": {
+      "audio_file_id": "CQACAgUAAxUHaxCwMGAQQgNM0ILLcKlcYMwRjvsAAoUqAAKLKoBUG1wFC_BPQN09BA",
+      "cached_at": "2026-12-02T23:56:32.854396+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxCwMKWBgxyUNrFWnj9aQgpwl2cAArkVaxuLKoBUbmZ3tt-W_JoBAAMCAANzAAM9BA",
+      "version": "1.2.5"
     },
     "v-00279": {
       "audio_file_id": "CQACAgUAAxUHawK1ENRAHHNQaXzNepOuaUhth60AAk8lAAIZDhlUdOZ09kl4vcs9BA",
@@ -26265,6 +26579,12 @@
       "photo_file_id": "AgACAgUAAxUHatB6SbwWwTueUg3WeU0BXbGKd4kAAlATaxvrMoFWMizkXyMCKR0BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-01738": {
+      "audio_file_id": "CQACAgUAAxUHaxCwLo-L1J_N-IQnkkKr1QdMKUMAAoQqAAKLKoBU2kjexu5FtK89BA",
+      "cached_at": "2026-12-02T23:56:30.453922+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxCwLvxGQO-VOx3_i8Q05nqwN8kAArgVaxuLKoBUti4kRqvkWsoBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-01744": {
       "audio_file_id": "CQACAgUAAxUHawV8_sAfsaFxNaPQVfr6IcldfAgAAiIlAAJagChUonIE6xmS6VM9BA",
       "cached_at": "2026-11-24T12:03:11.412138+00:00",
@@ -26727,6 +27047,12 @@
       "photo_file_id": "AgACAgUAAxUHaw8Wg38CVzBwvjX3OY2Vmc0ULQEAAr8Waxs_GnlUwpKIJNTXYtIBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02419": {
+      "audio_file_id": "CQACAgUAAxUHaxCwJULz6_iXAaErL60J2XntNaYAAoEqAAKLKoBUPhShq3tzDFk9BA",
+      "cached_at": "2026-12-02T23:56:22.841168+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxCwJoLyGfA3rw2quXASKRJb7SYAArUVaxuLKoBUX5Y-4O-_I7EBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02421": {
       "audio_file_id": "CQACAgUAAxUHawV8_BEEB4AOwDB734OCdQdviLkAAiElAAJagChUrG74UxPZdsM9BA",
       "cached_at": "2026-11-24T12:03:09.010791+00:00",
@@ -26756,6 +27082,12 @@
       "cached_at": "2026-09-26T12:40:08.781838+00:00",
       "photo_file_id": "AgACAgUAAxUHare9KLdwTWTSEvFqOeVdn4fPdpIAAh0TaxvpIcFVjjRxVIq3RLsBAAMCAANzAAM9BA",
       "version": "1.2.0"
+    },
+    "v-02470": {
+      "audio_file_id": "CQACAgUAAxUHaxCwK3ocLL7pB5JBswu_6WxS2uIAAoMqAAKLKoBUJj8J7udM-NU9BA",
+      "cached_at": "2026-12-02T23:56:28.229700+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxCwK7arZrlJ2DsaHlgbBVqlqvYAArcVaxuLKoBUtGv-ad2UuNwBAAMCAANzAAM9BA",
+      "version": "1.2.5"
     },
     "v-02486": {
       "audio_file_id": "CQACAgUAAxUHatXFQfQRrEr2kXGumEAIApgZVwwAApQhAAKNqLFWMV4Qv0_wYR49BA",
@@ -27302,6 +27634,12 @@
       "photo_file_id": "AgACAgUAAxUHavwpWsjmE5Ysap2nD441iyjjO6wAAq0YaxukzOBXhOLLnsMyFTsBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-04257": {
+      "audio_file_id": "CQACAgUAAxUHaxCwKDDXFKgBCxSx-esOhRM1EfcAAoIqAAKLKoBUP0Lb6CqXISA9BA",
+      "cached_at": "2026-12-02T23:56:25.499859+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxCwKSZxX98sIFk4lY8mItZXD3oAArYVaxuLKoBU2XN-2ArJ5gcBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-04265": {
       "audio_file_id": "CQACAgUAAxUHavly55t6lTT34rKU-U3LfOQVe30AAl4pAAKZZshXGB9t_hH5FhA9BA",
       "cached_at": "2026-11-15T08:52:56.018070+00:00",
@@ -27546,6 +27884,12 @@
       "last_cycle": 1,
       "last_message_id": 32,
       "published_at": "2026-09-25T14:03:46.281690+00:00"
+    },
+    "v-00278": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 417,
+      "published_at": "2026-12-02T23:56:32.854419+00:00"
     },
     "v-00279": {
       "count": 1,
@@ -28590,6 +28934,12 @@
       "last_message_id": 178,
       "published_at": "2026-10-15T07:01:29.941518+00:00"
     },
+    "v-01738": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 416,
+      "published_at": "2026-12-02T23:56:30.453947+00:00"
+    },
     "v-01744": {
       "count": 1,
       "last_cycle": 1,
@@ -29054,6 +29404,12 @@
       "last_message_id": 411,
       "published_at": "2026-12-01T18:48:36.494284+00:00"
     },
+    "v-02419": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 413,
+      "published_at": "2026-12-02T23:56:22.841196+00:00"
+    },
     "v-02421": {
       "count": 1,
       "last_cycle": 1,
@@ -29083,6 +29439,12 @@
       "last_cycle": 1,
       "last_message_id": 64,
       "published_at": "2026-09-26T12:40:08.781891+00:00"
+    },
+    "v-02470": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 415,
+      "published_at": "2026-12-02T23:56:28.229731+00:00"
     },
     "v-02486": {
       "count": 1,
@@ -29636,6 +29998,12 @@
       "last_message_id": 340,
       "published_at": "2026-11-17T10:15:55.380151+00:00"
     },
+    "v-04257": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 414,
+      "published_at": "2026-12-02T23:56:25.499884+00:00"
+    },
     "v-04265": {
       "count": 1,
       "last_cycle": 1,
@@ -29681,11 +30049,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-02419",
-    "v-04257",
-    "v-02470",
-    "v-01738",
-    "v-00278",
     "v-03128",
     "v-02654",
     "v-02126",
@@ -32801,41 +33164,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261102T085600Z-115ae68b": {
-      "completed_at": "2026-11-02T08:56:16.933771+00:00",
-      "created_at": "2026-11-02T08:56:00.699769+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-02158"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01976"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00238"
-        },
-        {
-          "cycle": 1,
-          "id": "v-03857"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00786"
-        }
-      ],
-      "published_ids": [
-        "v-02158",
-        "v-01976",
-        "v-00238",
-        "v-03857",
-        "v-00786"
-      ],
-      "status": "completed"
-    },
     "20261103T090425Z-7f8f3a9d": {
       "completed_at": "2026-11-03T09:04:42.593974+00:00",
       "created_at": "2026-11-03T09:04:25.302367+00:00",
@@ -33848,6 +34176,41 @@
         "v-02890",
         "v-02412",
         "v-02772"
+      ],
+      "status": "completed"
+    },
+    "20261202T235618Z-a7c42388": {
+      "completed_at": "2026-12-02T23:56:32.894516+00:00",
+      "created_at": "2026-12-02T23:56:18.439831+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-02419"
+        },
+        {
+          "cycle": 1,
+          "id": "v-04257"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02470"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01738"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00278"
+        }
+      ],
+      "published_ids": [
+        "v-02419",
+        "v-04257",
+        "v-02470",
+        "v-01738",
+        "v-00278"
       ],
       "status": "completed"
     }
@@ -36807,6 +37170,43 @@
         "v-02772"
       ],
       "run_id": "20261201T184824Z-6d9fedd0",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-02T23:56:32.894516+00:00",
+      "created_at": "2026-12-02T23:56:18.439831+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-02419"
+        },
+        {
+          "cycle": 1,
+          "id": "v-04257"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02470"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01738"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00278"
+        }
+      ],
+      "published_ids": [
+        "v-02419",
+        "v-04257",
+        "v-02470",
+        "v-01738",
+        "v-00278"
+      ],
+      "run_id": "20261202T235618Z-a7c42388",
       "status": "completed",
       "unknown_ids": []
     }
