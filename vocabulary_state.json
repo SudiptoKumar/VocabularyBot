@@ -3245,6 +3245,68 @@
         }
       ]
     },
+    "v-00530": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "71d2a12414f64054e7764dde1b05d6dc4115d8069d9bd62da0d8c54d12109af7",
+      "antonyms": [
+        {
+          "meaning": "to see differences",
+          "word": "distinguish"
+        },
+        {
+          "meaning": "to keep apart",
+          "word": "separate"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "compare to",
+        "compare with",
+        "compare prices",
+        "compare notes",
+        "compare results"
+      ],
+      "common_mistake_correct": "*Compare the two options.*",
+      "common_mistake_wrong": "*Compare the two.* (without object)",
+      "definition_en": "To examine two or more things in order to note similarities and differences.",
+      "example_bn": "একটি কেনার আগে আমরা দুইটি স্মার্টফোন তুলনা করেছি।",
+      "example_en": "We compared the two smartphones before buying one.",
+      "memory_hook": "\"Compare\" starts with \"com-\" like \"common\" – you look for common traits.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "to ignore",
+        "to examine differences",
+        "to hide",
+        "to celebrate"
+      ],
+      "quiz_question": "What does \"compare\" mean?",
+      "short_meaning_en": "contrast",
+      "synonyms": [
+        {
+          "meaning": "to compare differences",
+          "word": "contrast"
+        },
+        {
+          "meaning": "to compare similarities",
+          "word": "liken"
+        },
+        {
+          "meaning": "to compare for similarity",
+          "word": "match"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "comparison"
+        },
+        {
+          "type": "adjective",
+          "word": "comparable"
+        }
+      ]
+    },
     "v-00538": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "09e1e1d271c5a3203df68e6fbec667ebe72a81ba25008e9c2fe793766d335273",
@@ -8324,6 +8386,68 @@
         {
           "type": "verb",
           "word": "having"
+        }
+      ]
+    },
+    "v-01255": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "80ca414ccf126e220d09840ef0e2b693919597e3ccd382eb93be17078e1bf8f5",
+      "antonyms": [
+        {
+          "meaning": "with little weight",
+          "word": "lightly"
+        },
+        {
+          "meaning": "softly",
+          "word": "gently"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "rain heavily",
+        "breathe heavily",
+        "carry heavily",
+        "heavily criticized",
+        "heavily taxed"
+      ],
+      "common_mistake_correct": "*He works hard.*",
+      "common_mistake_wrong": "*He works heavily.*",
+      "definition_en": "With great weight, force, or intensity.",
+      "example_bn": "দুপুরের পরে ভারাক্রান্তভাবে বৃষ্টি শুরু হয়।",
+      "example_en": "It started to rain heavily after noon.",
+      "memory_hook": "\"Heavy\" becomes \"heavily\" – think of something heavy falling heavily.",
+      "part_of_speech": "adverb",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "She smiled heavily.",
+        "The rain fell heavily.",
+        "He lifted the box heavily.",
+        "He sang heavily."
+      ],
+      "quiz_question": "Which phrase correctly uses \"heavily\"?",
+      "short_meaning_en": "with force",
+      "synonyms": [
+        {
+          "meaning": "with great strength",
+          "word": "strongly"
+        },
+        {
+          "meaning": "with firmness",
+          "word": "firmly"
+        },
+        {
+          "meaning": "to a great degree",
+          "word": "intensely"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "heavy"
+        },
+        {
+          "type": "noun",
+          "word": "heaviness"
         }
       ]
     },
@@ -14868,6 +14992,68 @@
         }
       ]
     },
+    "v-02126": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "106598c1be43dced249265899e3ebf1a3d7810c86ea34835dfb6438efb1718de",
+      "antonyms": [
+        {
+          "meaning": "with a lot of sound",
+          "word": "loudly"
+        },
+        {
+          "meaning": "making noise",
+          "word": "noisily"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "speak quietly",
+        "move quietly",
+        "whisper quietly",
+        "quietly observe",
+        "quietly protest"
+      ],
+      "common_mistake_correct": "*He is quiet.*",
+      "common_mistake_wrong": "*He is quietly.*",
+      "definition_en": "In a way that makes little or no sound.",
+      "example_bn": "সে শান্তভাবে ফিসফিস করে বলল যাতে কেউ শুনতে না পারে।",
+      "example_en": "He whispered quietly so no one could hear him.",
+      "memory_hook": "Quietly = quietly (adverb) – add \"ly\" to the adjective \"quiet\".",
+      "part_of_speech": "adverb",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "She sings quietly.",
+        "She is quietly.",
+        "She quietly sings.",
+        "She quiets the room."
+      ],
+      "quiz_question": "Which sentence uses \"quietly\" correctly?",
+      "short_meaning_en": "silently",
+      "synonyms": [
+        {
+          "meaning": "without sound",
+          "word": "silently"
+        },
+        {
+          "meaning": "in a gentle manner",
+          "word": "softly"
+        },
+        {
+          "meaning": "with mild force",
+          "word": "gently"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "quiet"
+        },
+        {
+          "type": "noun",
+          "word": "quietness"
+        }
+      ]
+    },
     "v-02129": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "297ae02f3099259068bf3f082e0f8b16a53b9c9093b50386faeb02d15192b93b",
@@ -17741,6 +17927,68 @@
         }
       ]
     },
+    "v-02654": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "e15a26c19c99611667ff17632aa4d35c104393fe58471e9eda23c239e2a50241",
+      "antonyms": [
+        {
+          "meaning": "a single person",
+          "word": "individual"
+        },
+        {
+          "meaning": "alone",
+          "word": "solo"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "work as a team",
+        "team spirit",
+        "team leader",
+        "team meeting",
+        "team player"
+      ],
+      "common_mistake_correct": "",
+      "common_mistake_wrong": "",
+      "definition_en": "A group of people who work together toward a common goal.",
+      "example_bn": "সকারের দলটি প্রতিদিন সন্ধ্যায় প্রশিক্ষণ নেয়।",
+      "example_en": "The soccer team practiced every evening.",
+      "memory_hook": "\"Team\" sounds like \"team\" – think of a sports team working together.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "a single player",
+        "a group of people",
+        "a stadium",
+        "a coach"
+      ],
+      "quiz_question": "What does \"team\" refer to?",
+      "short_meaning_en": "group",
+      "synonyms": [
+        {
+          "meaning": "a collection of people",
+          "word": "group"
+        },
+        {
+          "meaning": "a small team",
+          "word": "squad"
+        },
+        {
+          "meaning": "a group working together",
+          "word": "crew"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "teammate"
+        },
+        {
+          "type": "noun",
+          "word": "teamwork"
+        }
+      ]
+    },
     "v-02659": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "726265d32660636c31f2d10772d6c2b93b5cb7adc417bc88dc2f8a6a81d71ea7",
@@ -20305,6 +20553,68 @@
         {
           "type": "determiner",
           "word": "yesterday's"
+        }
+      ]
+    },
+    "v-03128": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "d4fe1102eae2cdb3264aad0027607dfcfa5a808e1569363809cb6b441766babb",
+      "antonyms": [
+        {
+          "meaning": "to refuse to admit",
+          "word": "deny"
+        },
+        {
+          "meaning": "to hide the truth",
+          "word": "conceal"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "confess to a crime",
+        "confess one's sins",
+        "confess openly",
+        "confess honestly",
+        "confess publicly"
+      ],
+      "common_mistake_correct": "*confess to the truth*",
+      "common_mistake_wrong": "*confess the truth*",
+      "definition_en": "To admit that something is true, especially something you have done.",
+      "example_bn": "সে স্বীকার করেছে যে সে টাকা নিয়ে গিয়েছিল।",
+      "example_en": "She confessed that she had taken the money.",
+      "memory_hook": "Think of \"confess\" as \"confess your secret\" – you tell the truth.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "deny",
+        "admit",
+        "ignore",
+        "hide"
+      ],
+      "quiz_question": "Which word means the same as \"confess\"?",
+      "short_meaning_en": "admit",
+      "synonyms": [
+        {
+          "meaning": "to acknowledge as true",
+          "word": "admit"
+        },
+        {
+          "meaning": "to accept as valid",
+          "word": "acknowledge"
+        },
+        {
+          "meaning": "to admit responsibility",
+          "word": "own up"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "confession"
+        },
+        {
+          "type": "noun",
+          "word": "confessor"
         }
       ]
     },
@@ -22905,6 +23215,14 @@
       "source_fingerprint": "b1bf7d09357e1f872534ff11eb960c6f5e688662f23476171362462bcf4ffd0b",
       "status": "valid"
     },
+    "v-00530": {
+      "audited_at": "2026-12-04T02:54:47.489623+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "তুলনা করা, তুলনা করতে",
+      "reason": "The meaning correctly captures the verb ‘to compare’ as provided in the source.",
+      "source_fingerprint": "71d2a12414f64054e7764dde1b05d6dc4115d8069d9bd62da0d8c54d12109af7",
+      "status": "valid"
+    },
     "v-00538": {
       "audited_at": "2026-11-20T09:44:10.130491+00:00",
       "confidence": 0.97,
@@ -23527,6 +23845,14 @@
       "meaning_bn": "অধিকারে পাওয়া, গ্রহণ করা",
       "reason": "The Bangla meaning correctly captures the sense of the verb 'have'.",
       "source_fingerprint": "c9b97fdf528f13fc309a55d5e3ed7f9684ac967def9e4b23bc528062006a2d29",
+      "status": "valid"
+    },
+    "v-01255": {
+      "audited_at": "2026-12-04T02:54:47.489606+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "অত্যন্ত ভারাক্রান্ত হইয়া",
+      "reason": "The Bangla meaning accurately conveys the sense of ‘heavily’ as ‘very burdened’.",
+      "source_fingerprint": "80ca414ccf126e220d09840ef0e2b693919597e3ccd382eb93be17078e1bf8f5",
       "status": "valid"
     },
     "v-01267": {
@@ -24353,6 +24679,14 @@
       "source_fingerprint": "af8930f2f7cacb4dfb6a8c2f67e467476551d21c4241839ec52803b1d25a92e9",
       "status": "corrected"
     },
+    "v-02126": {
+      "audited_at": "2026-12-04T02:54:47.489589+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "শান্ত, নিশ্চল",
+      "reason": "The meaning matches the adverb ‘quietly’, indicating silence or calmness, despite the odd pronunciation transcription.",
+      "source_fingerprint": "106598c1be43dced249265899e3ebf1a3d7810c86ea34835dfb6438efb1718de",
+      "status": "valid"
+    },
     "v-02129": {
       "audited_at": "2026-11-25T10:54:53.335270+00:00",
       "confidence": 0.98,
@@ -24729,6 +25063,14 @@
       "source_fingerprint": "e88d382c288b93b3d2383f77d89b3c7144663fc04833a70b6b5d2662757e65a9",
       "status": "valid"
     },
+    "v-02654": {
+      "audited_at": "2026-12-04T02:54:47.489570+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "পক্ষ, কর্মীদল, গোষ্ঠী, দল",
+      "reason": "The Bangla meaning correctly lists the common senses of the noun ‘team’.",
+      "source_fingerprint": "e15a26c19c99611667ff17632aa4d35c104393fe58471e9eda23c239e2a50241",
+      "status": "valid"
+    },
     "v-02659": {
       "audited_at": "2026-11-14T08:39:38.343300+00:00",
       "confidence": 0.99,
@@ -25047,6 +25389,14 @@
       "meaning_bn": "গতকাল, গত দিবস",
       "reason": "The Bangla meaning accurately matches the English word 'yesterday'.",
       "source_fingerprint": "522bb38b1a71984b7e8cc184f4425dbffe1d71b6407fddf674c5ec1b4287b5d1",
+      "status": "valid"
+    },
+    "v-03128": {
+      "audited_at": "2026-12-04T02:54:47.489522+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "স্বীকার করতে",
+      "reason": "The Bangla meaning accurately reflects the verb ‘to confess’ as given in the source context.",
+      "source_fingerprint": "d4fe1102eae2cdb3264aad0027607dfcfa5a808e1569363809cb6b441766babb",
       "status": "valid"
     },
     "v-03227": {
@@ -25689,6 +26039,12 @@
       "photo_file_id": "AgACAgUAAxUHaurv0TIaCzrkf3GmlPZywwQ0BnkAAjsVaxvlPlhXg7IZX_Upp5QBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-00530": {
+      "audio_file_id": "CQACAgUAAxUHaxIrhQq5wbfF7M8Dghn7nCMOUDkAAjYjAALsI5BUZcjxSp1i-U09BA",
+      "cached_at": "2026-12-04T02:55:01.972927+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxIrhdwCJ_iWhDircQcQRmHUkR4AAvkTaxvsI5BUoQiHQ1WLuawBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-00538": {
       "audio_file_id": "CQACAgUAAxUHawABFnj7gZPUa3lK4jKy_GyaqckwAAKzJAAC4-MBVNIM-XIT5zxwPQQ",
       "cached_at": "2026-11-20T09:44:24.908683+00:00",
@@ -26196,6 +26552,12 @@
       "audio_file_id": "CQACAgUAAxUHavly7mzlKniZN253_nnAI1B1v40AAmApAAKZZshXuIIMNSc-rNg9BA",
       "cached_at": "2026-11-15T08:53:03.245214+00:00",
       "photo_file_id": "AgACAgUAAxUHavly7m7Gx0A-QLVCkawCrLJkywUAArkTaxuZZshXl3uOtumMDBwBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01255": {
+      "audio_file_id": "CQACAgUAAxUHaxIrgjkcmlkl5WlioyhkBAcHbdoAAjUjAALsI5BUdn3VueI9WCs9BA",
+      "cached_at": "2026-12-04T02:54:59.665513+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxIrg2SOn8Xd6aj1ZftseFBI-_0AAvgTaxvsI5BUJWM0mxYAAQgyAQADAgADcwADPQQ",
       "version": "1.2.5"
     },
     "v-01267": {
@@ -26873,6 +27235,12 @@
       "photo_file_id": "AgACAgUAAxUHarzCsqB8coE-7dW8_JFDLFFJ3lcAAqcSaxvHB-hVz6-AalN0LWMBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02126": {
+      "audio_file_id": "CQACAgUAAxUHaxIrgNRAXWmj7nMmstFNkRt8wToAAjQjAALsI5BUKVV2l4Xbgi09BA",
+      "cached_at": "2026-12-04T02:54:57.206994+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxIrgF2MiGJxDUzZDBPHHsNn2wIAAvcTaxvsI5BUnR7CPWyOylQBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02129": {
       "audio_file_id": "CQACAgUAAxUHawa-g9XoIOrBJJG1JYBEtV7v2G4AApIkAALZ-zlU5BkWFbRQJSY9BA",
       "cached_at": "2026-11-25T10:54:59.965410+00:00",
@@ -27161,6 +27529,12 @@
       "photo_file_id": "AgACAgUAAxUHawqkDRg_k15tLOUiHrVb8Jjt550AAiQZaxssflFU7Oh4DQYqw1EBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02654": {
+      "audio_file_id": "CQACAgUAAxUHaxIrfaSBTE0Y9R-pxDN4pTrft2QAAjMjAALsI5BU9uMPZoieTfw9BA",
+      "cached_at": "2026-12-04T02:54:54.433419+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxIrfSuhCGDUZ-UgRGVoWYH-opkAAvYTaxvsI5BU7z4JsazP7ecBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02659": {
       "audio_file_id": "CQACAgUAAxUHavgeUBp6afsYBEzK-bnpIwwyFykAAmEmAAKZZsBX1RDNiduMG409BA",
       "cached_at": "2026-11-14T08:39:45.648743+00:00",
@@ -27422,6 +27796,12 @@
       "audio_file_id": "CQACAgUAAxUHatxWLHyR9ioWW-jsPAPE_rVFulwAAj8hAAL30eBW8vhlMPq_pi49BA",
       "cached_at": "2026-10-24T06:54:37.857704+00:00",
       "photo_file_id": "AgACAgUAAxUHatxWLe-WvQNbKLAjAAEBbTfAo5MLAAKiEWsb99HgVrqh11HiGuf2AQADAgADcwADPQQ",
+      "version": "1.2.5"
+    },
+    "v-03128": {
+      "audio_file_id": "CQACAgUAAxUHaxIrepd-FLFdlUixhtE4DjAAAf1GAAIxIwAC7COQVEGnO2navjwRPQQ",
+      "cached_at": "2026-12-04T02:54:51.764180+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxIre8wqYeRCYKxgAQlLshTMoBwAAvUTaxvsI5BUJy8Tc-EU5o0BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-03225": {
@@ -28030,6 +28410,12 @@
       "last_message_id": 277,
       "published_at": "2026-11-04T08:41:54.139403+00:00"
     },
+    "v-00530": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 422,
+      "published_at": "2026-12-04T02:55:01.972950+00:00"
+    },
     "v-00538": {
       "count": 1,
       "last_cycle": 1,
@@ -28544,6 +28930,12 @@
       "last_cycle": 1,
       "last_message_id": 332,
       "published_at": "2026-11-15T08:53:03.245264+00:00"
+    },
+    "v-01255": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 421,
+      "published_at": "2026-12-04T02:54:59.665540+00:00"
     },
     "v-01267": {
       "count": 1,
@@ -29230,6 +29622,12 @@
       "last_message_id": 107,
       "published_at": "2026-09-30T08:05:06.521533+00:00"
     },
+    "v-02126": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 420,
+      "published_at": "2026-12-04T02:54:57.207022+00:00"
+    },
     "v-02129": {
       "count": 1,
       "last_cycle": 1,
@@ -29518,6 +29916,12 @@
       "last_message_id": 394,
       "published_at": "2026-11-28T09:51:10.007352+00:00"
     },
+    "v-02654": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 419,
+      "published_at": "2026-12-04T02:54:54.433451+00:00"
+    },
     "v-02659": {
       "count": 1,
       "last_cycle": 1,
@@ -29785,6 +30189,12 @@
       "last_message_id": 222,
       "published_at": "2026-10-24T06:54:37.857727+00:00"
     },
+    "v-03128": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 418,
+      "published_at": "2026-12-04T02:54:51.764208+00:00"
+    },
     "v-03225": {
       "count": 1,
       "last_cycle": 1,
@@ -30049,11 +30459,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-03128",
-    "v-02654",
-    "v-02126",
-    "v-01255",
-    "v-00530",
     "v-00271",
     "v-01449",
     "v-01442",
@@ -33164,41 +33569,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261103T090425Z-7f8f3a9d": {
-      "completed_at": "2026-11-03T09:04:42.593974+00:00",
-      "created_at": "2026-11-03T09:04:25.302367+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-02465"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01806"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00225"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01012"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02236"
-        }
-      ],
-      "published_ids": [
-        "v-02465",
-        "v-01806",
-        "v-00225",
-        "v-01012",
-        "v-02236"
-      ],
-      "status": "completed"
-    },
     "20261104T084137Z-2de0d2fa": {
       "completed_at": "2026-11-04T08:41:54.161241+00:00",
       "created_at": "2026-11-04T08:41:37.364340+00:00",
@@ -34211,6 +34581,41 @@
         "v-02470",
         "v-01738",
         "v-00278"
+      ],
+      "status": "completed"
+    },
+    "20261204T025447Z-55ad69b0": {
+      "completed_at": "2026-12-04T02:55:02.002361+00:00",
+      "created_at": "2026-12-04T02:54:47.028700+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-03128"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02654"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02126"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01255"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00530"
+        }
+      ],
+      "published_ids": [
+        "v-03128",
+        "v-02654",
+        "v-02126",
+        "v-01255",
+        "v-00530"
       ],
       "status": "completed"
     }
@@ -37207,6 +37612,43 @@
         "v-00278"
       ],
       "run_id": "20261202T235618Z-a7c42388",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-04T02:55:02.002361+00:00",
+      "created_at": "2026-12-04T02:54:47.028700+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-03128"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02654"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02126"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01255"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00530"
+        }
+      ],
+      "published_ids": [
+        "v-03128",
+        "v-02654",
+        "v-02126",
+        "v-01255",
+        "v-00530"
+      ],
+      "run_id": "20261204T025447Z-55ad69b0",
       "status": "completed",
       "unknown_ids": []
     }
