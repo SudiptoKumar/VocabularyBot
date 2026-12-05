@@ -1851,6 +1851,55 @@
         }
       ]
     },
+    "v-00271": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "f2e17fbca513742b08d7edff28f995461a97deab12c9ea2e8e986eb823c64c9b",
+      "antonyms": [
+        {
+          "meaning": "higher than",
+          "word": "above"
+        },
+        {
+          "meaning": "higher than",
+          "word": "over"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "below average",
+        "below sea level",
+        "below the line",
+        "below zero",
+        "below market price"
+      ],
+      "common_mistake_correct": "Use \"below\" for physical or hierarchical positions, e.g., \"see the items below.\"",
+      "common_mistake_wrong": "Use \"under\" instead of \"below\" when referring to a position in a list.",
+      "definition_en": "Something that is at a lower position or level than something else.",
+      "example_bn": "বিড়ালটি টেবিলের নিচে লুকিয়ে ছিল।",
+      "example_en": "The cat hid below the table.",
+      "memory_hook": "Think of a loud \"bellow\" coming from below the ground.",
+      "part_of_speech": "preposition",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "above",
+        "below",
+        "over",
+        "under"
+      ],
+      "quiz_question": "Which word correctly completes the sentence: \"The instructions are ___ the diagram.\"",
+      "short_meaning_en": "under",
+      "synonyms": [
+        {
+          "meaning": "under",
+          "word": "beneath"
+        },
+        {
+          "meaning": "lower than",
+          "word": "under"
+        }
+      ],
+      "word_family": []
+    },
     "v-00277": {
       "antonyms": [],
       "cefr": "",
@@ -8089,6 +8138,46 @@
         }
       ]
     },
+    "v-01197": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "b66a12779465a52dcefa7ddc2ba4d01d0912c3c3aaaab127a9ddd9f0b5d04b75",
+      "antonyms": [],
+      "cefr": "A1",
+      "collocations": [
+        "its purpose",
+        "its size",
+        "its impact",
+        "its role",
+        "its name"
+      ],
+      "common_mistake_correct": "Use \"its\" without an apostrophe for possession, e.g., \"its color\".",
+      "common_mistake_wrong": "Writing \"it's\" when the meaning is possessive.",
+      "definition_en": "Belonging to or associated with it (the thing previously mentioned).",
+      "example_bn": "গাড়িটি তার চাকা হারিয়ে ফেলেছে।",
+      "example_en": "The car lost its wheel.",
+      "memory_hook": "\"its\" = \"it\" + \"s\" – no apostrophe needed.",
+      "part_of_speech": "pronoun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "its",
+        "it's",
+        "it",
+        "its'"
+      ],
+      "quiz_question": "Choose the correct word: \"The dog wagged ___ tail.\"",
+      "short_meaning_en": "its",
+      "synonyms": [],
+      "word_family": [
+        {
+          "type": "pronoun",
+          "word": "it"
+        },
+        {
+          "type": "contraction",
+          "word": "it's"
+        }
+      ]
+    },
     "v-01205": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "401fcc1c878b05eb5c8298fb6aa15c58c6bbf7f596033469a3b926d441962ec5",
@@ -9850,6 +9939,46 @@
         }
       ]
     },
+    "v-01442": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "c138a154f11ad82ca413e86405953f8c67b514785e1971f130ad56d2ac3ff5f5",
+      "antonyms": [],
+      "cefr": "A1",
+      "collocations": [
+        "its own",
+        "its purpose",
+        "its size",
+        "its name",
+        "its location"
+      ],
+      "common_mistake_correct": "use \"it's\" for \"it is\"",
+      "common_mistake_wrong": "its used for \"it is\"",
+      "definition_en": "Belonging to it.",
+      "example_bn": "বিড়ালটি তার লেজের পিছনে ছুটল।",
+      "example_en": "The cat chased its tail.",
+      "memory_hook": "its = it + 's (possessive)",
+      "part_of_speech": "determiner",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "its",
+        "it's",
+        "his",
+        "her"
+      ],
+      "quiz_question": "Which word correctly completes: \"The dog wagged ___ tail.\"",
+      "short_meaning_en": "belonging to it",
+      "synonyms": [],
+      "word_family": [
+        {
+          "type": "pronoun",
+          "word": "it"
+        },
+        {
+          "type": "contraction",
+          "word": "it's"
+        }
+      ]
+    },
     "v-01443": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "54dcbbfa2e9ae28544f511e331f7c0a682ec79a235363a705a5d1eef6ffaed15",
@@ -9893,6 +10022,56 @@
         }
       ],
       "word_family": []
+    },
+    "v-01449": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "29f66d14a927455e87f8aa39aefe04f6716d9171793c1889a4bbe146ac4b4d87",
+      "antonyms": [
+        {
+          "meaning": "not Jewish",
+          "word": "non-Jewish"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "Jewish community",
+        "Jewish tradition",
+        "Jewish holiday",
+        "Jewish state",
+        "Jewish heritage"
+      ],
+      "common_mistake_correct": "Use \"Jewish\" as an adjective (e.g., \"Jewish culture\").",
+      "common_mistake_wrong": "Confusing \"Jewish\" with \"Jew\" as a noun for a person.",
+      "definition_en": "Relating to the Jewish people, culture, or religion.",
+      "example_bn": "সে গত সপ্তাহান্তে একটি ইহুদী বিয়ে উপস্থিত হয়েছিল।",
+      "example_en": "She attended a Jewish wedding last weekend.",
+      "memory_hook": "\"Jew-ish\" sounds like \"you-ish\" – think of something that belongs to you if you were Jewish.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "Christian",
+        "Jewish",
+        "Muslim",
+        "Buddhist"
+      ],
+      "quiz_question": "Which word fits: \"They celebrated a ___ festival.\"",
+      "short_meaning_en": "Jewish",
+      "synonyms": [
+        {
+          "meaning": "pertaining to Hebrew culture",
+          "word": "Hebraic"
+        },
+        {
+          "meaning": "of the people of Israel",
+          "word": "Israelite"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "Judaism"
+        }
+      ]
     },
     "v-01458": {
       "_content_version": "1.2.4",
@@ -22315,6 +22494,60 @@
         }
       ]
     },
+    "v-04211": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "7dfb4491426dddec8e026d994cb6f0b21a4d9cdc904b60310f0509cf2afe52fc",
+      "antonyms": [
+        {
+          "meaning": "selling in large quantities",
+          "word": "wholesale"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "retail price",
+        "retail store",
+        "retail sector",
+        "retail sales",
+        "retail market"
+      ],
+      "common_mistake_correct": "Use \"retail\" as a noun or \"retailing\" as the verb form.",
+      "common_mistake_wrong": "Using \"retail\" as a verb without the -ing form.",
+      "definition_en": "The sale of goods directly to consumers rather than to other businesses.",
+      "example_bn": "দোকানটি খুচরা বিক্রয়ে মনোযোগ দেয়, পাইকারি নয়।",
+      "example_en": "The store focuses on retail rather than wholesale.",
+      "memory_hook": "Retail = \"real tail\" – the end of the sale chain goes to the consumer.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "wholesale",
+        "retail",
+        "manufacturing",
+        "distribution"
+      ],
+      "quiz_question": "Which term refers to selling goods directly to customers?",
+      "short_meaning_en": "selling to consumers",
+      "synonyms": [
+        {
+          "meaning": "selling goods",
+          "word": "merchandising"
+        },
+        {
+          "meaning": "commercial activity",
+          "word": "trade"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "retailer"
+        },
+        {
+          "type": "verb",
+          "word": "retailing"
+        }
+      ]
+    },
     "v-04226": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "4bf11ba558d1c9568ad68a9c6655067e3f645c39c2ee2b19ce33a582dbb11de7",
@@ -23037,6 +23270,14 @@
       "meaning_bn": "আচরণ, স্বভাব",
       "reason": "The Bangla meanings accurately capture the sense of 'behavior'.",
       "source_fingerprint": "860cad96b599e14306ea3f175ae1222e70ae9ce930c2c527666abffb679cd843",
+      "status": "valid"
+    },
+    "v-00271": {
+      "audited_at": "2026-12-05T10:16:41.273810+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "নিচে, নিচের দিকে",
+      "reason": "The supplied meaning accurately reflects the primary sense of the preposition/adverb 'below'.",
+      "source_fingerprint": "f2e17fbca513742b08d7edff28f995461a97deab12c9ea2e8e986eb823c64c9b",
       "status": "valid"
     },
     "v-00278": {
@@ -23807,6 +24048,14 @@
       "source_fingerprint": "1d64c025849e60ce4217367b99814d5535d425f2b9234edc555209914e86fe80",
       "status": "valid"
     },
+    "v-01197": {
+      "audited_at": "2026-12-05T10:16:41.273954+00:00",
+      "confidence": 0.95,
+      "meaning_bn": "যিনি পরিচালনা করেন",
+      "reason": "The meaning conveys the sense of a person who governs or administers, matching the word 'governor'.",
+      "source_fingerprint": "b66a12779465a52dcefa7ddc2ba4d01d0912c3c3aaaab127a9ddd9f0b5d04b75",
+      "status": "valid"
+    },
     "v-01205": {
       "audited_at": "2026-11-26T10:30:06.457474+00:00",
       "confidence": 0.99,
@@ -24031,12 +24280,28 @@
       "source_fingerprint": "320a8d121f3f50dcbc47ec89eb6c3542eae252b2e9abbd55015e62a7fbf18d8c",
       "status": "valid"
     },
+    "v-01442": {
+      "audited_at": "2026-12-05T10:16:41.273899+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "উহার, ইহার, এর",
+      "reason": "The meaning captures the possessive pronoun 'its' in Bengali.",
+      "source_fingerprint": "c138a154f11ad82ca413e86405953f8c67b514785e1971f130ad56d2ac3ff5f5",
+      "status": "valid"
+    },
     "v-01443": {
       "audited_at": "2026-11-08T08:39:10.736308+00:00",
       "confidence": 0.9,
       "meaning_bn": "ইহা স্বয়ং",
       "reason": "The Bangla meaning correctly conveys the reflexive pronoun ‘itself’.",
       "source_fingerprint": "54dcbbfa2e9ae28544f511e331f7c0a682ec79a235363a705a5d1eef6ffaed15",
+      "status": "valid"
+    },
+    "v-01449": {
+      "audited_at": "2026-12-05T10:16:41.273866+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "ইহুদী জাতীয়",
+      "reason": "The Bangla meaning correctly corresponds to the adjective 'Jewish'.",
+      "source_fingerprint": "29f66d14a927455e87f8aa39aefe04f6716d9171793c1889a4bbe146ac4b4d87",
       "status": "valid"
     },
     "v-01458": {
@@ -25607,6 +25872,14 @@
       "source_fingerprint": "e7fed3133ef18e9c9b6d4e33a93dca8554a8e27c422956dec25d58b8f92f34b4",
       "status": "valid"
     },
+    "v-04211": {
+      "audited_at": "2026-12-05T10:16:41.273925+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "খুচরা",
+      "reason": "The term 'Retail' is correctly rendered as 'খুচরা' in Bengali.",
+      "source_fingerprint": "7dfb4491426dddec8e026d994cb6f0b21a4d9cdc904b60310f0509cf2afe52fc",
+      "status": "valid"
+    },
     "v-04226": {
       "audited_at": "2026-11-21T09:16:35.341458+00:00",
       "confidence": 1.0,
@@ -25887,6 +26160,12 @@
       "audio_file_id": "CQACAgUAAxUHastG8Q5kv2FY-Riww8rnbHKht7QAAhMkAALl0VlW7DGoxsaAxSc9BA",
       "cached_at": "2026-10-11T08:21:06.261906+00:00",
       "photo_file_id": "AgACAgUAAxUHastG8cVJVsXRdTrAaAIHYvzNrpgAAmkYaxvl0VlWXw-XW3dXsssBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-00271": {
+      "audio_file_id": "CQACAgUAAxUHaxPkjedT27TnK1FQceng8qnn09oAAqgiAALsI6BUe_a3oJGlYtE9BA",
+      "cached_at": "2026-12-05T10:16:46.066144+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxPkjX8W0omXoF1kRqEpzzxaQdoAAqEaaxvsI6BUdBbAdUlwQBQBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-00277": {
@@ -26524,6 +26803,12 @@
       "photo_file_id": "AgACAgUAAxUHatRudAuNx-QSRXRV1ChgT5JTLIAAArUTaxuNqKlWkJ-EUTkaDm0BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-01197": {
+      "audio_file_id": "CQACAgUAAxUHaxPkmcgoUwfU1e9u_je7kZaNY_AAAq0iAALsI6BUiMQbns1cQm89BA",
+      "cached_at": "2026-12-05T10:16:58.223457+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxPkmVhIqWBwWZPyKxOBPyl3rZwAAqUaaxvsI6BUVQYPw_MUPNIBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-01205": {
       "audio_file_id": "CQACAgUAAxUHawgKMddpGOQx1OkaLIYOxVYeSoIAAmwlAAKwrUFUYxIGYKfnE9k9BA",
       "cached_at": "2026-11-26T10:30:10.025566+00:00",
@@ -26704,10 +26989,22 @@
       "photo_file_id": "AgACAgUAAxUHauAtKDX4zYcdupCIZdlZzgZImIIAAi0caxsz9whXCHyEw-UGfWYBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-01442": {
+      "audio_file_id": "CQACAgUAAxUHaxPkk2QnJXZ327A1aZipWGji0z8AAqoiAALsI6BUz7G_Y1JmatA9BA",
+      "cached_at": "2026-12-05T10:16:52.126433+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxPkk4XTT8AKpouM6cmvR1vXk_cAAqMaaxvsI6BUQXjwPUHN4fIBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-01443": {
       "audio_file_id": "CQACAgUAAxUHavA1N4ePNJiOHzAoM0fBbXEO_dwAAtUnAAIIwIFXWS_mdYuQrfE9BA",
       "cached_at": "2026-11-08T08:39:19.944224+00:00",
       "photo_file_id": "AgACAgUAAxUHavA1N0vmMCsaYuVkumWIsrWfq3IAAvcWaxsIwIFXxrIJDn2P8mkBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01449": {
+      "audio_file_id": "CQACAgUAAxUHaxPkkEhbey-NoPUsMaWHwbBau1EAAqkiAALsI6BUMQOTEKX8FaU9BA",
+      "cached_at": "2026-12-05T10:16:49.137699+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxPkkGP86yuxD0SQWGxbLP--eRQAAqIaaxvsI6BUmKHaMD5_I10BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01458": {
@@ -27996,6 +28293,12 @@
       "version": "1.1.0",
       "voice_file_id": "AwACAgUAAxUHaralFjpKiCug0Suo0T_FaFLqzEkAAiYfAALpIblVRCAX6mf9FJs9BA"
     },
+    "v-04211": {
+      "audio_file_id": "CQACAgUAAxUHaxPkliauuBTqU0yX_ei0qPkX_ycAAqsiAALsI6BUbK5XrFSz0eU9BA",
+      "cached_at": "2026-12-05T10:16:55.135438+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxPklmsDtTo8jFpV0sIv5CRRREoAAqQaaxvsI6BUDI69IruAqzMBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-04226": {
       "audio_file_id": "CQACAgUAAxUHawFhgKclxyhUT6lwCPag5gdFLBoAAgYjAALj4wlUXSbgaEBLX349BA",
       "cached_at": "2026-11-21T09:16:49.355757+00:00",
@@ -28258,6 +28561,12 @@
       "last_cycle": 1,
       "last_message_id": 161,
       "published_at": "2026-10-11T08:21:06.261934+00:00"
+    },
+    "v-00271": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 423,
+      "published_at": "2026-12-05T10:16:46.066171+00:00"
     },
     "v-00277": {
       "count": 1,
@@ -28901,6 +29210,12 @@
       "last_message_id": 190,
       "published_at": "2026-10-18T07:00:05.250601+00:00"
     },
+    "v-01197": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 427,
+      "published_at": "2026-12-05T10:16:58.223480+00:00"
+    },
     "v-01205": {
       "count": 1,
       "last_cycle": 1,
@@ -29083,11 +29398,23 @@
       "last_message_id": 232,
       "published_at": "2026-10-27T04:48:40.651898+00:00"
     },
+    "v-01442": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 425,
+      "published_at": "2026-12-05T10:16:52.126455+00:00"
+    },
     "v-01443": {
       "count": 1,
       "last_cycle": 1,
       "last_message_id": 295,
       "published_at": "2026-11-08T08:39:19.944249+00:00"
+    },
+    "v-01449": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 424,
+      "published_at": "2026-12-05T10:16:49.137728+00:00"
     },
     "v-01458": {
       "count": 1,
@@ -30390,6 +30717,12 @@
       "last_message_id": 53,
       "published_at": "2026-09-25T16:45:11.040092+00:00"
     },
+    "v-04211": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 426,
+      "published_at": "2026-12-05T10:16:55.135465+00:00"
+    },
     "v-04226": {
       "count": 1,
       "last_cycle": 1,
@@ -30459,11 +30792,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-00271",
-    "v-01449",
-    "v-01442",
-    "v-04211",
-    "v-01197",
     "v-02887",
     "v-02793",
     "v-01422",
@@ -33569,41 +33897,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261104T084137Z-2de0d2fa": {
-      "completed_at": "2026-11-04T08:41:54.161241+00:00",
-      "created_at": "2026-11-04T08:41:37.364340+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-00555"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00086"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02733"
-        },
-        {
-          "cycle": 1,
-          "id": "v-03891"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00527"
-        }
-      ],
-      "published_ids": [
-        "v-00555",
-        "v-00086",
-        "v-02733",
-        "v-03891",
-        "v-00527"
-      ],
-      "status": "completed"
-    },
     "20261105T090040Z-fcd8c5b1": {
       "completed_at": "2026-11-05T09:00:55.437008+00:00",
       "created_at": "2026-11-05T09:00:40.140493+00:00",
@@ -34616,6 +34909,41 @@
         "v-02126",
         "v-01255",
         "v-00530"
+      ],
+      "status": "completed"
+    },
+    "20261205T101640Z-3b7d19e6": {
+      "completed_at": "2026-12-05T10:16:58.275893+00:00",
+      "created_at": "2026-12-05T10:16:40.879310+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-00271"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01449"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01442"
+        },
+        {
+          "cycle": 1,
+          "id": "v-04211"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01197"
+        }
+      ],
+      "published_ids": [
+        "v-00271",
+        "v-01449",
+        "v-01442",
+        "v-04211",
+        "v-01197"
       ],
       "status": "completed"
     }
@@ -37649,6 +37977,43 @@
         "v-00530"
       ],
       "run_id": "20261204T025447Z-55ad69b0",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-05T10:16:58.275893+00:00",
+      "created_at": "2026-12-05T10:16:40.879310+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-00271"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01449"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01442"
+        },
+        {
+          "cycle": 1,
+          "id": "v-04211"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01197"
+        }
+      ],
+      "published_ids": [
+        "v-00271",
+        "v-01449",
+        "v-01442",
+        "v-04211",
+        "v-01197"
+      ],
+      "run_id": "20261205T101640Z-3b7d19e6",
       "status": "completed",
       "unknown_ids": []
     }
