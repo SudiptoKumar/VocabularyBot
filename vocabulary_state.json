@@ -5379,6 +5379,68 @@
         }
       ]
     },
+    "v-00825": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "2a83064dbcb2bcebc55496942d297ee2bbae3e25197ec033abb39cde58dad680",
+      "antonyms": [
+        {
+          "meaning": "ordinary",
+          "word": "mundane"
+        },
+        {
+          "meaning": "unexciting",
+          "word": "bland"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "dramatic effect",
+        "dramatic change",
+        "dramatic scene",
+        "dramatic performance",
+        "dramatic irony"
+      ],
+      "common_mistake_correct": "He acted dramatically during the meeting.",
+      "common_mistake_wrong": "He acted dramatic during the meeting.",
+      "definition_en": "Relating to drama; striking or exciting in a way that attracts attention.",
+      "example_bn": "সংবাদে জ্বলন্ত ভবন থেকে নাটকীয় রেসকিউয়ের কথা জানানো হয়েছে।",
+      "example_en": "The news reported a dramatic rescue from the burning building.",
+      "memory_hook": "Dramatic = drama + tic (like a tick of excitement).",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "boring",
+        "exciting",
+        "technical",
+        "quiet"
+      ],
+      "quiz_question": "A dramatic story is usually...",
+      "short_meaning_en": "theatrical",
+      "synonyms": [
+        {
+          "meaning": "dramatic like a play",
+          "word": "theatrical"
+        },
+        {
+          "meaning": "causing strong reaction",
+          "word": "sensational"
+        },
+        {
+          "meaning": "noticeably impressive",
+          "word": "striking"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adverb",
+          "word": "dramatically"
+        },
+        {
+          "type": "noun",
+          "word": "drama"
+        }
+      ]
+    },
     "v-00827": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "8c1f9381ee5ac35b9d8d48bc19ce099fc60df89b0a36d5203d32a7f6239b35d5",
@@ -9666,6 +9728,72 @@
         {
           "type": "adjective",
           "word": "introductory"
+        }
+      ]
+    },
+    "v-01422": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "46b2a711161560b3752f17d78285aca48935c699bdd6115ee1423766a9ac9f74",
+      "antonyms": [
+        {
+          "meaning": "to take out money",
+          "word": "withdraw"
+        },
+        {
+          "meaning": "to use money without expecting profit",
+          "word": "spend"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "invest in",
+        "invest money",
+        "invest heavily",
+        "invest capital",
+        "long‑term investment"
+      ],
+      "common_mistake_correct": "She invested in stocks.",
+      "common_mistake_wrong": "She invested on stocks.",
+      "definition_en": "To put money into a project or asset with the expectation of profit.",
+      "example_bn": "তিনি নবায়নযোগ্য শক্তিতে বিনিয়োগ করার সিদ্ধান্ত নিলেন।",
+      "example_en": "He decided to invest in renewable energy.",
+      "memory_hook": "Invest = IN + VEST (put money into a vest).",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "saving money",
+        "spending money",
+        "putting money to earn profit",
+        "borrowing money"
+      ],
+      "quiz_question": "When you invest, you are...",
+      "short_meaning_en": "put money",
+      "synonyms": [
+        {
+          "meaning": "to provide money for",
+          "word": "fund"
+        },
+        {
+          "meaning": "to supply capital",
+          "word": "finance"
+        },
+        {
+          "meaning": "to assign resources",
+          "word": "allocate"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "investment"
+        },
+        {
+          "type": "noun",
+          "word": "investor"
+        },
+        {
+          "type": "noun",
+          "word": "investing"
         }
       ]
     },
@@ -14643,6 +14771,64 @@
         }
       ]
     },
+    "v-02067": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "446a950b372662aa1afd94abd1f22172c7909e5bd9535c04ae55b1c33c133e8a",
+      "antonyms": [
+        {
+          "meaning": "someone who uses products",
+          "word": "consumer"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "film producer",
+        "music producer",
+        "produce goods",
+        "leading producer",
+        "producer price"
+      ],
+      "common_mistake_correct": "The producer creates the product; the consumer uses it.",
+      "common_mistake_wrong": "The producer of the product is the consumer.",
+      "definition_en": "A person or company that creates or finances a product, especially a film or TV show.",
+      "example_bn": "প্রযোজক ছবির জন্য একজন বিখ্যাত পরিচালককে নিয়োগ করেছেন।",
+      "example_en": "The producer hired a famous director for the movie.",
+      "memory_hook": "Producer = one who produces.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "writes the script",
+        "acts in the movie",
+        "finances and oversees production",
+        "directs the actors"
+      ],
+      "quiz_question": "A film producer mainly...",
+      "short_meaning_en": "creator",
+      "synonyms": [
+        {
+          "meaning": "someone who makes",
+          "word": "maker"
+        },
+        {
+          "meaning": "company that produces goods",
+          "word": "manufacturer"
+        },
+        {
+          "meaning": "originator",
+          "word": "creator"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "production"
+        },
+        {
+          "type": "verb",
+          "word": "produce"
+        }
+      ]
+    },
     "v-02070": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "c861be518d25bb4e2b0100f17bb9edfc2fadf70d17947cd128978e2fd1adb79e",
@@ -19321,6 +19507,68 @@
         }
       ]
     },
+    "v-02793": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "de0be0f1b95ff957495ccf3764fade8071ac98f341395a5b45cdca8f1d7287a8",
+      "antonyms": [
+        {
+          "meaning": "to be uncertain",
+          "word": "doubt"
+        },
+        {
+          "meaning": "to lack trust",
+          "word": "mistrust"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "trust someone",
+        "trust in",
+        "trust the process",
+        "earn trust",
+        "trustworthiness"
+      ],
+      "common_mistake_correct": "",
+      "common_mistake_wrong": "",
+      "definition_en": "To rely on someone or something with confidence.",
+      "example_bn": "আপনি তার উপর গোপনীয়তা রাখার জন্য বিশ্বাস করতে পারেন।",
+      "example_en": "You can trust her to keep the secret.",
+      "memory_hook": "TRUST sounds like 'TRUE + ST' – you believe it’s true.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "ignore them",
+        "rely on them",
+        "argue with them",
+        "avoid them"
+      ],
+      "quiz_question": "If you trust a friend, you...",
+      "short_meaning_en": "rely",
+      "synonyms": [
+        {
+          "meaning": "to depend on",
+          "word": "rely"
+        },
+        {
+          "meaning": "to count on",
+          "word": "depend"
+        },
+        {
+          "meaning": "to trust",
+          "word": "have confidence"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "trustworthy"
+        },
+        {
+          "type": "adjective",
+          "word": "trusted"
+        }
+      ]
+    },
     "v-02796": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "9c530cb067628ad7f4ec20fd8025c5adb1f97f384f3fb7c67462faf44401e4ff",
@@ -19833,6 +20081,68 @@
         {
           "type": "adjective",
           "word": "voluntary"
+        }
+      ]
+    },
+    "v-02887": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "ea69baec5621eca807aff998756c23c9ef8294bcb3a8dff5d868931bafded0cd",
+      "antonyms": [
+        {
+          "meaning": "to refrain from voting",
+          "word": "abstain"
+        },
+        {
+          "meaning": "to be uncertain about a choice",
+          "word": "doubt"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "vote for",
+        "vote against",
+        "vote out",
+        "cast a vote",
+        "voting rights"
+      ],
+      "common_mistake_correct": "I vote for him as president.",
+      "common_mistake_wrong": "I vote him as president.",
+      "definition_en": "To express an opinion by casting a ballot in an election or decision.",
+      "example_bn": "তিনি আগামীকাল প্রার্থীর জন্য ভোট দেবেন।",
+      "example_en": "She will vote for the candidate tomorrow.",
+      "memory_hook": "VOTE = Voice Of The Electorate",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "to speak loudly",
+        "to cast a ballot",
+        "to write a letter",
+        "to run a race"
+      ],
+      "quiz_question": "What does it mean to vote?",
+      "short_meaning_en": "cast ballot",
+      "synonyms": [
+        {
+          "meaning": "to vote by ballot",
+          "word": "ballot"
+        },
+        {
+          "meaning": "to choose by voting",
+          "word": "elect"
+        },
+        {
+          "meaning": "to select by voting",
+          "word": "choose"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "voting"
+        },
+        {
+          "type": "noun",
+          "word": "voter"
         }
       ]
     },
@@ -23704,6 +24014,14 @@
       "source_fingerprint": "f35efa17f267ea6c78a965481e14f4deb1a4782a7ef6072c594f49e0c02089e6",
       "status": "valid"
     },
+    "v-00825": {
+      "audited_at": "2026-12-06T09:57:04.555663+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "নাটকীয়, চমকপ্রদ",
+      "reason": "The meanings accurately capture the adjective 'dramatic' and match the source context.",
+      "source_fingerprint": "2a83064dbcb2bcebc55496942d297ee2bbae3e25197ec033abb39cde58dad680",
+      "status": "valid"
+    },
     "v-00827": {
       "audited_at": "2026-10-23T07:01:58.615699+00:00",
       "confidence": 0.99,
@@ -24246,6 +24564,14 @@
       "meaning_bn": "মধ্যস্থতা, হস্তক্ষেপ",
       "reason": "The Bangla meanings accurately reflect the English noun 'intervention'.",
       "source_fingerprint": "a20411668bf03eca7a7dd1c607193fdff4c9b80649506925df9217b15e293cca",
+      "status": "valid"
+    },
+    "v-01422": {
+      "audited_at": "2026-12-06T09:57:04.555605+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "বিনিয়োগ করা, বিনিয়োগ করতে",
+      "reason": "The meanings accurately describe the verb 'invest' and align with the source data.",
+      "source_fingerprint": "46b2a711161560b3752f17d78285aca48935c699bdd6115ee1423766a9ac9f74",
       "status": "valid"
     },
     "v-01427": {
@@ -24872,6 +25198,14 @@
       "source_fingerprint": "f0462865b86b797fcb972f6cea18d39444ffd91c3f644396437f213e01a7e311",
       "status": "valid"
     },
+    "v-02067": {
+      "audited_at": "2026-12-06T09:57:04.555635+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "উৎপাদক, প্রযোজক",
+      "reason": "The Bangla meanings correctly represent the noun 'producer' as per the source.",
+      "source_fingerprint": "446a950b372662aa1afd94abd1f22172c7909e5bd9535c04ae55b1c33c133e8a",
+      "status": "valid"
+    },
     "v-02070": {
       "audited_at": "2026-10-21T07:08:01.699728+00:00",
       "confidence": 0.97,
@@ -25488,6 +25822,14 @@
       "source_fingerprint": "6ce20fe6c45598be657857507c99498d11b67a367b35f17d6a6d81bcf6276526",
       "status": "corrected"
     },
+    "v-02793": {
+      "audited_at": "2026-12-06T09:57:04.555567+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "বিশ্বাস, প্রত্যয়, নির্ভর, বিশ্বাস করতে",
+      "reason": "The Bangla meanings correctly correspond to the verb 'trust' as given in the source.",
+      "source_fingerprint": "de0be0f1b95ff957495ccf3764fade8071ac98f341395a5b45cdca8f1d7287a8",
+      "status": "valid"
+    },
     "v-02796": {
       "audited_at": "2026-10-13T09:00:56.282798+00:00",
       "confidence": 0.96,
@@ -25543,6 +25885,14 @@
       "reason": "The second fragment contains a typo ('স্বৈচ্ছায়'); corrected to the proper Bangla phrase for the verb sense.",
       "source_fingerprint": "afa3aaa80b5d125f2dd15be793ebf5a4cbf4183fadd87cce4350576504c8ea4c",
       "status": "corrected"
+    },
+    "v-02887": {
+      "audited_at": "2026-12-06T09:57:04.555499+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "মতামত দেওয়া, ভোট দেওয়া, মতামত দিতে",
+      "reason": "The supplied Bangla meanings accurately reflect the verb 'vote' and match the source context.",
+      "source_fingerprint": "ea69baec5621eca807aff998756c23c9ef8294bcb3a8dff5d868931bafded0cd",
+      "status": "valid"
     },
     "v-02890": {
       "audited_at": "2026-12-01T18:48:24.908482+00:00",
@@ -26528,6 +26878,12 @@
       "photo_file_id": "AgACAgUAAxUHar4YUpZdE-6Sb-2hKk7t-4u1WZQAAtoTaxuXRvBVqp17q847zugBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-00825": {
+      "audio_file_id": "CQACAgUAAxUHaxUxfhM7nOp5lO9KTtZ9fwKy06sAAmskAAIOTrFU4VMvs02r2gg9BA",
+      "cached_at": "2026-12-06T09:57:18.966836+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxUxfjC_R2BtIMlNeQq5VAQfpL0AAq4WaxsOTrFUO1mtVZNKHhcBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-00827": {
       "audio_file_id": "CQACAgUAAxUHatsGaj03v2iY6h4OWumXNvVd5_sAAlElAAJQ2thWr4GtqLmB73Q9BA",
       "cached_at": "2026-10-23T07:02:02.742589+00:00",
@@ -26958,6 +27314,12 @@
       "photo_file_id": "AgACAgUAAxUHaraMCORs9UOAlIE9C-f3huFIKCQAAj8RaxvpIblVv0FI1b75k2UBAAMCAANzAAM9BA",
       "version": "1.0.6",
       "voice_file_id": "AwACAgUAAxUHaraMCEBuyP3oE_oWHswRyKtf4xgAAv0eAALpIblV21MbUwZUw7w9BA"
+    },
+    "v-01422": {
+      "audio_file_id": "CQACAgUAAxUHaxUxeXXteKP9NBO3J937r5AGYYMAAmkkAAIOTrFUlbKKjEaUKBE9BA",
+      "cached_at": "2026-12-06T09:57:14.257795+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxUxeUJ1UMTzjJK5WPzSgPtDN_cAAqwWaxsOTrFU601w5WmWj4QBAAMCAANzAAM9BA",
+      "version": "1.2.5"
     },
     "v-01427": {
       "audio_file_id": "CQACAgUAAxUHavbTwy8HEWDpWZt3ppoW12Rg0PsAAvQlAAIeELlXSEuuyn9O0NQ9BA",
@@ -27478,6 +27840,12 @@
       "photo_file_id": "AgACAgUAAxUHavGO1t7MVqwnPz91OTisJGNqd1sAAt4YaxsIwJFXBagDKY1IOY4BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02067": {
+      "audio_file_id": "CQACAgUAAxUHaxUxe6ZXPqMmAAERNCYbIvp0qp3uAAJqJAACDk6xVMLlXvM6qMyCPQQ",
+      "cached_at": "2026-12-06T09:57:16.619642+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxUxfEH0PK1qub5vL91u5eFTRTMAAq0WaxsOTrFU6mSL7asWVzgBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02070": {
       "audio_file_id": "CQACAgUAAxUHathk3QP69wYqZBwXb8Ez_Zs68U0AAmwjAAK63MBW3PJcuaPnw489BA",
       "cached_at": "2026-10-21T07:08:14.267436+00:00",
@@ -27952,6 +28320,12 @@
       "photo_file_id": "AgACAgUAAxUHawa-ioGrU67ri-Pg4fD-mwPZv-kAAh0UaxvZ-zlUK08qT3lQKmQBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02793": {
+      "audio_file_id": "CQACAgUAAxUHaxUxdrGxbPaUzPzaHafuGsfrdHIAAmgkAAIOTrFULX7cdNc53689BA",
+      "cached_at": "2026-12-06T09:57:11.701646+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxUxd7J-6Y6t95eyE7u1l8irz7IAAqsWaxsOTrFUzWjK-sAVmOcBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02796": {
       "audio_file_id": "CQACAgUAAxUHas3zTfvMuSv2ILrkJVlRrgh2PjYAApYkAAI8CXFW2MJBRfQnNDc9BA",
       "cached_at": "2026-10-13T09:01:02.398669+00:00",
@@ -28003,6 +28377,12 @@
       "audio_file_id": "CQACAgUAAxUHauRQVTBsMltxJvZM8JkYzSVXJXcAAmYgAALv5yBXoRAtzZ12fSA9BA",
       "cached_at": "2026-10-30T08:07:50.437245+00:00",
       "photo_file_id": "AgACAgUAAxUHauRQVtz5dgPZ7IwRF53PuojXKUgAAqESaxvv5yBXw5pUcUpqCroBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-02887": {
+      "audio_file_id": "CQACAgUAAxUHaxUxc3blz9kXSF41xIfzeUALX5MAAmckAAIOTrFU_W-gMLx9VQM9BA",
+      "cached_at": "2026-12-06T09:57:09.071100+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxUxdOSTF4b6PatixjmOFe4w8wcAAqoWaxsOTrFUS51O56az9XwBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-02890": {
@@ -28931,6 +29311,12 @@
       "last_message_id": 109,
       "published_at": "2026-10-01T08:22:42.965167+00:00"
     },
+    "v-00825": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 432,
+      "published_at": "2026-12-06T09:57:18.966865+00:00"
+    },
     "v-00827": {
       "count": 1,
       "last_cycle": 1,
@@ -29366,6 +29752,12 @@
       "last_message_id": 39,
       "published_at": "2026-09-25T14:58:17.082587+00:00",
       "quiz_message_id": 40
+    },
+    "v-01422": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 430,
+      "published_at": "2026-12-06T09:57:14.257847+00:00"
     },
     "v-01427": {
       "count": 1,
@@ -29895,6 +30287,12 @@
       "last_message_id": 302,
       "published_at": "2026-11-09T09:13:59.487024+00:00"
     },
+    "v-02067": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 431,
+      "published_at": "2026-12-06T09:57:16.619666+00:00"
+    },
     "v-02070": {
       "count": 1,
       "last_cycle": 1,
@@ -30369,6 +30767,12 @@
       "last_message_id": 382,
       "published_at": "2026-11-25T10:55:07.194948+00:00"
     },
+    "v-02793": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 429,
+      "published_at": "2026-12-06T09:57:11.701675+00:00"
+    },
     "v-02796": {
       "count": 1,
       "last_cycle": 1,
@@ -30424,6 +30828,12 @@
       "last_cycle": 1,
       "last_message_id": 250,
       "published_at": "2026-10-30T08:07:50.437268+00:00"
+    },
+    "v-02887": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 428,
+      "published_at": "2026-12-06T09:57:09.071128+00:00"
     },
     "v-02890": {
       "count": 1,
@@ -30792,11 +31202,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-02887",
-    "v-02793",
-    "v-01422",
-    "v-02067",
-    "v-00825",
     "v-02509",
     "v-02735",
     "v-02318",
@@ -33897,41 +34302,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261105T090040Z-fcd8c5b1": {
-      "completed_at": "2026-11-05T09:00:55.437008+00:00",
-      "created_at": "2026-11-05T09:00:40.140493+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-02893"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00311"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01105"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00399"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01186"
-        }
-      ],
-      "published_ids": [
-        "v-02893",
-        "v-00311",
-        "v-01105",
-        "v-00399",
-        "v-01186"
-      ],
-      "status": "completed"
-    },
     "20261106T085744Z-c70ab157": {
       "completed_at": "2026-11-06T08:58:00.964920+00:00",
       "created_at": "2026-11-06T08:57:44.552546+00:00",
@@ -34944,6 +35314,41 @@
         "v-01442",
         "v-04211",
         "v-01197"
+      ],
+      "status": "completed"
+    },
+    "20261206T095704Z-22052bef": {
+      "completed_at": "2026-12-06T09:57:19.018681+00:00",
+      "created_at": "2026-12-06T09:57:04.064450+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-02887"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02793"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01422"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02067"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00825"
+        }
+      ],
+      "published_ids": [
+        "v-02887",
+        "v-02793",
+        "v-01422",
+        "v-02067",
+        "v-00825"
       ],
       "status": "completed"
     }
@@ -38014,6 +38419,43 @@
         "v-01197"
       ],
       "run_id": "20261205T101640Z-3b7d19e6",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-06T09:57:19.018681+00:00",
+      "created_at": "2026-12-06T09:57:04.064450+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-02887"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02793"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01422"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02067"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00825"
+        }
+      ],
+      "published_ids": [
+        "v-02887",
+        "v-02793",
+        "v-01422",
+        "v-02067",
+        "v-00825"
+      ],
+      "run_id": "20261206T095704Z-22052bef",
       "status": "completed",
       "unknown_ids": []
     }
