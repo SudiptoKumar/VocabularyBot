@@ -12699,6 +12699,72 @@
         }
       ]
     },
+    "v-01759": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "7e47f3c51ff6bb42f192cfd3fd401ae08717079804fd7a7dd9d95eefec78bbbe",
+      "antonyms": [
+        {
+          "meaning": "unpleasant",
+          "word": "nasty"
+        },
+        {
+          "meaning": "disagreeable",
+          "word": "unpleasant"
+        },
+        {
+          "meaning": "impolite",
+          "word": "rude"
+        }
+      ],
+      "cefr": "A1",
+      "collocations": [
+        "nice guy",
+        "nice day",
+        "nice to meet",
+        "nice and",
+        "nice work"
+      ],
+      "common_mistake_correct": "That was nice of you.",
+      "common_mistake_wrong": "That was a nice of you.",
+      "definition_en": "Pleasant, attractive, or giving a good feeling.",
+      "example_bn": "হাঁটার জন্য এটা একটি সুন্দর দিন ছিল।",
+      "example_en": "It was a nice day for a walk.",
+      "memory_hook": "\"Nice\" sounds like \"ice\" – something smooth and pleasant to look at.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "nice",
+        "hard",
+        "cold",
+        "rough"
+      ],
+      "quiz_question": "Which word best matches the meaning \"pleasant\"?",
+      "short_meaning_en": "pleasant",
+      "synonyms": [
+        {
+          "meaning": "agreeable",
+          "word": "pleasant"
+        },
+        {
+          "meaning": "friendly",
+          "word": "kind"
+        },
+        {
+          "meaning": "amiable",
+          "word": "friendly"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adverb",
+          "word": "nicely"
+        },
+        {
+          "type": "noun",
+          "word": "niceness"
+        }
+      ]
+    },
     "v-01764": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "f060fce0327f56bdbc591201bd3c51472b7c85caa216eba407cbbff31c72ee39",
@@ -16439,6 +16505,76 @@
         }
       ]
     },
+    "v-02318": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "07fc0cd569e8453d81ce8068febceea27ee41f0976b59a43b8826bbd9edad791",
+      "antonyms": [
+        {
+          "meaning": "courageous",
+          "word": "brave"
+        },
+        {
+          "meaning": "self‑assured",
+          "word": "confident"
+        },
+        {
+          "meaning": "not scared",
+          "word": "unafraid"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "scared stiff",
+        "scared away",
+        "scared of",
+        "scared to death",
+        "scared shitless"
+      ],
+      "common_mistake_correct": "He is a scared‑off person (use \"scared\" as adjective, not noun).",
+      "common_mistake_wrong": "He is a scared person.",
+      "definition_en": "Feeling fear or anxiety about something.",
+      "example_bn": "অন্ধকারে সে ভয়ভীত ছিল।",
+      "example_en": "She was scared of the dark.",
+      "memory_hook": "\"Scared\" sounds like \"scaredy‑cat\" – a cat that is easily frightened.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "happy",
+        "afraid",
+        "excited",
+        "tired"
+      ],
+      "quiz_question": "If someone is \"scared\", they are:",
+      "short_meaning_en": "afraid",
+      "synonyms": [
+        {
+          "meaning": "fearful",
+          "word": "afraid"
+        },
+        {
+          "meaning": "terrified",
+          "word": "frightened"
+        },
+        {
+          "meaning": "full of fear",
+          "word": "fearful"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "scare"
+        },
+        {
+          "type": "verb",
+          "word": "scaring"
+        },
+        {
+          "type": "adv",
+          "word": "scaredly"
+        }
+      ]
+    },
     "v-02321": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "f46cdbac954979165b895c7f339b08df9ac87a16be7ee126e3054f5d81c0ed09",
@@ -17684,6 +17820,72 @@
         {
           "type": "adjective",
           "word": "speechless"
+        }
+      ]
+    },
+    "v-02509": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "d9189ce024243656432a5c3808a22af80901af6af1212b8252923689b1ac91a2",
+      "antonyms": [
+        {
+          "meaning": "money not spent",
+          "word": "saving"
+        },
+        {
+          "meaning": "money earned",
+          "word": "income"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "spending money",
+        "spending habits",
+        "spending spree",
+        "spending limit",
+        "spending power"
+      ],
+      "common_mistake_correct": "I am spending money to buy a new phone.",
+      "common_mistake_wrong": "I am spending to buy a new phone.",
+      "definition_en": "The amount of money used for purchases or other costs.",
+      "example_bn": "এই মাসের আমার খরচ গত মাসের চেয়ে বেশি ছিল।",
+      "example_en": "My spending this month was higher than last month.",
+      "memory_hook": "Think of \"spend\" + \"ing\" = the act of using money.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "saving money",
+        "earning money",
+        "using money",
+        "receiving money"
+      ],
+      "quiz_question": "What does \"spending\" mean?",
+      "short_meaning_en": "expense",
+      "synonyms": [
+        {
+          "meaning": "cost",
+          "word": "expense"
+        },
+        {
+          "meaning": "expenditure",
+          "word": "outlay"
+        },
+        {
+          "meaning": "price paid",
+          "word": "cost"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "spend"
+        },
+        {
+          "type": "noun",
+          "word": "spender"
+        },
+        {
+          "type": "adj",
+          "word": "spent"
         }
       ]
     },
@@ -18958,6 +19160,64 @@
         }
       ],
       "word_family": []
+    },
+    "v-02735": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "519156cd04a8fe54200014950a140744d5e845ca59582b7676bdf9bd5ff8f159",
+      "antonyms": [
+        {
+          "meaning": "the day before today",
+          "word": "yesterday"
+        },
+        {
+          "meaning": "the day after today",
+          "word": "tomorrow"
+        }
+      ],
+      "cefr": "A1",
+      "collocations": [
+        "today’s news",
+        "today’s weather",
+        "today’s date",
+        "today only",
+        "today afternoon"
+      ],
+      "common_mistake_correct": "I will go to the market today.",
+      "common_mistake_wrong": "I will go to the market to day.",
+      "definition_en": "The present day; the time that is happening now.",
+      "example_bn": "আজ আমার একটি মিটিং আছে।",
+      "example_en": "I have a meeting today.",
+      "memory_hook": "\"Today\" sounds like \"to day\" – you go to the day that is happening now.",
+      "part_of_speech": "adverb",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "yesterday",
+        "tomorrow",
+        "today",
+        "later"
+      ],
+      "quiz_question": "Which word means \"the present day\"?",
+      "short_meaning_en": "now",
+      "synonyms": [
+        {
+          "meaning": "at this moment",
+          "word": "now"
+        },
+        {
+          "meaning": "at present",
+          "word": "currently"
+        },
+        {
+          "meaning": "the current day",
+          "word": "this day"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "determiner",
+          "word": "today’s"
+        }
+      ]
     },
     "v-02737": {
       "_content_version": "1.2.4",
@@ -21104,6 +21364,72 @@
         {
           "type": "noun",
           "word": "confessor"
+        }
+      ]
+    },
+    "v-03184": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "02e5228bc080785ec5619fe41b5dbdc8d1f73e15cede66e98169f13d7b03a4c3",
+      "antonyms": [
+        {
+          "meaning": "meet expectations",
+          "word": "satisfy"
+        },
+        {
+          "meaning": "make happy",
+          "word": "please"
+        },
+        {
+          "meaning": "give hope",
+          "word": "encourage"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "disappoint someone",
+        "disappoint expectations",
+        "disappoint greatly",
+        "disappointingly",
+        "disappoint the team"
+      ],
+      "common_mistake_correct": "I was disappointed with the news (use \"disappointed\" for feeling, \"disappoint\" for action).",
+      "common_mistake_wrong": "I was disappointed by the news.",
+      "definition_en": "To fail to meet someone's hopes or expectations.",
+      "example_bn": "সিনেমাটি অনেক ভক্তকে নিরাশ করেছে।",
+      "example_en": "The movie disappointed many fans.",
+      "memory_hook": "\"Dis‑appoint\" = remove an appointment, so you remove hope.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "to praise them",
+        "to meet their hopes",
+        "to fail their hopes",
+        "to ignore them"
+      ],
+      "quiz_question": "What does it mean to \"disappoint\" someone?",
+      "short_meaning_en": "let down",
+      "synonyms": [
+        {
+          "meaning": "fail to satisfy",
+          "word": "let down"
+        },
+        {
+          "meaning": "cause disappointment",
+          "word": "dismay"
+        },
+        {
+          "meaning": "reduce hope",
+          "word": "discourage"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "disappointment"
+        },
+        {
+          "type": "adj",
+          "word": "disappointing"
         }
       ]
     },
@@ -24942,6 +25268,14 @@
       "source_fingerprint": "d65b9ac2f935b9a98c7ef097d464f40f19e7dcc7645d5ab175684c818a793a8f",
       "status": "valid"
     },
+    "v-01759": {
+      "audited_at": "2026-12-07T11:02:15.706666+00:00",
+      "confidence": 0.97,
+      "meaning_bn": "সুন্দর, আনন্দ দায়ক",
+      "reason": "The supplied meanings accurately reflect the common senses of “nice”.",
+      "source_fingerprint": "7e47f3c51ff6bb42f192cfd3fd401ae08717079804fd7a7dd9d95eefec78bbbe",
+      "status": "valid"
+    },
     "v-01764": {
       "audited_at": "2026-11-14T08:39:38.343334+00:00",
       "confidence": 0.99,
@@ -25422,6 +25756,14 @@
       "source_fingerprint": "518cfc74b29f50926f92cd47d1137a92a36bc2632e9f12dd6f88a38240e0efd2",
       "status": "valid"
     },
+    "v-02318": {
+      "audited_at": "2026-12-07T11:02:15.706603+00:00",
+      "confidence": 0.95,
+      "meaning_bn": "ভয়ভীত, ভীত",
+      "reason": "The supplied Bangla meanings contain nonsensical terms ('কট্টমচ', 'ভয়ান') and do not correspond to the English word 'scared'. The appropriate Bengali translations are ভয়ভীত or ভীত.",
+      "source_fingerprint": "ebccc01148b0dbbd34d110ba438cd69cadda47e2e49c0b0299f9be1c3b3fee49",
+      "status": "corrected"
+    },
     "v-02321": {
       "audited_at": "2026-10-30T08:07:42.212198+00:00",
       "confidence": 0.99,
@@ -25590,6 +25932,14 @@
       "source_fingerprint": "077ff2de95ea7303f56152313e5a9524b97e1a444cd118fd9ef8c5bfab9d48ed",
       "status": "valid"
     },
+    "v-02509": {
+      "audited_at": "2026-12-07T11:02:15.390649+00:00",
+      "confidence": 0.95,
+      "meaning_bn": "খরচ • ব্যয়",
+      "reason": "‘অতিবাহন’ is unrelated to the meaning of “spending”; the appropriate Bengali senses are খরচ or ব্যয়.",
+      "source_fingerprint": "52e63a93e63700bb245bdf5869026c9d161953b6ed20f6e556213844c0689656",
+      "status": "corrected"
+    },
     "v-02543": {
       "audited_at": "2026-10-08T08:28:35.597019+00:00",
       "confidence": 0.98,
@@ -25756,6 +26106,14 @@
       "meaning_bn": "প্রতি, দিকে, তো",
       "reason": "The Bangla meanings correspond to common prepositional uses of 'to' such as toward, at, and the particle 'to'.",
       "source_fingerprint": "a4c0f2582875185cbabd02593d9c42a8f8fc8acee37c27b1aeb2d3f1bf01bd8f",
+      "status": "valid"
+    },
+    "v-02735": {
+      "audited_at": "2026-12-07T11:02:15.390707+00:00",
+      "confidence": 0.98,
+      "meaning_bn": "আজ, অদ্য",
+      "reason": "Both “আজ” and the archaic “অদ্য” correctly convey the meaning of “today”.",
+      "source_fingerprint": "519156cd04a8fe54200014950a140744d5e845ca59582b7676bdf9bd5ff8f159",
       "status": "valid"
     },
     "v-02737": {
@@ -26012,6 +26370,14 @@
       "meaning_bn": "স্বীকার করতে",
       "reason": "The Bangla meaning accurately reflects the verb ‘to confess’ as given in the source context.",
       "source_fingerprint": "d4fe1102eae2cdb3264aad0027607dfcfa5a808e1569363809cb6b441766babb",
+      "status": "valid"
+    },
+    "v-03184": {
+      "audited_at": "2026-12-07T11:02:15.706698+00:00",
+      "confidence": 0.96,
+      "meaning_bn": "নিরাশ হতে",
+      "reason": "For the verb “to disappoint”, “নিরাশ হতে” is an acceptable Bengali translation.",
+      "source_fingerprint": "02e5228bc080785ec5619fe41b5dbdc8d1f73e15cede66e98169f13d7b03a4c3",
       "status": "valid"
     },
     "v-03227": {
@@ -27618,6 +27984,12 @@
       "photo_file_id": "AgACAgUAAxUHasIFB9l3lhWsItcgi6G8JMa2NlgAAg4YaxtCJRBW8qm8ewixVxgBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-01759": {
+      "audio_file_id": "CQACAgUAAxUHaxaSRVmB4935Tn3zcEe-6KZZfegAAmgnAAJPsbFUayRTI7pGaBU9BA",
+      "cached_at": "2026-12-07T11:02:30.765348+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxaSRiXiSkrHsRcklLoMCUrBEvgAAmIVaxtPsbFUvznRoQhNPPgBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-01764": {
       "audio_file_id": "CQACAgUAAxUHavgeU8vLF1gXW6X8DDTO7yzSWFoAAmImAAKZZsBXdNBcTdXqxi09BA",
       "cached_at": "2026-11-14T08:39:47.795358+00:00",
@@ -28008,6 +28380,12 @@
       "photo_file_id": "AgACAgUAAxUHauAtIZV5Gva0WeYcb1rplZGPZIwAAiocaxsz9whX-kAzitl_HXkBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02318": {
+      "audio_file_id": "CQACAgUAAxUHaxaSQlZtt7GbnP4n9zh3X9V8pxgAAmcnAAJPsbFU99b8lYe7i6w9BA",
+      "cached_at": "2026-12-07T11:02:27.663073+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxaSQ8BUKWQDHLUq-sQMOPkqe2YAAmEVaxtPsbFU1fvwfSLo7k8BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02321": {
       "audio_file_id": "CQACAgUAAxUHauRQUQptNwFIU9sfDsNCWHJpJ4gAAmQgAALv5yBX5Wn70sHNdbY9BA",
       "cached_at": "2026-10-30T08:07:45.811337+00:00",
@@ -28132,6 +28510,12 @@
       "audio_file_id": "CQACAgUAAxUHavGO1J2fsz6aewnn_PyxaEeWNZYAAg8jAAIIwJFX01uiNYnaiBM9BA",
       "cached_at": "2026-11-09T09:13:56.832716+00:00",
       "photo_file_id": "AgACAgUAAxUHavGO1BOvlnaRtR_4UAmoFFewF1UAAt0YaxsIwJFXSqCPAAG8j73nAQADAgADcwADPQQ",
+      "version": "1.2.5"
+    },
+    "v-02509": {
+      "audio_file_id": "CQACAgUAAxUHaxaSPDCxcZyetR4cG0ybRJVTltMAAmUnAAJPsbFUhQT4GupJX0Y9BA",
+      "cached_at": "2026-12-07T11:02:21.306469+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxaSPCOBshN1aQXT-KkF7xlQENwAAl8VaxtPsbFUQ6T1-9jv6ToBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-02543": {
@@ -28264,6 +28648,12 @@
       "audio_file_id": "CQACAgUAAxUHaurvy_QeZMrdY0ZQtcZHaNFe_98AAmwjAALlPlhXP4P16yN8gyo9BA",
       "cached_at": "2026-11-04T08:41:48.340382+00:00",
       "photo_file_id": "AgACAgUAAxUHaurvy8CbPK47TQyvjb6FAakqAhIAAjkVaxvlPlhXMioyf0D6o5QBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-02735": {
+      "audio_file_id": "CQACAgUAAxUHaxaSPxCkhAF3mTedqc8HV_DKM5MAAmYnAAJPsbFUoa4RuuxM0sA9BA",
+      "cached_at": "2026-12-07T11:02:24.474732+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxaSP4veiw1wXLYIcGUjK_8x-cgAAmAVaxtPsbFUgd7XvF62Bw0BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-02737": {
@@ -28479,6 +28869,12 @@
       "audio_file_id": "CQACAgUAAxUHaxIrepd-FLFdlUixhtE4DjAAAf1GAAIxIwAC7COQVEGnO2navjwRPQQ",
       "cached_at": "2026-12-04T02:54:51.764180+00:00",
       "photo_file_id": "AgACAgUAAxUHaxIre8wqYeRCYKxgAQlLshTMoBwAAvUTaxvsI5BUJy8Tc-EU5o0BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-03184": {
+      "audio_file_id": "CQACAgUAAxUHaxaSSGvROykH_CJ6dffTBTviAAEBAAJpJwACT7GxVNyFWv7HIl2HPQQ",
+      "cached_at": "2026-12-07T11:02:33.717377+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxaSSemjoWY1g3X65AVh_wUQsiEAAmMVaxtPsbFUDsVqkPz2CuUBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-03225": {
@@ -30063,6 +30459,12 @@
       "last_message_id": 127,
       "published_at": "2026-10-04T07:49:27.941754+00:00"
     },
+    "v-01759": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 436,
+      "published_at": "2026-12-07T11:02:30.765370+00:00"
+    },
     "v-01764": {
       "count": 1,
       "last_cycle": 1,
@@ -30455,6 +30857,12 @@
       "last_message_id": 229,
       "published_at": "2026-10-27T04:48:34.106001+00:00"
     },
+    "v-02318": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 435,
+      "published_at": "2026-12-07T11:02:27.663095+00:00"
+    },
     "v-02321": {
       "count": 1,
       "last_cycle": 1,
@@ -30580,6 +30988,12 @@
       "last_cycle": 1,
       "last_message_id": 301,
       "published_at": "2026-11-09T09:13:56.832740+00:00"
+    },
+    "v-02509": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 433,
+      "published_at": "2026-12-07T11:02:21.306494+00:00"
     },
     "v-02543": {
       "count": 1,
@@ -30712,6 +31126,12 @@
       "last_cycle": 1,
       "last_message_id": 275,
       "published_at": "2026-11-04T08:41:48.340410+00:00"
+    },
+    "v-02735": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 434,
+      "published_at": "2026-12-07T11:02:24.474758+00:00"
     },
     "v-02737": {
       "count": 1,
@@ -30931,6 +31351,12 @@
       "last_cycle": 1,
       "last_message_id": 418,
       "published_at": "2026-12-04T02:54:51.764208+00:00"
+    },
+    "v-03184": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 437,
+      "published_at": "2026-12-07T11:02:33.717399+00:00"
     },
     "v-03225": {
       "count": 1,
@@ -31202,11 +31628,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-02509",
-    "v-02735",
-    "v-02318",
-    "v-01759",
-    "v-03184",
     "v-02189",
     "v-01042",
     "v-04009",
@@ -34302,41 +34723,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261106T085744Z-c70ab157": {
-      "completed_at": "2026-11-06T08:58:00.964920+00:00",
-      "created_at": "2026-11-06T08:57:44.552546+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-02838"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01813"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02112"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02711"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01497"
-        }
-      ],
-      "published_ids": [
-        "v-02838",
-        "v-01813",
-        "v-02112",
-        "v-02711",
-        "v-01497"
-      ],
-      "status": "completed"
-    },
     "20261107T082422Z-78b6cb43": {
       "completed_at": "2026-11-07T08:24:39.919769+00:00",
       "created_at": "2026-11-07T08:24:22.879834+00:00",
@@ -35349,6 +35735,41 @@
         "v-01422",
         "v-02067",
         "v-00825"
+      ],
+      "status": "completed"
+    },
+    "20261207T110214Z-595d205b": {
+      "completed_at": "2026-12-07T11:02:33.768961+00:00",
+      "created_at": "2026-12-07T11:02:14.562388+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-02509"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02735"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02318"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01759"
+        },
+        {
+          "cycle": 1,
+          "id": "v-03184"
+        }
+      ],
+      "published_ids": [
+        "v-02509",
+        "v-02735",
+        "v-02318",
+        "v-01759",
+        "v-03184"
       ],
       "status": "completed"
     }
@@ -38456,6 +38877,43 @@
         "v-00825"
       ],
       "run_id": "20261206T095704Z-22052bef",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-07T11:02:33.768961+00:00",
+      "created_at": "2026-12-07T11:02:14.562388+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-02509"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02735"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02318"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01759"
+        },
+        {
+          "cycle": 1,
+          "id": "v-03184"
+        }
+      ],
+      "published_ids": [
+        "v-02509",
+        "v-02735",
+        "v-02318",
+        "v-01759",
+        "v-03184"
+      ],
+      "run_id": "20261207T110214Z-595d205b",
       "status": "completed",
       "unknown_ids": []
     }
