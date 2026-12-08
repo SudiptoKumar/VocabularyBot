@@ -5905,6 +5905,72 @@
         }
       ]
     },
+    "v-00882": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "2ae25367ee45e95d9dc5ac180ef63f5ec03a673e5d1fc315b9b5e76d7a77550f",
+      "antonyms": [
+        {
+          "meaning": "keep",
+          "word": "retain"
+        },
+        {
+          "meaning": "keep safe",
+          "word": "preserve"
+        },
+        {
+          "meaning": "maintain",
+          "word": "keep"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "eliminate waste",
+        "eliminate errors",
+        "eliminate a candidate",
+        "eliminate from",
+        "eliminate risk"
+      ],
+      "common_mistake_correct": "eliminate (verb)",
+      "common_mistake_wrong": "eliminate (as a noun)",
+      "definition_en": "To remove or get rid of something completely.",
+      "example_bn": "কোম্পানি সব অপ্রয়োজনীয় খরচ বাদ দিয়েছে।",
+      "example_en": "The company eliminated all unnecessary expenses.",
+      "memory_hook": "‘Eliminate’ sounds like ‘e‑limit’, think of taking the limit off – removing it.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "to add more",
+        "to keep it",
+        "to remove it",
+        "to ignore it"
+      ],
+      "quiz_question": "What does it mean to eliminate something?",
+      "short_meaning_en": "remove",
+      "synonyms": [
+        {
+          "meaning": "remove completely",
+          "word": "eradicate"
+        },
+        {
+          "meaning": "throw away",
+          "word": "discard"
+        },
+        {
+          "meaning": "take away",
+          "word": "remove"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "elimination"
+        },
+        {
+          "type": "adjective",
+          "word": "eliminative"
+        }
+      ]
+    },
     "v-00897": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "ea93d142350767e22116865eb822156abe86190bfcbae985a0d8c3bcffeb7b1e",
@@ -7070,6 +7136,68 @@
         {
           "type": "verb",
           "word": "featured"
+        }
+      ]
+    },
+    "v-01042": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "d80a4a9a00a30d81b325323e75e8ea21c9b042961cc9d5c424c4eeced31019bd",
+      "antonyms": [
+        {
+          "meaning": "let die of hunger",
+          "word": "starve"
+        },
+        {
+          "meaning": "take away needed things",
+          "word": "deprive"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "feed the baby",
+        "feed the animals",
+        "feed into",
+        "feed on",
+        "feed a habit"
+      ],
+      "common_mistake_correct": "feed",
+      "common_mistake_wrong": "feed up",
+      "definition_en": "To give food to a person or animal.",
+      "example_bn": "তিনি দিনে দুবার বিড়ালকে খাবার দেন।",
+      "example_en": "She feeds the cat twice a day.",
+      "memory_hook": "You ‘feed’ a pet, you don’t ‘feed up’ a person – feeding is giving food.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "to give food",
+        "to wash clothes",
+        "to write a letter",
+        "to drive a car"
+      ],
+      "quiz_question": "What does the verb ‘feed’ mean?",
+      "short_meaning_en": "give food",
+      "synonyms": [
+        {
+          "meaning": "provide with food",
+          "word": "nourish"
+        },
+        {
+          "meaning": "provide something needed",
+          "word": "supply"
+        },
+        {
+          "meaning": "give something",
+          "word": "provide"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "feeding"
+        },
+        {
+          "type": "noun",
+          "word": "feeder"
         }
       ]
     },
@@ -15786,6 +15914,59 @@
         }
       ]
     },
+    "v-02189": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "365c9855e99412cb21c9e906b030d35b7db8fe1303fb13d06ad9a13dce36ed54",
+      "antonyms": [],
+      "cefr": "B1",
+      "collocations": [
+        "remote region",
+        "region of interest",
+        "in the region",
+        "regional development",
+        "region's economy"
+      ],
+      "common_mistake_correct": "region",
+      "common_mistake_wrong": "reason",
+      "definition_en": "A distinct area or part of a country or the world.",
+      "example_bn": "দেশের উত্তরাঞ্চল খুব পাহাড়ি।",
+      "example_en": "The northern region of the country is very mountainous.",
+      "memory_hook": "‘Re‑gion’ sounds like ‘area’ – think of a ‘re‑gion’ of land.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "reason",
+        "region",
+        "season",
+        "seasonal"
+      ],
+      "quiz_question": "Which word means a distinct area?",
+      "short_meaning_en": "area",
+      "synonyms": [
+        {
+          "meaning": "a region distinguished by some characteristic",
+          "word": "zone"
+        },
+        {
+          "meaning": "a particular part of a place",
+          "word": "area"
+        },
+        {
+          "meaning": "an administrative region",
+          "word": "district"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "regional"
+        },
+        {
+          "type": "adverb",
+          "word": "regionally"
+        }
+      ]
+    },
     "v-02210": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "194106d3e45f6823c1cb2fd2eee183923f3ff7e3b76244d9a565f8227c88b9e5",
@@ -18610,6 +18791,64 @@
         {
           "type": "noun",
           "word": "technologist"
+        }
+      ]
+    },
+    "v-02660": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "c3d1103a7a270f05a9ee6cc20e0e814a55d4ee0d29487a65d4ca0b18c954a650",
+      "antonyms": [
+        {
+          "meaning": "a fully grown person",
+          "word": "adult"
+        },
+        {
+          "meaning": "a person younger than a teen",
+          "word": "child"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "teen years",
+        "teen drama",
+        "teen angst",
+        "teen culture",
+        "teenager"
+      ],
+      "common_mistake_correct": "teen (noun)",
+      "common_mistake_wrong": "teen (verb)",
+      "definition_en": "A person who is between 13 and 19 years old.",
+      "example_bn": "টিনটি কনসার্ট নিয়ে উচ্ছ্বসিত ছিল।",
+      "example_en": "The teen was excited about the concert.",
+      "memory_hook": "‘Teen’ ends with ‘een’ like ‘teen‑age’, reminding you it’s an age group.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "0‑5 years",
+        "13‑19 years",
+        "20‑30 years",
+        "30‑40 years"
+      ],
+      "quiz_question": "What age range does a teen cover?",
+      "short_meaning_en": "young adolescent",
+      "synonyms": [
+        {
+          "meaning": "a young person in the teenage years",
+          "word": "adolescent"
+        },
+        {
+          "meaning": "a young person",
+          "word": "youth"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "teenage"
+        },
+        {
+          "type": "noun",
+          "word": "teenager"
         }
       ]
     },
@@ -22935,6 +23174,55 @@
         }
       ]
     },
+    "v-04009": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "cf4bc5b41ca26cca420580a6f7b861ec38e23e26bcddeacf94d660a68a2c20c7",
+      "antonyms": [],
+      "cefr": "A1",
+      "collocations": [
+        "wear gloves",
+        "rubber gloves",
+        "protective gloves",
+        "gloves off",
+        "pair of gloves"
+      ],
+      "common_mistake_correct": "gloves (plural) for two hands",
+      "common_mistake_wrong": "glove (singular) for both hands",
+      "definition_en": "A covering for the hand with separate sections for each finger.",
+      "example_bn": "গরম পাত্র হ্যান্ডেল করার সময় দস্তানা পরুন।",
+      "example_en": "Wear gloves when you handle hot pans.",
+      "memory_hook": "‘Gloves’ are for two hands – just add an ‘s’.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "covering the hands",
+        "covering the feet",
+        "covering the head",
+        "covering the ears"
+      ],
+      "quiz_question": "What are gloves used for?",
+      "short_meaning_en": "hand covering",
+      "synonyms": [
+        {
+          "meaning": "hand covering without separate fingers",
+          "word": "mittens"
+        },
+        {
+          "meaning": "protective clothing for hands",
+          "word": "handwear"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "glove"
+        },
+        {
+          "type": "adjective",
+          "word": "gloved"
+        }
+      ]
+    },
     "v-04022": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "37d13d9419500095121564f3d5ab80c00bfd3530c373d5e7369fef2863ac6df4",
@@ -24404,6 +24692,14 @@
       "source_fingerprint": "6e2b00aa4a2783e523ec1ebcb0987d57ef2915eefcaee806a119a353aa777243",
       "status": "valid"
     },
+    "v-00882": {
+      "audited_at": "2026-12-08T12:51:59.720477+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "বাদ দেওয়া, পরিহার করা",
+      "reason": "The meaning accurately reflects the verb 'eliminate'.",
+      "source_fingerprint": "2ae25367ee45e95d9dc5ac180ef63f5ec03a673e5d1fc315b9b5e76d7a77550f",
+      "status": "valid"
+    },
     "v-00897": {
       "audited_at": "2026-09-27T00:35:50.172618+00:00",
       "confidence": 0.96,
@@ -24554,6 +24850,14 @@
       "meaning_bn": "পণ্যের বিশেষ বৈশিষ্ট্য",
       "reason": "The Bangla meaning accurately reflects the primary sense of 'feature' as a special characteristic of a product.",
       "source_fingerprint": "66099a38404322304241538dd7e375386fe123f8f4547700cc5e5c0ae408feeb",
+      "status": "valid"
+    },
+    "v-01042": {
+      "audited_at": "2026-12-08T12:51:59.720370+00:00",
+      "confidence": 0.98,
+      "meaning_bn": "খাওয়ানো, খাবার খাওয়াতে",
+      "reason": "The Bangla meaning correctly defines the verb 'feed' as to give food.",
+      "source_fingerprint": "d80a4a9a00a30d81b325323e75e8ea21c9b042961cc9d5c424c4eeced31019bd",
       "status": "valid"
     },
     "v-01055": {
@@ -25660,6 +25964,14 @@
       "source_fingerprint": "68c0ddcf081f2badf1ce887125f9986403b55060135139e2b68bd73d01dd487e",
       "status": "corrected"
     },
+    "v-02189": {
+      "audited_at": "2026-12-08T12:51:59.720299+00:00",
+      "confidence": 0.95,
+      "meaning_bn": "অঞ্চল • অঞ্চলভাগ",
+      "reason": "The supplied Bangla meaning 'অমনোযোগী, অগ্রাহ্য করে।' corresponds to 'neglect' or 'ignore', which does not match the English headword 'region'.",
+      "source_fingerprint": "8cf97c680ccd81c4d0fe2c6c69875b361bf3f51ad2825a451cfef053276c8f91",
+      "status": "corrected"
+    },
     "v-02210": {
       "audited_at": "2026-11-01T08:46:46.907423+00:00",
       "confidence": 0.99,
@@ -26026,6 +26338,14 @@
       "meaning_bn": "প্রযুক্তিবিদ্যা, প্রয়োগশাস্ত্র",
       "reason": "The supplied Bangla meanings correctly correspond to the English word 'technology'.",
       "source_fingerprint": "726265d32660636c31f2d10772d6c2b93b5cb7adc417bc88dc2f8a6a81d71ea7",
+      "status": "valid"
+    },
+    "v-02660": {
+      "audited_at": "2026-12-08T12:51:59.720440+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "১৩ থেকে ১৯ বছর বয়স",
+      "reason": "The Bangla meaning correctly describes the age range for 'teen'.",
+      "source_fingerprint": "c3d1103a7a270f05a9ee6cc20e0e814a55d4ee0d29487a65d4ca0b18c954a650",
       "status": "valid"
     },
     "v-02668": {
@@ -26562,6 +26882,14 @@
       "meaning_bn": "ধান",
       "reason": "The Bangla term precisely matches the agricultural sense of 'Paddy'.",
       "source_fingerprint": "20d93186962f8b377b9a2d4d5c238170bb2b4c2c9d980376d0cbd06add99a118",
+      "status": "valid"
+    },
+    "v-04009": {
+      "audited_at": "2026-12-08T12:51:59.720404+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "দস্তানা",
+      "reason": "The meaning accurately translates the noun 'Gloves'.",
+      "source_fingerprint": "cf4bc5b41ca26cca420580a6f7b861ec38e23e26bcddeacf94d660a68a2c20c7",
       "status": "valid"
     },
     "v-04022": {
@@ -27298,6 +27626,12 @@
       "photo_file_id": "AgACAgUAAxUHawFheuCBsgj9rXE4FEFj-TTnT9YAAjweaxvj4wlUMpiekcmPhEgBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-00882": {
+      "audio_file_id": "CQACAgUAAxUHaxf9gFEswZT46p3WJ0Px00A_s34AAlEpAAKfOcFUARmM_PQAAdqDPQQ",
+      "cached_at": "2026-12-08T12:52:16.832059+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxf9gCLc9uZKovdOXajqfUAQYYwAAt4UaxufOcFUO1LsL7G5Am4BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-00897": {
       "audio_file_id": "CQACAgUAAxUHarhk7ZP7rjyhhqDYwAYXsN76r6QAAnAhAAKcC8lVx8Fpk_tlJwM9BA",
       "cached_at": "2026-09-27T00:35:57.693202+00:00",
@@ -27410,6 +27744,12 @@
       "audio_file_id": "CQACAgUAAxUHasX_AsZ9wXept1vSqNpgEzSL5m0AAnIrAAKIuzFWnkgBGibgGhk9BA",
       "cached_at": "2026-10-07T08:12:51.264130+00:00",
       "photo_file_id": "AgACAgUAAxUHasX_ArdykdEFPj__UDhYTaKC1mAAAlwRaxuIuzFWkSNL9sEobvMBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01042": {
+      "audio_file_id": "CQACAgUAAxUHaxf9dnvUyjWS7I19U7RnnoN6GFkAAk4pAAKfOcFUkO0jE-RWb2s9BA",
+      "cached_at": "2026-12-08T12:52:07.668846+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxf9d2PG-luGSiWxWk6fvNUeef8AAtoUaxufOcFUOF4IxvsRJgkBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01055": {
@@ -28308,6 +28648,12 @@
       "photo_file_id": "AgACAgUAAxUHavrHEXzwKkdse4s1fdkUC1fhc5cAAnEVaxurN9lXAz2aMPb-Vn0BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02189": {
+      "audio_file_id": "CQACAgUAAxUHaxf9c899fTr6n5zsnTZC0QJgzqAAAk0pAAKfOcFUZOh8nYNDszA9BA",
+      "cached_at": "2026-12-08T12:52:04.533084+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxf9dOm8hUKasHsydoA-seGEP4wAAtkUaxufOcFU0BYRe48Kj_ABAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02210": {
       "audio_file_id": "CQACAgUAAxUHaub8fNR5lPEl3tV6_QOHzk86p1AAAhQlAAKd3zlXMWwxJVlh-CU9BA",
       "cached_at": "2026-11-01T08:46:53.387082+00:00",
@@ -28588,6 +28934,12 @@
       "audio_file_id": "CQACAgUAAxUHavgeUBp6afsYBEzK-bnpIwwyFykAAmEmAAKZZsBX1RDNiduMG409BA",
       "cached_at": "2026-11-14T08:39:45.648743+00:00",
       "photo_file_id": "AgACAgUAAxUHavgeUX3maeMBS9RKTYLZuNF5GoIAAv0TaxuZZsBXvfh0lZXUU_QBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-02660": {
+      "audio_file_id": "CQACAgUAAxUHaxf9ff-OFoBZjHFt6L1WB99SRtcAAlApAAKfOcFUUbziMjBZd2k9BA",
+      "cached_at": "2026-12-08T12:52:13.731359+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxf9fPjbiUzloUDReWlQmwc50PoAAt0UaxufOcFUyzDdk51hFGcBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-02668": {
@@ -29043,6 +29395,12 @@
       "audio_file_id": "CQACAgUAAxUHasdUO82MuhOSsuYyA0BLNNft2fMAAkImAAKIuzlWLmbw1wskPs49BA",
       "cached_at": "2026-10-08T08:28:44.010850+00:00",
       "photo_file_id": "AgACAgUAAxUHasdUO0F9qV_SNhhK90T4nWogzUUAAqsTaxuIuzlWPPBeT70FoEABAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-04009": {
+      "audio_file_id": "CQACAgUAAxUHaxf9eaMB16cqFMby4C_sdJUMcroAAk8pAAKfOcFUTar25klTah89BA",
+      "cached_at": "2026-12-08T12:52:10.743949+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxf9egABCJ6G7JttWtYb2kJzeaNaAALbFGsbnznBVC3LztQr8E_-AQADAgADcwADPQQ",
       "version": "1.2.5"
     },
     "v-04022": {
@@ -29762,6 +30120,12 @@
       "last_message_id": 359,
       "published_at": "2026-11-21T09:16:43.435032+00:00"
     },
+    "v-00882": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 442,
+      "published_at": "2026-12-08T12:52:16.832084+00:00"
+    },
     "v-00897": {
       "count": 1,
       "last_cycle": 1,
@@ -29875,6 +30239,12 @@
       "last_cycle": 1,
       "last_message_id": 138,
       "published_at": "2026-10-07T08:12:51.264156+00:00"
+    },
+    "v-01042": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 439,
+      "published_at": "2026-12-08T12:52:07.668873+00:00"
     },
     "v-01055": {
       "count": 1,
@@ -30785,6 +31155,12 @@
       "last_message_id": 336,
       "published_at": "2026-11-16T09:04:18.013963+00:00"
     },
+    "v-02189": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 438,
+      "published_at": "2026-12-08T12:52:04.533114+00:00"
+    },
     "v-02210": {
       "count": 1,
       "last_cycle": 1,
@@ -31066,6 +31442,12 @@
       "last_cycle": 1,
       "last_message_id": 324,
       "published_at": "2026-11-14T08:39:45.648769+00:00"
+    },
+    "v-02660": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 441,
+      "published_at": "2026-12-08T12:52:13.731383+00:00"
     },
     "v-02668": {
       "count": 1,
@@ -31529,6 +31911,12 @@
       "last_message_id": 145,
       "published_at": "2026-10-08T08:28:44.010874+00:00"
     },
+    "v-04009": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 440,
+      "published_at": "2026-12-08T12:52:10.743977+00:00"
+    },
     "v-04022": {
       "count": 1,
       "last_cycle": 1,
@@ -31628,11 +32016,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-02189",
-    "v-01042",
-    "v-04009",
-    "v-02660",
-    "v-00882",
     "v-03648",
     "v-01188",
     "v-02350",
@@ -34723,41 +35106,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261107T082422Z-78b6cb43": {
-      "completed_at": "2026-11-07T08:24:39.919769+00:00",
-      "created_at": "2026-11-07T08:24:22.879834+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-00998"
-        },
-        {
-          "cycle": 1,
-          "id": "v-03609"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02918"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02387"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01629"
-        }
-      ],
-      "published_ids": [
-        "v-00998",
-        "v-03609",
-        "v-02918",
-        "v-02387",
-        "v-01629"
-      ],
-      "status": "completed"
-    },
     "20261108T083910Z-a1dbc08b": {
       "completed_at": "2026-11-08T08:39:25.240792+00:00",
       "created_at": "2026-11-08T08:39:10.109399+00:00",
@@ -35770,6 +36118,41 @@
         "v-02318",
         "v-01759",
         "v-03184"
+      ],
+      "status": "completed"
+    },
+    "20261208T125159Z-f05d7ee1": {
+      "completed_at": "2026-12-08T12:52:16.887879+00:00",
+      "created_at": "2026-12-08T12:51:59.218655+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-02189"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01042"
+        },
+        {
+          "cycle": 1,
+          "id": "v-04009"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02660"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00882"
+        }
+      ],
+      "published_ids": [
+        "v-02189",
+        "v-01042",
+        "v-04009",
+        "v-02660",
+        "v-00882"
       ],
       "status": "completed"
     }
@@ -38914,6 +39297,43 @@
         "v-03184"
       ],
       "run_id": "20261207T110214Z-595d205b",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-08T12:52:16.887879+00:00",
+      "created_at": "2026-12-08T12:51:59.218655+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-02189"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01042"
+        },
+        {
+          "cycle": 1,
+          "id": "v-04009"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02660"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00882"
+        }
+      ],
+      "published_ids": [
+        "v-02189",
+        "v-01042",
+        "v-04009",
+        "v-02660",
+        "v-00882"
+      ],
+      "run_id": "20261208T125159Z-f05d7ee1",
       "status": "completed",
       "unknown_ids": []
     }
