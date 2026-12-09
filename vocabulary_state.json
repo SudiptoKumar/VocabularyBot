@@ -2318,6 +2318,60 @@
         }
       ]
     },
+    "v-00347": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "93d5a09467766500df35391f9b7d6efac6d57fe8630111c67865c667c2fbf477",
+      "antonyms": [
+        {
+          "meaning": "female sibling",
+          "word": "sister"
+        }
+      ],
+      "cefr": "A1",
+      "collocations": [
+        "older brother",
+        "younger brother",
+        "brotherly love",
+        "brother's house",
+        "brotherly advice"
+      ],
+      "common_mistake_correct": "brothers for plural",
+      "common_mistake_wrong": "brother's used for plural",
+      "definition_en": "A male sibling; a man who shares the same parents.",
+      "example_bn": "আমার ভাই বিদেশে থাকে।",
+      "example_en": "My brother lives abroad.",
+      "memory_hook": "Brother starts with \"bro\" like \"brotherhood\"",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "brother",
+        "sister",
+        "father",
+        "uncle"
+      ],
+      "quiz_question": "What does \"ভাই\" mean in English?",
+      "short_meaning_en": "male sibling",
+      "synonyms": [
+        {
+          "meaning": "sibling",
+          "word": "sib"
+        },
+        {
+          "meaning": "brother or sister",
+          "word": "sibling"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "brotherly"
+        },
+        {
+          "type": "noun",
+          "word": "brotherhood"
+        }
+      ]
+    },
     "v-00363": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "9fe726175d313aa9abb982fe9bbc7591d49f0867336d172288001bac759fac1f",
@@ -2807,6 +2861,56 @@
         {
           "type": "noun",
           "word": "centenarian"
+        }
+      ]
+    },
+    "v-00417": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "78b597c09ff810c231dc5b93802d5aefd3c95dbd54e0f3af69cc4903890f2f0f",
+      "antonyms": [
+        {
+          "meaning": "sweet course after a meal",
+          "word": "dessert"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "cold cereal",
+        "cereal bowl",
+        "cereal brand",
+        "cereal aisle",
+        "cereal box"
+      ],
+      "common_mistake_correct": "cereal (food)",
+      "common_mistake_wrong": "serial (meaning sequence) used instead of cereal",
+      "definition_en": "A breakfast food made from processed grains, often eaten with milk.",
+      "example_bn": "সে নাস্তা হিসেবে সিরিয়াল খেয়েছে।",
+      "example_en": "She ate cereal for breakfast.",
+      "memory_hook": "Cereal sounds like \"serial\" but is a food",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "cereal",
+        "serial",
+        "syrup",
+        "coffee"
+      ],
+      "quiz_question": "Which word refers to a breakfast grain food?",
+      "short_meaning_en": "grain food",
+      "synonyms": [
+        {
+          "meaning": "cereal grain",
+          "word": "grain"
+        },
+        {
+          "meaning": "morning meal",
+          "word": "breakfast"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adverb",
+          "word": "cereally"
         }
       ]
     },
@@ -8259,6 +8363,51 @@
         {
           "type": "noun",
           "word": "glassful"
+        }
+      ]
+    },
+    "v-01188": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "cf4bc5b41ca26cca420580a6f7b861ec38e23e26bcddeacf94d660a68a2c20c7",
+      "antonyms": [],
+      "cefr": "A1",
+      "collocations": [
+        "winter glove",
+        "leather glove",
+        "glove compartment",
+        "glove box",
+        "protective glove"
+      ],
+      "common_mistake_correct": "glove for singular, gloves for plural",
+      "common_mistake_wrong": "gloves used for a single item",
+      "definition_en": "A piece of clothing worn on the hand to keep it warm or protected.",
+      "example_bn": "সে গরম দস্তানা পরেছিল।",
+      "example_en": "She wore a warm glove.",
+      "memory_hook": "Glove covers your hand, just like the word sounds",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "glove",
+        "shoe",
+        "hat",
+        "scarf"
+      ],
+      "quiz_question": "What is the English word for \"দস্তানা\"?",
+      "short_meaning_en": "hand covering",
+      "synonyms": [
+        {
+          "meaning": "a type of glove",
+          "word": "mitt"
+        },
+        {
+          "meaning": "clothing for the hand",
+          "word": "handwear"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "gloved"
         }
       ]
     },
@@ -16980,6 +17129,68 @@
         }
       ]
     },
+    "v-02350": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "b8c1671834354835f677d064ef8afe13a3bc7425e995c0cbe4643510f0e7911b",
+      "antonyms": [
+        {
+          "meaning": "let go",
+          "word": "release"
+        },
+        {
+          "meaning": "allow to be free",
+          "word": "let go"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "seize power",
+        "seize assets",
+        "seize control",
+        "seize the opportunity",
+        "seize evidence"
+      ],
+      "common_mistake_correct": "seize implies forceful taking",
+      "common_mistake_wrong": "seize used for gentle taking",
+      "definition_en": "To take hold of something quickly and forcibly.",
+      "example_bn": "পুলিশ অবৈধ মাদক জব্দ করেছিল।",
+      "example_en": "The police seized the illegal drugs.",
+      "memory_hook": "Seize sounds like \"seas\" but means to grab",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "seize",
+        "release",
+        "ignore",
+        "accept"
+      ],
+      "quiz_question": "Which verb means \"জব্দ করা\"?",
+      "short_meaning_en": "grab",
+      "synonyms": [
+        {
+          "meaning": "take quickly",
+          "word": "grab"
+        },
+        {
+          "meaning": "take into control",
+          "word": "capture"
+        },
+        {
+          "meaning": "take away by authority",
+          "word": "confiscate"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "seizure"
+        },
+        {
+          "type": "adjective",
+          "word": "seizable"
+        }
+      ]
+    },
     "v-02370": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "6c0f8fed8314a563e8bb153625df9c270e5c84dddae343105c7aad46d70549bc",
@@ -22335,6 +22546,64 @@
         }
       ]
     },
+    "v-03648": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "226e88d3cbc6d6f07a299b335401e6bedb0b34009809f0ffd11c583ca0c46aa7",
+      "antonyms": [
+        {
+          "meaning": "vegetable life",
+          "word": "plants"
+        }
+      ],
+      "cefr": "A1",
+      "collocations": [
+        "wild animals",
+        "domestic animals",
+        "animal shelter",
+        "animal rights",
+        "animal behavior"
+      ],
+      "common_mistake_correct": "animals (plural)",
+      "common_mistake_wrong": "animal's (possessive) used as plural",
+      "definition_en": "Living beings that are not humans, such as mammals, birds, fish, and insects.",
+      "example_bn": "জুতে অনেক প্রাণী আছে।",
+      "example_en": "The zoo has many animals.",
+      "memory_hook": "ANIMAL + S gives the plural form",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "animal",
+        "plant",
+        "mineral",
+        "vehicle"
+      ],
+      "quiz_question": "Which word means \"প্রাণী\"?",
+      "short_meaning_en": "creatures",
+      "synonyms": [
+        {
+          "meaning": "living beings",
+          "word": "creatures"
+        },
+        {
+          "meaning": "animals, especially larger ones",
+          "word": "beasts"
+        },
+        {
+          "meaning": "the animal life of a region",
+          "word": "fauna"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "animal"
+        },
+        {
+          "type": "adjective",
+          "word": "animalistic"
+        }
+      ]
+    },
     "v-03657": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "b32250094b6c6a5694632316e3fe54c9925a9205b668b31b7a7f21b00298d9a0",
@@ -24252,6 +24521,14 @@
       "source_fingerprint": "3e9ab2da6fb9b62d11e54b348f676adcd87dc0a6a1b2faeeea435c36f8d5ad6c",
       "status": "valid"
     },
+    "v-00347": {
+      "audited_at": "2026-12-09T14:20:10.099114+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "ভাই",
+      "reason": "The Bangla meaning 'ভাই' accurately reflects the English word 'brother'.",
+      "source_fingerprint": "93d5a09467766500df35391f9b7d6efac6d57fe8630111c67865c667c2fbf477",
+      "status": "valid"
+    },
     "v-00363": {
       "audited_at": "2026-10-08T08:28:35.596988+00:00",
       "confidence": 0.99,
@@ -24314,6 +24591,14 @@
       "meaning_bn": "শতাব্দী, শতবর্ষ",
       "reason": "The Bangla translation accurately conveys the meaning of 'century'.",
       "source_fingerprint": "810ed2e38b118e856b87508f38bf9076fae7cb118a5db1b7e4c6ec6354248912",
+      "status": "valid"
+    },
+    "v-00417": {
+      "audited_at": "2026-12-09T14:20:10.099133+00:00",
+      "confidence": 0.97,
+      "meaning_bn": "খাদ্যশস্য",
+      "reason": "The meaning 'খাদ্যশস্য' correctly corresponds to the English noun 'cereal'.",
+      "source_fingerprint": "78b597c09ff810c231dc5b93802d5aefd3c95dbd54e0f3af69cc4903890f2f0f",
       "status": "valid"
     },
     "v-00426": {
@@ -24987,6 +25272,14 @@
       "reason": "The Bangla meanings correctly represent the noun 'glass'.",
       "source_fingerprint": "294724e7470a7190e11ba397e59d547e85b7197e11103540d8731b8436f4c67a",
       "status": "valid"
+    },
+    "v-01188": {
+      "audited_at": "2026-12-09T14:20:09.836815+00:00",
+      "confidence": 0.95,
+      "meaning_bn": "দস্তানা",
+      "reason": "The supplied meaning 'দস্তানা পরানো' describes the verb 'to wear a glove', whereas the headword 'glove' is a noun. The correct Bangla meaning for the noun is 'দস্তানা'.",
+      "source_fingerprint": "763ea851b9a115b4027609022e3197416b2bb79396b383b9d39b448e7899d9ef",
+      "status": "corrected"
     },
     "v-01195": {
       "audited_at": "2026-10-18T06:59:54.276199+00:00",
@@ -26108,6 +26401,14 @@
       "source_fingerprint": "3421e61e8b82c2b580e63e300c03dbc1218807fd427c1c74b9364d021ad497b2",
       "status": "uncertain"
     },
+    "v-02350": {
+      "audited_at": "2026-12-09T14:20:10.099058+00:00",
+      "confidence": 0.95,
+      "meaning_bn": "জব্দ করা",
+      "reason": "The provided Bangla meaning 'বাজেয়াপ্ত করা' is not a standard translation and appears to be a corrupted or misspelled phrase. The correct common Bangla translation for the verb 'seize' is 'জব্দ করা'.",
+      "source_fingerprint": "b5f7c4dca623c83ecac8e6ad1c90cba118a63e5f38d1297ffd23345a99add0a8",
+      "status": "corrected"
+    },
     "v-02370": {
       "audited_at": "2026-09-27T00:35:50.172577+00:00",
       "confidence": 0.97,
@@ -26756,6 +27057,14 @@
       "source_fingerprint": "00111d62c56d0778deb0d52e30421788431fb99bedc12ff5e5f4de9e7cc06f9b",
       "status": "valid"
     },
+    "v-03648": {
+      "audited_at": "2026-12-09T14:20:09.836761+00:00",
+      "confidence": 0.98,
+      "meaning_bn": "প্রাণী",
+      "reason": "The Bangla meaning correctly matches the English headword 'Animals' as a plural noun meaning প্রাণী.",
+      "source_fingerprint": "226e88d3cbc6d6f07a299b335401e6bedb0b34009809f0ffd11c583ca0c46aa7",
+      "status": "valid"
+    },
     "v-03657": {
       "audited_at": "2026-10-07T08:12:46.951619+00:00",
       "confidence": 0.99,
@@ -27260,6 +27569,12 @@
       "photo_file_id": "AgACAgUAAxUHare9LGBuIGuRwc-nOUlyzpbMzb0AAh8TaxvpIcFVjcu7QHRnorkBAAMCAANzAAM9BA",
       "version": "1.2.0"
     },
+    "v-00347": {
+      "audio_file_id": "CQACAgUAAxUHaxljoj7Xf3-soc5mcyuIkIbYmhQAApYkAAKfOclUnk0orWA5ZCk9BA",
+      "cached_at": "2026-12-09T14:20:19.718886+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxljo6TdNOIDLpNi0dHjEhdkg4wAAmEUaxufOclUEsTjF2Y52QEBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-00363": {
       "audio_file_id": "CQACAgUAAxUHasdUPc2pvYtguIzDXsEN26pBH4YAAkMmAAKIuzlW5wEu7Fzv53k9BA",
       "cached_at": "2026-10-08T08:28:46.180916+00:00",
@@ -27313,6 +27628,12 @@
       "cached_at": "2026-09-26T23:58:31.359380+00:00",
       "photo_file_id": "AgACAgUAAxUHarhcJkurVjDo0-xeaxyRsAABQ6K6AAIFFGsbnAvJVZrXi-XfM3P3AQADAgADcwADPQQ",
       "version": "1.2.0"
+    },
+    "v-00417": {
+      "audio_file_id": "CQACAgUAAxUHaxljpKJULjLaCQVbVJj9jV1yXPEAApckAAKfOclUTy-irxLOO3c9BA",
+      "cached_at": "2026-12-09T14:20:21.557696+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxljpUrsx0jFbpC2Oy-F1GTr0QQAAmIUaxufOclUTIxO7chBcSsBAAMCAANzAAM9BA",
+      "version": "1.2.5"
     },
     "v-00426": {
       "audio_file_id": "AwACAgUAAxUHarhcKMLjcvGtr7Xli34HoOgJg8MAAlEhAAKcC8lVFII_iylrk5U9BA",
@@ -27857,6 +28178,12 @@
       "audio_file_id": "CQACAgUAAxUHauxFxtF5p3TpkslRtjknPAk9XyQAArQgAALghWBXYXmf7BgZUeE9BA",
       "cached_at": "2026-11-05T09:00:55.401718+00:00",
       "photo_file_id": "AgACAgUAAxUHauxFxtP-Mtv79XUx0BMEzci8Wr0AApQTaxvghWBXwgL9FnM2l1ABAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01188": {
+      "audio_file_id": "CQACAgUAAxUHaxljn0cJmks-oICLssgND3DXQKUAApQkAAKfOclUU7WNEGBXPdk9BA",
+      "cached_at": "2026-12-09T14:20:15.648002+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxljnxuptvpFCDEwh81wYrMn0i4AAl8UaxufOclUA9cMJv51doQBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01195": {
@@ -28756,6 +29083,12 @@
       "photo_file_id": "AgACAgUAAxUHaroinMRrPkqQ4a9XF__mWHGtCVQAAsMSaxtT7NFV17Ocb5hA3l4BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02350": {
+      "audio_file_id": "CQACAgUAAxUHaxljofD2KZSrnI52adj3aFGggqgAApUkAAKfOclUWNdZaSi8L849BA",
+      "cached_at": "2026-12-09T14:20:17.730068+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxljoVOXwE4XCo3pw5wJHEXIwpsAAmAUaxufOclUm3O2pnj-CjYBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02370": {
       "audio_file_id": "CQACAgUAAxUHarhk6xkfr-CmvLQkBOEkbqQrEMQAAm8hAAKcC8lVesu6rnxtd1U9BA",
       "cached_at": "2026-09-27T00:35:55.648403+00:00",
@@ -29295,6 +29628,12 @@
       "photo_file_id": "AgACAgUAAxUHau7gPj0cVJtFVZVcVAT97QaUlz0AArQTaxt0bXFXuxPzP48TYZkBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-03648": {
+      "audio_file_id": "CQACAgUAAxUHaxljnLV0OUTFahJ9El6QjrYbGp8AApMkAAKfOclUu0RNzPRLU749BA",
+      "cached_at": "2026-12-09T14:20:13.626148+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxljne9h6VqRmqhd_6LVnEt7A9kAAl4UaxufOclUy9UEi2y-8ikBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-03657": {
       "audio_file_id": "CQACAgUAAxUHasX_B4cYLo5PX59jESHJAAGGLT2XAAJ0KwACiLsxVuT1A0HEc9Q2PQQ",
       "cached_at": "2026-10-07T08:12:56.208059+00:00",
@@ -29750,6 +30089,12 @@
       "last_message_id": 66,
       "published_at": "2026-09-26T12:40:13.460754+00:00"
     },
+    "v-00347": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 446,
+      "published_at": "2026-12-09T14:20:19.718913+00:00"
+    },
     "v-00363": {
       "count": 1,
       "last_cycle": 1,
@@ -29804,6 +30149,12 @@
       "last_cycle": 1,
       "last_message_id": 76,
       "published_at": "2026-09-26T23:58:31.359406+00:00"
+    },
+    "v-00417": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 447,
+      "published_at": "2026-12-09T14:20:21.557723+00:00"
     },
     "v-00426": {
       "count": 1,
@@ -30355,6 +30706,12 @@
       "last_cycle": 1,
       "last_message_id": 282,
       "published_at": "2026-11-05T09:00:55.401742+00:00"
+    },
+    "v-01188": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 444,
+      "published_at": "2026-12-09T14:20:15.648034+00:00"
     },
     "v-01195": {
       "count": 1,
@@ -31263,6 +31620,12 @@
       "last_message_id": 95,
       "published_at": "2026-09-28T08:17:32.575862+00:00"
     },
+    "v-02350": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 445,
+      "published_at": "2026-12-09T14:20:17.730097+00:00"
+    },
     "v-02370": {
       "count": 1,
       "last_cycle": 1,
@@ -31808,6 +32171,12 @@
       "last_message_id": 289,
       "published_at": "2026-11-07T08:24:31.955968+00:00"
     },
+    "v-03648": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 443,
+      "published_at": "2026-12-09T14:20:13.626178+00:00"
+    },
     "v-03657": {
       "count": 1,
       "last_cycle": 1,
@@ -32016,11 +32385,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-03648",
-    "v-01188",
-    "v-02350",
-    "v-00347",
-    "v-00417",
     "v-02258",
     "v-00932",
     "v-03784",
@@ -35106,41 +35470,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261108T083910Z-a1dbc08b": {
-      "completed_at": "2026-11-08T08:39:25.240792+00:00",
-      "created_at": "2026-11-08T08:39:10.109399+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-03590"
-        },
-        {
-          "cycle": 1,
-          "id": "v-03835"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01443"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01401"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00177"
-        }
-      ],
-      "published_ids": [
-        "v-03590",
-        "v-03835",
-        "v-01443",
-        "v-01401",
-        "v-00177"
-      ],
-      "status": "completed"
-    },
     "20261109T091343Z-129c96f2": {
       "completed_at": "2026-11-09T09:13:59.524299+00:00",
       "created_at": "2026-11-09T09:13:43.798648+00:00",
@@ -36153,6 +36482,41 @@
         "v-04009",
         "v-02660",
         "v-00882"
+      ],
+      "status": "completed"
+    },
+    "20261209T142009Z-6181efb6": {
+      "completed_at": "2026-12-09T14:20:21.591855+00:00",
+      "created_at": "2026-12-09T14:20:09.423795+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-03648"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01188"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02350"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00347"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00417"
+        }
+      ],
+      "published_ids": [
+        "v-03648",
+        "v-01188",
+        "v-02350",
+        "v-00347",
+        "v-00417"
       ],
       "status": "completed"
     }
@@ -39334,6 +39698,43 @@
         "v-00882"
       ],
       "run_id": "20261208T125159Z-f05d7ee1",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-09T14:20:21.591855+00:00",
+      "created_at": "2026-12-09T14:20:09.423795+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-03648"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01188"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02350"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00347"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00417"
+        }
+      ],
+      "published_ids": [
+        "v-03648",
+        "v-01188",
+        "v-02350",
+        "v-00347",
+        "v-00417"
+      ],
+      "run_id": "20261209T142009Z-6181efb6",
       "status": "completed",
       "unknown_ids": []
     }
