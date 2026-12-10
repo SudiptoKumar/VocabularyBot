@@ -1014,6 +1014,55 @@
         }
       ]
     },
+    "v-00135": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "7aca895f0a0fcff8bf282a5f3cd11065b5793289faf4520b8bfc43ac7fffb418",
+      "antonyms": [
+        {
+          "meaning": "nobody",
+          "word": "no one"
+        },
+        {
+          "meaning": "no person",
+          "word": "nobody"
+        }
+      ],
+      "cefr": "A1",
+      "collocations": [
+        "anyone can",
+        "anyone else",
+        "anyone at all",
+        "anyone willing",
+        "anyone interested"
+      ],
+      "common_mistake_correct": "anyone",
+      "common_mistake_wrong": "anyones",
+      "definition_en": "Any person, no matter who they are.",
+      "example_bn": "যে কোন লোক পিয়ানো বাজানো শিখতে পারে।",
+      "example_en": "Anyone can learn to play the piano.",
+      "memory_hook": "Think of \"any one\" – any single person.",
+      "part_of_speech": "pronoun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "Anyone can join the club.",
+        "Anyones can join the club.",
+        "Anyone's can join the club.",
+        "Any one can join the club."
+      ],
+      "quiz_question": "Which sentence is correct?",
+      "short_meaning_en": "any person",
+      "synonyms": [
+        {
+          "meaning": "any person",
+          "word": "anybody"
+        },
+        {
+          "meaning": "any single person",
+          "word": "any one"
+        }
+      ],
+      "word_family": []
+    },
     "v-00144": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "67f8498c0f9fc330b732d0be24f48130c4a4e271309e0eb54b72635570099706",
@@ -6307,6 +6356,68 @@
         {
           "type": "noun",
           "word": "engineering"
+        }
+      ]
+    },
+    "v-00932": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "463871dd6edb09c8865a2beb4004fbe20e1f6f4db961f5986e9d5705ea704c1b",
+      "antonyms": [
+        {
+          "meaning": "be caught",
+          "word": "capture"
+        },
+        {
+          "meaning": "remain",
+          "word": "stay"
+        },
+        {
+          "meaning": "face directly",
+          "word": "confront"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "make an escape",
+        "escape route",
+        "escape plan",
+        "escape from",
+        "narrow escape"
+      ],
+      "common_mistake_correct": "escape",
+      "common_mistake_wrong": "escapse",
+      "definition_en": "To get away from a place or situation that is dangerous or unwanted.",
+      "example_bn": "ক্যাদীরা রাতে পালানোর চেষ্টা করেছিল।",
+      "example_en": "The prisoners tried to escape during the night.",
+      "memory_hook": "Press the Escape key to get out of a problem – that’s an \"escape\".",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "He will escape the cake.",
+        "She escaped the city last night.",
+        "They escape the book.",
+        "We escape the music."
+      ],
+      "quiz_question": "Which sentence uses \"escape\" correctly?",
+      "short_meaning_en": "flee",
+      "synonyms": [
+        {
+          "meaning": "run away",
+          "word": "flee"
+        },
+        {
+          "meaning": "avoid capture",
+          "word": "evade"
+        },
+        {
+          "meaning": "break free",
+          "word": "get away"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "escaping"
         }
       ]
     },
@@ -16611,6 +16722,59 @@
         }
       ]
     },
+    "v-02258": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "4c690e99b5f99fa8c6a491591ffe3b5adfcd785d94b43eaee579544be1f53269",
+      "antonyms": [
+        {
+          "meaning": "negative profit",
+          "word": "loss"
+        },
+        {
+          "meaning": "shortfall",
+          "word": "deficit"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "generate revenue",
+        "revenue stream",
+        "total revenue",
+        "revenue growth",
+        "revenue target"
+      ],
+      "common_mistake_correct": "revenue",
+      "common_mistake_wrong": "revanue",
+      "definition_en": "The money a government or company receives from taxes, sales, or services.",
+      "example_bn": "কোম্পানির রাজস্ব গত বছর ১০% বৃদ্ধি পেয়েছে।",
+      "example_en": "The company's revenue increased by 10% last year.",
+      "memory_hook": "Think of revving an engine to earn money: rev‑engine = revenue.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "expenses",
+        "income",
+        "taxes",
+        "debt"
+      ],
+      "quiz_question": "What does \"revenue\" mean?",
+      "short_meaning_en": "income",
+      "synonyms": [
+        {
+          "meaning": "money received",
+          "word": "income"
+        },
+        {
+          "meaning": "profits",
+          "word": "earnings"
+        },
+        {
+          "meaning": "total receipts",
+          "word": "takings"
+        }
+      ],
+      "word_family": []
+    },
     "v-02275": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "acf00d3e6646cda8439fdb1056b9ecac9240558375ecdc5a3ee7327eb5c415ae",
@@ -17548,6 +17712,72 @@
         {
           "type": "noun",
           "word": "sheeting"
+        }
+      ]
+    },
+    "v-02398": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "0f2016f1040627c02dd51c8d8142a4528f0d356738ae1723233f33157cc61280",
+      "antonyms": [
+        {
+          "meaning": "fail to hit",
+          "word": "miss"
+        },
+        {
+          "meaning": "hold back",
+          "word": "refrain"
+        },
+        {
+          "meaning": "stay away",
+          "word": "avoid"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "shoot a gun",
+        "shoot a video",
+        "shoot photos",
+        "shoot arrows",
+        "shoot down"
+      ],
+      "common_mistake_correct": "shoot",
+      "common_mistake_wrong": "shout",
+      "definition_en": "To fire a gun, arrow, or other projectile.",
+      "example_bn": "তিনি রেঞ্জে লক্ষ্যবস্তুতে গুলি করবেন।",
+      "example_en": "He will shoot the target at the range.",
+      "memory_hook": "Shoot sounds like “shoo” – send something out fast.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "She will shoot a picture with her phone.",
+        "She will shoot a cake for the party.",
+        "She will shoot a song on the radio.",
+        "She will shoot a book."
+      ],
+      "quiz_question": "Choose the correct use of \"shoot\".",
+      "short_meaning_en": "fire",
+      "synonyms": [
+        {
+          "meaning": "discharge a weapon",
+          "word": "fire"
+        },
+        {
+          "meaning": "release a projectile",
+          "word": "discharge"
+        },
+        {
+          "meaning": "shoot forcefully",
+          "word": "blast"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "shooting"
+        },
+        {
+          "type": "noun",
+          "word": "shooter"
         }
       ]
     },
@@ -22842,6 +23072,55 @@
         }
       ]
     },
+    "v-03784": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "1ae87ace8b2991812f592ead2eb7d4b221132e3866b903a8920dcfb4a6e54738",
+      "antonyms": [],
+      "cefr": "A2",
+      "collocations": [
+        "raise eyebrows",
+        "thick eyebrows",
+        "plucked eyebrows",
+        "eyebrow shape",
+        "arched eyebrows"
+      ],
+      "common_mistake_correct": "eyebrow",
+      "common_mistake_wrong": "eye-brow",
+      "definition_en": "The line of hair above the eye.",
+      "example_bn": "সে বিস্ময়ে তার ভ্রু উঁচু করল।",
+      "example_en": "She raised her eyebrows in surprise.",
+      "memory_hook": "It’s the brow that sits over the eye – no hyphen needed.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "She has a thin eye-brow.",
+        "She has a thin eyebrow.",
+        "She has a thin eye brow.",
+        "She has a thin eye-browed."
+      ],
+      "quiz_question": "Which phrase is correct?",
+      "short_meaning_en": "brow",
+      "synonyms": [
+        {
+          "meaning": "forehead hair",
+          "word": "brow"
+        },
+        {
+          "meaning": "same part",
+          "word": "eyebrow"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "eyebrow"
+        },
+        {
+          "type": "noun (plural)",
+          "word": "eyebrows"
+        }
+      ]
+    },
     "v-03794": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "52212bb16447f42c3a01c4a012a32ab408b53998b910f8bcc63ac06de2866a9d",
@@ -24361,6 +24640,14 @@
       "source_fingerprint": "ebb07d122ad933c4a7f7936a624843ef09f60389dbfcbfb8a74f03aed6e83ab3",
       "status": "valid"
     },
+    "v-00135": {
+      "audited_at": "2026-12-10T16:25:52.736334+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "যে কোন লোক",
+      "reason": "The meaning accurately translates ‘anyone’ as ‘any person’.",
+      "source_fingerprint": "7aca895f0a0fcff8bf282a5f3cd11065b5793289faf4520b8bfc43ac7fffb418",
+      "status": "valid"
+    },
     "v-00144": {
       "audited_at": "2026-10-14T07:09:15.322605+00:00",
       "confidence": 0.95,
@@ -25015,6 +25302,14 @@
       "meaning_bn": "চালকযন্ত্র, ইঞ্জিন",
       "reason": "The Bangla meanings correctly describe the noun 'engine' as a machine that drives or powers.",
       "source_fingerprint": "1aef20338137e2d7b9f56c1f576adc748417dd226b342fb125355e9ed2dd1596",
+      "status": "valid"
+    },
+    "v-00932": {
+      "audited_at": "2026-12-10T16:25:52.736272+00:00",
+      "confidence": 0.96,
+      "meaning_bn": "এড়ান, নিষ্কৃতি পাওয়া",
+      "reason": "The Bangla meaning correctly captures the sense of ‘escape’ as to avoid or get away, matching the English word.",
+      "source_fingerprint": "463871dd6edb09c8865a2beb4004fbe20e1f6f4db961f5986e9d5705ea704c1b",
       "status": "valid"
     },
     "v-00938": {
@@ -26329,6 +26624,14 @@
       "source_fingerprint": "b768245a918281cf66f8349a38cffa686127bf6a731b79bd8b7d606fd4412c8e",
       "status": "corrected"
     },
+    "v-02258": {
+      "audited_at": "2026-12-10T16:25:52.736215+00:00",
+      "confidence": 0.97,
+      "meaning_bn": "রাজস্ব • আয়",
+      "reason": "The supplied meaning ‘উদযাটন করা, প্রকাশ করা’ (celebrate, publish) does not correspond to the English word ‘revenue’, which means income or earnings, typically from business or taxes.",
+      "source_fingerprint": "eccd90f0dc85dc30183b21f9bf81c629d457a7e50270f4e96f11a1c784ad0639",
+      "status": "corrected"
+    },
     "v-02275": {
       "audited_at": "2026-10-16T06:46:53.185782+00:00",
       "confidence": 0.99,
@@ -26455,6 +26758,14 @@
       "meaning_bn": "চাদর, পাতা",
       "reason": "Both Bangla senses are valid translations of the noun “sheet”.",
       "source_fingerprint": "874a606e4d1b652b1c6e89d6cf604cd11c49cf240701e742531f9d4065136fe7",
+      "status": "valid"
+    },
+    "v-02398": {
+      "audited_at": "2026-12-10T16:25:52.736316+00:00",
+      "confidence": 0.98,
+      "meaning_bn": "তীর বা গুলি মারা, গুলি চালাতে",
+      "reason": "The Bangla meaning correctly describes the verb ‘shoot’ (to fire an arrow or bullet).",
+      "source_fingerprint": "0f2016f1040627c02dd51c8d8142a4528f0d356738ae1723233f33157cc61280",
       "status": "valid"
     },
     "v-02409": {
@@ -27097,6 +27408,14 @@
       "source_fingerprint": "bc639b776662f317264865a1b3a200eb79e368c4932d0dd7a134732df80f880c",
       "status": "valid"
     },
+    "v-03784": {
+      "audited_at": "2026-12-10T16:25:52.736293+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "চোখের ভ্রু",
+      "reason": "The meaning accurately defines ‘Eye-brow’ as the eyebrow of the eye.",
+      "source_fingerprint": "1ae87ace8b2991812f592ead2eb7d4b221132e3866b903a8920dcfb4a6e54738",
+      "status": "valid"
+    },
     "v-03794": {
       "audited_at": "2026-10-14T07:09:15.047529+00:00",
       "confidence": 1.0,
@@ -27429,6 +27748,12 @@
       "audio_file_id": "CQACAgUAAxUHasIE__OYcrv15PVK3C7GNqGR_X8AAgggAAJCJRBWbthQvH4lQL49BA",
       "cached_at": "2026-10-04T07:49:19.838680+00:00",
       "photo_file_id": "AgACAgUAAxUHasIE_wixQvhnCVKxdvy1oGSzA3sAAgsYaxtCJRBW31-YQDDduW0BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-00135": {
+      "audio_file_id": "CQACAgUAAxUHaxrSoJwfTKCb2S3YkuqBqWYKqiQAArIxAAJhgthUp904iAwGHI09BA",
+      "cached_at": "2026-12-10T16:26:09.272853+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxrSoEs8DctLKvSEfTrKhzGGX1kAAmYXaxthgthUzTem1vOSdzEBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-00144": {
@@ -27975,6 +28300,12 @@
       "audio_file_id": "CQACAgUAAxUHauGq8udSekjrW7cCqlhr699ZYsgAAuklAAIz9xBXoOGeQGJc63c9BA",
       "cached_at": "2026-10-28T07:57:39.349506+00:00",
       "photo_file_id": "AgACAgUAAxUHauGq8mIOjUud66tpOQuWZknv7pQAAkAeaxsz9xBXc9_6qXp368YBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-00932": {
+      "audio_file_id": "CQACAgUAAxUHaxrSl5b7zuNkJp6U2LH66dR2MRkAAq8xAAJhgthU0zKXytEFkic9BA",
+      "cached_at": "2026-12-10T16:26:00.510046+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxrSlw7Ke-nyG9v-SYNB0J_X4qcAAmMXaxthgthUEDb7P7gonxgBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-00938": {
@@ -29029,6 +29360,12 @@
       "photo_file_id": "AgACAgUAAxUHavWFPPVd5eA-TrHybiF6X0LAaz8AAmsUaxui-rBXJmE4yXiJGWcBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02258": {
+      "audio_file_id": "CQACAgUAAxUHaxrSlO5PXhTl6Bo8jFSiPjI9CyEAAq4xAAJhgthUL75Sf9RVx6c9BA",
+      "cached_at": "2026-12-10T16:25:57.393617+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxrSlDE55-2KgZXbGlC5VpHOfUoAAmIXaxthgthUdOHr1n6zansBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02275": {
       "audio_file_id": "CQACAgUAAxUHatHIYtjI23qaPioXT5rkPsh9aQ0AAu0gAALrMolWxB2vLVjbwkg9BA",
       "cached_at": "2026-10-16T06:46:59.667086+00:00",
@@ -29123,6 +29460,12 @@
       "audio_file_id": "CQACAgUAAxUHau7gROJ6k1UHtrZ5X7GWwmxxKkEAArIlAAJ0bXFXzycFXdlVDSk9BA",
       "cached_at": "2026-11-07T08:24:37.068756+00:00",
       "photo_file_id": "AgACAgUAAxUHau7gRPNop4vlkURrh_EMdBMfK08AArYTaxt0bXFXLWqstXN5L0EBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-02398": {
+      "audio_file_id": "CQACAgUAAxUHaxrSnT2x9TiGUmyypCCmoltpYrAAArExAAJhgthUSp3kXWaxwhY9BA",
+      "cached_at": "2026-12-10T16:26:06.198823+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxrSnYMCorgFRhf-KeKgkk3DAgoAAmUXaxthgthUZIQovbJO2zQBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-02409": {
@@ -29664,6 +30007,12 @@
       "photo_file_id": "AgACAgUAAxUHathk2zlpbiG7v2wCji043h_YPkcAAqYcaxu63MBWV2GppnFgD6wBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-03784": {
+      "audio_file_id": "CQACAgUAAxUHaxrSmpsmtoiuBo-f3pm0DHwTnrwAArAxAAJhgthUAbAxjXL1n5M9BA",
+      "cached_at": "2026-12-10T16:26:03.251749+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxrSmkOQzvsEh3K_i_He4sW9WyMAAmQXaxthgthU64aWKim2AZoBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-03794": {
       "audio_file_id": "CQACAgUAAxUHas8qohPoJZtd2-teOJzEshT_etsAAkwgAAIBiXlWaT8x6eCnOpM9BA",
       "cached_at": "2026-10-14T07:09:23.555470+00:00",
@@ -29950,6 +30299,12 @@
       "last_cycle": 1,
       "last_message_id": 124,
       "published_at": "2026-10-04T07:49:19.838707+00:00"
+    },
+    "v-00135": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 452,
+      "published_at": "2026-12-10T16:26:09.272883+00:00"
     },
     "v-00144": {
       "count": 1,
@@ -30500,6 +30855,12 @@
       "last_cycle": 1,
       "last_message_id": 242,
       "published_at": "2026-10-28T07:57:39.349534+00:00"
+    },
+    "v-00932": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 449,
+      "published_at": "2026-12-10T16:26:00.510077+00:00"
     },
     "v-00938": {
       "count": 1,
@@ -31566,6 +31927,12 @@
       "last_message_id": 316,
       "published_at": "2026-11-12T09:22:04.893021+00:00"
     },
+    "v-02258": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 448,
+      "published_at": "2026-12-10T16:25:57.393649+00:00"
+    },
     "v-02275": {
       "count": 1,
       "last_cycle": 1,
@@ -31661,6 +32028,12 @@
       "last_cycle": 1,
       "last_message_id": 291,
       "published_at": "2026-11-07T08:24:37.068786+00:00"
+    },
+    "v-02398": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 451,
+      "published_at": "2026-12-10T16:26:06.198852+00:00"
     },
     "v-02409": {
       "count": 1,
@@ -32208,6 +32581,12 @@
       "last_message_id": 205,
       "published_at": "2026-10-21T07:08:11.872628+00:00"
     },
+    "v-03784": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 450,
+      "published_at": "2026-12-10T16:26:03.251780+00:00"
+    },
     "v-03794": {
       "count": 1,
       "last_cycle": 1,
@@ -32385,11 +32764,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-02258",
-    "v-00932",
-    "v-03784",
-    "v-02398",
-    "v-00135",
     "v-01169",
     "v-03380",
     "v-00967",
@@ -35470,41 +35844,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261109T091343Z-129c96f2": {
-      "completed_at": "2026-11-09T09:13:59.524299+00:00",
-      "created_at": "2026-11-09T09:13:43.798648+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-00169"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01705"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00976"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02506"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02050"
-        }
-      ],
-      "published_ids": [
-        "v-00169",
-        "v-01705",
-        "v-00976",
-        "v-02506",
-        "v-02050"
-      ],
-      "status": "completed"
-    },
     "20261110T092055Z-31082f14": {
       "completed_at": "2026-11-10T09:21:12.046982+00:00",
       "created_at": "2026-11-10T09:20:55.120014+00:00",
@@ -36517,6 +36856,41 @@
         "v-02350",
         "v-00347",
         "v-00417"
+      ],
+      "status": "completed"
+    },
+    "20261210T162552Z-a0cc7beb": {
+      "completed_at": "2026-12-10T16:26:09.307971+00:00",
+      "created_at": "2026-12-10T16:25:52.206429+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-02258"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00932"
+        },
+        {
+          "cycle": 1,
+          "id": "v-03784"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02398"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00135"
+        }
+      ],
+      "published_ids": [
+        "v-02258",
+        "v-00932",
+        "v-03784",
+        "v-02398",
+        "v-00135"
       ],
       "status": "completed"
     }
@@ -39735,6 +40109,43 @@
         "v-00417"
       ],
       "run_id": "20261209T142009Z-6181efb6",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-10T16:26:09.307971+00:00",
+      "created_at": "2026-12-10T16:25:52.206429+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-02258"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00932"
+        },
+        {
+          "cycle": 1,
+          "id": "v-03784"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02398"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00135"
+        }
+      ],
+      "published_ids": [
+        "v-02258",
+        "v-00932",
+        "v-03784",
+        "v-02398",
+        "v-00135"
+      ],
+      "run_id": "20261210T162552Z-a0cc7beb",
       "status": "completed",
       "unknown_ids": []
     }
