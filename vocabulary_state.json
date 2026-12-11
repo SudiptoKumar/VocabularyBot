@@ -6483,6 +6483,72 @@
         }
       ]
     },
+    "v-00967": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "325ad006d669f3966deb41f4024413cfafe878cc06b3c18233f7f17da311f1e2",
+      "antonyms": [
+        {
+          "meaning": "of low quality",
+          "word": "poor"
+        },
+        {
+          "meaning": "average, not outstanding",
+          "word": "mediocre"
+        },
+        {
+          "meaning": "very bad",
+          "word": "terrible"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "excellent work",
+        "excellent condition",
+        "excellent example",
+        "excellent performance",
+        "excellent choice"
+      ],
+      "common_mistake_correct": "Use \"excellent\" before a noun (e.g., \"excellent work\")",
+      "common_mistake_wrong": "Using \"excellently\" instead of \"excellent\" to describe a noun",
+      "definition_en": "Extremely good; of the highest quality.",
+      "example_bn": "প্রেজেন্টেশনে তিনি চমৎকার কাজ করেছেন।",
+      "example_en": "She did an excellent job on the presentation.",
+      "memory_hook": "If you \"excel\", you are excellent – add the \"-lent\" sound to remember the adjective.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "poor",
+        "excellent",
+        "average",
+        "bad"
+      ],
+      "quiz_question": "Which word best fits: \"_____ performance\"?",
+      "short_meaning_en": "outstanding",
+      "synonyms": [
+        {
+          "meaning": "excellent",
+          "word": "superb"
+        },
+        {
+          "meaning": "remarkably good",
+          "word": "outstanding"
+        },
+        {
+          "meaning": "very impressive",
+          "word": "brilliant"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "excellence"
+        },
+        {
+          "type": "adverb",
+          "word": "excellently"
+        }
+      ]
+    },
     "v-00976": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "d294081126ac51188f43880d0760126f89f29532b831729bc2c4fb8c94021744",
@@ -8284,6 +8350,72 @@
         {
           "type": "verb",
           "word": "geared"
+        }
+      ]
+    },
+    "v-01169": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "b09ba802a988fa7c428857e4f18eb561d1530bd4d7d1dc191af46952e07f34fc",
+      "antonyms": [
+        {
+          "meaning": "someone from an earlier generation",
+          "word": "predecessor"
+        },
+        {
+          "meaning": "someone from a later generation",
+          "word": "successor"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "new generation",
+        "generation gap",
+        "next generation",
+        "generation X",
+        "generation of leaders"
+      ],
+      "common_mistake_correct": "use \"generate\" when you mean to produce something",
+      "common_mistake_wrong": "generation (noun) used where \"generate\" (verb) is needed",
+      "definition_en": "A group of people born and living at about the same time.",
+      "example_bn": "যুব প্রজন্ম পুরোনো প্রজন্মের চেয়ে বেশি প্রযুক্তি‑সচেতন।",
+      "example_en": "The younger generation is more tech‑savvy than the older one.",
+      "memory_hook": "Think of \"gene\" that passes from one generation to the next.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "cohort",
+        "generation",
+        "produce",
+        "leader"
+      ],
+      "quiz_question": "Which word means a group of people born around the same time?",
+      "short_meaning_en": "group",
+      "synonyms": [
+        {
+          "meaning": "a group of similar people",
+          "word": "cohort"
+        },
+        {
+          "meaning": "people of the same age",
+          "word": "age group"
+        },
+        {
+          "meaning": "a period of time",
+          "word": "era"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "generate"
+        },
+        {
+          "type": "adjective",
+          "word": "generational"
+        },
+        {
+          "type": "noun",
+          "word": "generator"
         }
       ]
     },
@@ -16775,6 +16907,72 @@
       ],
       "word_family": []
     },
+    "v-02267": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "2da949955ece24ec599a882a50a8f0d50c28ea2fb36abcea019f3985f7f4cf45",
+      "antonyms": [
+        {
+          "meaning": "incorrect",
+          "word": "wrong"
+        },
+        {
+          "meaning": "not right",
+          "word": "incorrect"
+        },
+        {
+          "meaning": "the opposite direction",
+          "word": "left"
+        }
+      ],
+      "cefr": "A1",
+      "collocations": [
+        "right answer",
+        "human rights",
+        "right now",
+        "right direction",
+        "right to"
+      ],
+      "common_mistake_correct": "Use \"right\" for correctness or direction, not \"rite\"",
+      "common_mistake_wrong": "Mixing up \"right\" (correct) with \"rite\" (ceremony)",
+      "definition_en": "Correct or just; also the opposite of left.",
+      "example_bn": "তোমার উত্তর সঠিক, তবে এখানে ডান দিকটি ভিন্ন।",
+      "example_en": "Your answer is right, but the right side of the road is different here.",
+      "memory_hook": "\"Right\" sounds like \"write\" – you write the right answer.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "left",
+        "right",
+        "rite",
+        "wrong"
+      ],
+      "quiz_question": "Which word means \"correct\"?",
+      "short_meaning_en": "correct",
+      "synonyms": [
+        {
+          "meaning": "free from error",
+          "word": "correct"
+        },
+        {
+          "meaning": "exact",
+          "word": "accurate"
+        },
+        {
+          "meaning": "fair",
+          "word": "just"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adverb",
+          "word": "rightly"
+        },
+        {
+          "type": "noun",
+          "word": "righteousness"
+        }
+      ]
+    },
     "v-02275": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "acf00d3e6646cda8439fdb1056b9ecac9240558375ecdc5a3ee7327eb5c415ae",
@@ -21086,6 +21284,68 @@
         }
       ]
     },
+    "v-02888": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "88c12851c5fe357def790c675208eefbdb0e11995081f9f738e0e68fc6efb82e",
+      "antonyms": [
+        {
+          "meaning": "someone who does not vote",
+          "word": "nonvoter"
+        },
+        {
+          "meaning": "someone who refrains from voting",
+          "word": "abstainer"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "registered voter",
+        "eligible voter",
+        "voter turnout",
+        "voter ID",
+        "voter registration"
+      ],
+      "common_mistake_correct": "Use \"voter\" for the person, \"vote\" for the action",
+      "common_mistake_wrong": "Confusing \"voter\" with \"vote\" (the act)",
+      "definition_en": "A person who casts a vote in an election.",
+      "example_bn": "প্রত্যেক যোগ্য ভোটিদাতাকে নির্বাচনের আগে নিবন্ধন করতে হবে।",
+      "example_en": "Every eligible voter must register before the election.",
+      "memory_hook": "A voter is the one who votes – add the \"‑er\" to remember the person.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "someone who votes",
+        "someone who counts votes",
+        "someone who runs for office",
+        "someone who watches elections"
+      ],
+      "quiz_question": "Who is a \"voter\"?",
+      "short_meaning_en": "elector",
+      "synonyms": [
+        {
+          "meaning": "someone who votes",
+          "word": "elector"
+        },
+        {
+          "meaning": "a person who marks a ballot",
+          "word": "ballot‑caster"
+        },
+        {
+          "meaning": "a voting supporter",
+          "word": "suffragist"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "vote"
+        },
+        {
+          "type": "noun",
+          "word": "voting"
+        }
+      ]
+    },
     "v-02890": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "f5015b35be9d71665a728b1feffeb5edaad0c829da5b2f1e06222648a1b45356",
@@ -22347,6 +22607,68 @@
         {
           "type": "noun",
           "word": "hesitation"
+        }
+      ]
+    },
+    "v-03380": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "1f53d6680c2006400441c3c82d0225bb7d1d02dd4d7998dc65e1652ce60ba65a",
+      "antonyms": [
+        {
+          "meaning": "to lead correctly",
+          "word": "guide"
+        },
+        {
+          "meaning": "to give accurate information",
+          "word": "inform"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "mislead someone",
+        "mislead the public",
+        "mislead deliberately",
+        "mislead about",
+        "mislead with false information"
+      ],
+      "common_mistake_correct": "Use the noun \"misleading\" or the verb \"mislead\"",
+      "common_mistake_wrong": "Using \"mislead\" as a noun (e.g., \"a mislead\")",
+      "definition_en": "To cause someone to have a false or mistaken idea about something.",
+      "example_bn": "বিজ্ঞাপন গ্রাহকদের ভুল ধারণা দিয়ে চালিত করেছিল যে পণ্যটি বিনামূল্যে।",
+      "example_en": "The advertisement misled customers into thinking the product was free.",
+      "memory_hook": "\"Mis-\" means wrong, so \"mis‑lead\" = lead someone the wrong way.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "to guide them",
+        "to inform them",
+        "to deceive them",
+        "to praise them"
+      ],
+      "quiz_question": "What does it mean to \"mislead\" someone?",
+      "short_meaning_en": "deceive",
+      "synonyms": [
+        {
+          "meaning": "to make someone believe something false",
+          "word": "deceive"
+        },
+        {
+          "meaning": "to trick someone",
+          "word": "fool"
+        },
+        {
+          "meaning": "to mislead deliberately",
+          "word": "trick"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "misleading"
+        },
+        {
+          "type": "noun",
+          "word": "misleader"
         }
       ]
     },
@@ -25320,6 +25642,14 @@
       "source_fingerprint": "b8414948ff4d8deaa4c1d65d31c35ae9ff5a14a646d57cf7c8a2791fb021a2b5",
       "status": "valid"
     },
+    "v-00967": {
+      "audited_at": "2026-12-11T17:42:37.715768+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "পরমোৎকৃষ্ট, চমৎকার",
+      "reason": "The meaning correctly reflects the adjective 'excellent'.",
+      "source_fingerprint": "325ad006d669f3966deb41f4024413cfafe878cc06b3c18233f7f17da311f1e2",
+      "status": "valid"
+    },
     "v-00976": {
       "audited_at": "2026-11-09T09:13:44.452374+00:00",
       "confidence": 0.99,
@@ -25543,6 +25873,14 @@
       "reason": "The meaning correctly describes 'gear' as the driving component of a mechanical vehicle.",
       "source_fingerprint": "99198776bc7a387405f2ffe1f34ceaf569493b14121df9f445f0c0cae3d20b53",
       "status": "valid"
+    },
+    "v-01169": {
+      "audited_at": "2026-12-11T17:42:37.715689+00:00",
+      "confidence": 0.95,
+      "meaning_bn": "প্রজন্ম • বংশ • এক সময়ের মানুষজন",
+      "reason": "The supplied meaning 'সমকালীন ব্যক্তি-বর্গ' does not match the common senses of 'generation', which refer to a cohort of people born around the same time or a lineage.",
+      "source_fingerprint": "049b7b3f5196f00beacace7c9b49f7534ab999ee86254151847c854637676f82",
+      "status": "corrected"
     },
     "v-01178": {
       "audited_at": "2026-10-30T08:07:42.212339+00:00",
@@ -26632,6 +26970,14 @@
       "source_fingerprint": "eccd90f0dc85dc30183b21f9bf81c629d457a7e50270f4e96f11a1c784ad0639",
       "status": "corrected"
     },
+    "v-02267": {
+      "audited_at": "2026-12-11T17:42:37.715807+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "সঠিক, ন্যায়সঙ্গত, ডান",
+      "reason": "The supplied meanings correspond to the various senses of the word 'right'.",
+      "source_fingerprint": "2da949955ece24ec599a882a50a8f0d50c28ea2fb36abcea019f3985f7f4cf45",
+      "status": "valid"
+    },
     "v-02275": {
       "audited_at": "2026-10-16T06:46:53.185782+00:00",
       "confidence": 0.99,
@@ -27184,6 +27530,14 @@
       "source_fingerprint": "ea69baec5621eca807aff998756c23c9ef8294bcb3a8dff5d868931bafded0cd",
       "status": "valid"
     },
+    "v-02888": {
+      "audited_at": "2026-12-11T17:42:37.715787+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "নির্বাচক, ভোটিদাতা",
+      "reason": "The Bangla meaning accurately defines the noun 'voter'.",
+      "source_fingerprint": "88c12851c5fe357def790c675208eefbdb0e11995081f9f738e0e68fc6efb82e",
+      "status": "valid"
+    },
     "v-02890": {
       "audited_at": "2026-12-01T18:48:24.908482+00:00",
       "confidence": 0.98,
@@ -27326,6 +27680,14 @@
       "meaning_bn": "দ্বিধা করতে",
       "reason": "The supplied Bangla meaning accurately captures the verb 'to hesitate' as 'দ্বিধা করতে'.",
       "source_fingerprint": "aed5637e24fc79375cca72dda4019b0ccc9bf89719814c3fbd24b7a348b38844",
+      "status": "valid"
+    },
+    "v-03380": {
+      "audited_at": "2026-12-11T17:42:37.715745+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "বিপথে চালিত করতে",
+      "reason": "The Bangla meaning accurately captures the verb 'to mislead' as 'to drive someone off the correct path'.",
+      "source_fingerprint": "1f53d6680c2006400441c3c82d0225bb7d1d02dd4d7998dc65e1652ce60ba65a",
       "status": "valid"
     },
     "v-03413": {
@@ -28314,6 +28676,12 @@
       "photo_file_id": "AgACAgUAAxUHav10GXEqa4bl4qXEQJegvdrQS3kAAvMWaxukzPBXbziEnl0BucQBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-00967": {
+      "audio_file_id": "CQACAgUAAxUHaxw2F4drUmWr_7uiO0Q3ZMAIW30AAk8nAAITVOBUT2Lb6oaqEBQ9BA",
+      "cached_at": "2026-12-11T17:42:48.806622+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxw2GNAg-z2JYydXMjIOmlx0EyYAArsTaxsTVOBUEoVAySgp0O0BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-00976": {
       "audio_file_id": "CQACAgUAAxUHavGO0WfKX3Of0_mNcB63OpWWOioAAg4jAAIIwJFXrv-Mq17jkmg9BA",
       "cached_at": "2026-11-09T09:13:54.223592+00:00",
@@ -28491,6 +28859,12 @@
       "audio_file_id": "CQACAgUAAxUHasX_BezdqVcyffKIQ54XuFa-SqEAAnMrAAKIuzFWea1nUwtLKyQ9BA",
       "cached_at": "2026-10-07T08:12:53.742570+00:00",
       "photo_file_id": "AgACAgUAAxUHasX_BS-Zm494FWee_cjyRbzAWDcAAl0RaxuIuzFWqnAViimB1BcBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01169": {
+      "audio_file_id": "CQACAgUAAxUHaxw2EcIZvUzHgqD-WckqfbRkbVcAAk0nAAITVOBUIJd3BhF-e_A9BA",
+      "cached_at": "2026-12-11T17:42:42.896032+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxw2EvGy4nmF3RJRIENhlHb0NE8AArkTaxsTVOBUwVLTum9PciABAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01178": {
@@ -29366,6 +29740,12 @@
       "photo_file_id": "AgACAgUAAxUHaxrSlDE55-2KgZXbGlC5VpHOfUoAAmIXaxthgthUdOHr1n6zansBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02267": {
+      "audio_file_id": "CQACAgUAAxUHaxw2Hc6sFVHXst6P6gV-tEi7S1gAAlEnAAITVOBUaJb6gM0PWcI9BA",
+      "cached_at": "2026-12-11T17:42:54.227768+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxw2HbAq3dr5pWtsgen3jK3sDEYAAr0TaxsTVOBUZjdo7qQdB8YBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02275": {
       "audio_file_id": "CQACAgUAAxUHatHIYtjI23qaPioXT5rkPsh9aQ0AAu0gAALrMolWxB2vLVjbwkg9BA",
       "cached_at": "2026-10-16T06:46:59.667086+00:00",
@@ -29803,6 +30183,12 @@
       "photo_file_id": "AgACAgUAAxUHaxUxdOSTF4b6PatixjmOFe4w8wcAAqoWaxsOTrFUS51O56az9XwBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02888": {
+      "audio_file_id": "CQACAgUAAxUHaxw2G8QehM-dpG4iowYWet444ukAAlAnAAITVOBUusyHoDkkg2I9BA",
+      "cached_at": "2026-12-11T17:42:51.605646+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxw2G00yVwI-IhW-vLU164XnevIAArwTaxsTVOBUSt0VlIu9UG4BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02890": {
       "audio_file_id": "CQACAgUAAxUHaw8Wgc014Z5HeBJIC08vaOswb4YAAv4kAAI_GnlUxsZew6n6O-w9BA",
       "cached_at": "2026-12-01T18:48:34.425164+00:00",
@@ -29927,6 +30313,12 @@
       "audio_file_id": "CQACAgUAAxUHatXFPJ_9iHCb_S3tLDZUviYlN_0AApIhAAKNqLFWpEGDPVF-Ais9BA",
       "cached_at": "2026-10-19T07:22:37.852617+00:00",
       "photo_file_id": "AgACAgUAAxUHatXFPYmMLS7pNfFqEfUjEQrrBwwAArMVaxuNqLFWT4VnaUy02xwBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-03380": {
+      "audio_file_id": "CQACAgUAAxUHaxw2FaCA9wWhFyHDmowUVcpoRnYAAk4nAAITVOBUPJs4YKWAcxM9BA",
+      "cached_at": "2026-12-11T17:42:45.757217+00:00",
+      "photo_file_id": "AgACAgUAAxUHaxw2FbllEafb-pUbcqafuYlz1u0AAroTaxsTVOBU-5w9hHM1_pEBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-03413": {
@@ -30868,6 +31260,12 @@
       "last_message_id": 344,
       "published_at": "2026-11-18T09:47:05.902016+00:00"
     },
+    "v-00967": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 455,
+      "published_at": "2026-12-11T17:42:48.806652+00:00"
+    },
     "v-00976": {
       "count": 1,
       "last_cycle": 1,
@@ -31049,6 +31447,12 @@
       "last_cycle": 1,
       "last_message_id": 139,
       "published_at": "2026-10-07T08:12:53.742596+00:00"
+    },
+    "v-01169": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 453,
+      "published_at": "2026-12-11T17:42:42.896063+00:00"
     },
     "v-01178": {
       "count": 1,
@@ -31933,6 +32337,12 @@
       "last_message_id": 448,
       "published_at": "2026-12-10T16:25:57.393649+00:00"
     },
+    "v-02267": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 457,
+      "published_at": "2026-12-11T17:42:54.227795+00:00"
+    },
     "v-02275": {
       "count": 1,
       "last_cycle": 1,
@@ -32373,6 +32783,12 @@
       "last_message_id": 428,
       "published_at": "2026-12-06T09:57:09.071128+00:00"
     },
+    "v-02888": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 456,
+      "published_at": "2026-12-11T17:42:51.605673+00:00"
+    },
     "v-02890": {
       "count": 1,
       "last_cycle": 1,
@@ -32500,6 +32916,12 @@
       "last_cycle": 1,
       "last_message_id": 193,
       "published_at": "2026-10-19T07:22:37.852647+00:00"
+    },
+    "v-03380": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 454,
+      "published_at": "2026-12-11T17:42:45.757248+00:00"
     },
     "v-03413": {
       "count": 1,
@@ -32764,11 +33186,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-01169",
-    "v-03380",
-    "v-00967",
-    "v-02888",
-    "v-02267",
     "v-01203",
     "v-04249",
     "v-00754",
@@ -35844,41 +36261,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261110T092055Z-31082f14": {
-      "completed_at": "2026-11-10T09:21:12.046982+00:00",
-      "created_at": "2026-11-10T09:20:55.120014+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-03446"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02967"
-        },
-        {
-          "cycle": 1,
-          "id": "v-04295"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01486"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01115"
-        }
-      ],
-      "published_ids": [
-        "v-03446",
-        "v-02967",
-        "v-04295",
-        "v-01486",
-        "v-01115"
-      ],
-      "status": "completed"
-    },
     "20261111T085406Z-bd576943": {
       "completed_at": "2026-11-11T08:54:20.444545+00:00",
       "created_at": "2026-11-11T08:54:06.010226+00:00",
@@ -36891,6 +37273,41 @@
         "v-03784",
         "v-02398",
         "v-00135"
+      ],
+      "status": "completed"
+    },
+    "20261211T174237Z-cbc1fb63": {
+      "completed_at": "2026-12-11T17:42:54.263779+00:00",
+      "created_at": "2026-12-11T17:42:37.197681+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-01169"
+        },
+        {
+          "cycle": 1,
+          "id": "v-03380"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00967"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02888"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02267"
+        }
+      ],
+      "published_ids": [
+        "v-01169",
+        "v-03380",
+        "v-00967",
+        "v-02888",
+        "v-02267"
       ],
       "status": "completed"
     }
@@ -40146,6 +40563,43 @@
         "v-00135"
       ],
       "run_id": "20261210T162552Z-a0cc7beb",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-11T17:42:54.263779+00:00",
+      "created_at": "2026-12-11T17:42:37.197681+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-01169"
+        },
+        {
+          "cycle": 1,
+          "id": "v-03380"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00967"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02888"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02267"
+        }
+      ],
+      "published_ids": [
+        "v-01169",
+        "v-03380",
+        "v-00967",
+        "v-02888",
+        "v-02267"
+      ],
+      "run_id": "20261211T174237Z-cbc1fb63",
       "status": "completed",
       "unknown_ids": []
     }
