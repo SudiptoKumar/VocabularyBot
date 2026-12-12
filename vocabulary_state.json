@@ -5118,6 +5118,76 @@
         }
       ]
     },
+    "v-00754": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "7c7a60f486ca09563e98f3e4ab3bc361bea1f60b7d688685e5a31e9d8d3c1185",
+      "antonyms": [
+        {
+          "meaning": "fully advanced",
+          "word": "developed"
+        },
+        {
+          "meaning": "fully grown",
+          "word": "mature"
+        },
+        {
+          "meaning": "not developing",
+          "word": "stagnant"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "developing country",
+        "developing economy",
+        "developing skills",
+        "developing story",
+        "developing market"
+      ],
+      "common_mistake_correct": "developing",
+      "common_mistake_wrong": "developed",
+      "definition_en": "in the process of becoming more advanced or mature",
+      "example_bn": "ভারত একটি উন্নয়নশীল দেশ, যার প্রযুক্তি খাত দ্রুত বাড়ছে।",
+      "example_en": "India is a developing country with a fast‑growing tech sector.",
+      "memory_hook": "Think of a \"developing\" film – it’s still being processed.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "The developing city was already modern",
+        "The developing city is still growing",
+        "The developing city has finished its growth",
+        "The developing city is fully mature"
+      ],
+      "quiz_question": "Which phrase correctly uses the word \"developing\"?",
+      "short_meaning_en": "growing",
+      "synonyms": [
+        {
+          "meaning": "coming into view",
+          "word": "emerging"
+        },
+        {
+          "meaning": "gradually developing",
+          "word": "evolving"
+        },
+        {
+          "meaning": "moving forward",
+          "word": "progressing"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "develop"
+        },
+        {
+          "type": "noun",
+          "word": "development"
+        },
+        {
+          "type": "noun",
+          "word": "developer"
+        }
+      ]
+    },
     "v-00756": {
       "antonyms": [],
       "cefr": "B1",
@@ -8757,6 +8827,76 @@
         {
           "type": "contraction",
           "word": "it's"
+        }
+      ]
+    },
+    "v-01203": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "b4ab537af80a9bef56614bc46e63901173c20ad6b2298fa70ea8bf96e7f2d681",
+      "antonyms": [
+        {
+          "meaning": "not large",
+          "word": "small"
+        },
+        {
+          "meaning": "unpretentious",
+          "word": "modest"
+        },
+        {
+          "meaning": "of little importance",
+          "word": "minor"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "grand piano",
+        "grand opening",
+        "grand gesture",
+        "grand total",
+        "grand scheme"
+      ],
+      "common_mistake_correct": "",
+      "common_mistake_wrong": "",
+      "definition_en": "large and impressive in size or style",
+      "example_bn": "হোটেলের একটি বৃহৎ লবির আছে যেখানে স্ফটিকের ঝিলমিল লণ্ঠন আছে।",
+      "example_en": "The hotel has a grand lobby with a crystal chandelier.",
+      "memory_hook": "Think of a \"grand\" palace – it’s huge and impressive.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "small",
+        "modest",
+        "impressive",
+        "minor"
+      ],
+      "quiz_question": "Which word best matches the meaning of \"grand\" in the sentence: \"The theater had a grand interior\"?",
+      "short_meaning_en": "large",
+      "synonyms": [
+        {
+          "meaning": "very large",
+          "word": "huge"
+        },
+        {
+          "meaning": "extremely large",
+          "word": "massive"
+        },
+        {
+          "meaning": "magnificent",
+          "word": "splendid"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adverb",
+          "word": "grandly"
+        },
+        {
+          "type": "noun",
+          "word": "grandeur"
+        },
+        {
+          "type": "adjective",
+          "word": "grander"
         }
       ]
     },
@@ -23568,6 +23708,52 @@
       ],
       "word_family": []
     },
+    "v-03842": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "581ace3e94a2692d6c429c19f11afdd9c8dffc73a8e78d98b8805a57e50a8ca8",
+      "antonyms": [
+        {
+          "meaning": "absence of sound",
+          "word": "silence"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "hoot of an owl",
+        "hoot loudly",
+        "hoot at night",
+        "hoot echo",
+        "hoot sound"
+      ],
+      "common_mistake_correct": "hoot",
+      "common_mistake_wrong": "laugh",
+      "definition_en": "the loud, deep sound made by an owl",
+      "example_bn": "মধ্যরাতে বন থেকে পেঁচার ডাক শোনা গেল।",
+      "example_en": "A hoot echoed through the forest at midnight.",
+      "memory_hook": "Remember that a \"hoot\" is what you hear, not what you say when something is funny.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "Dog",
+        "Owl",
+        "Cat",
+        "Cow"
+      ],
+      "quiz_question": "What animal makes a hoot?",
+      "short_meaning_en": "owl call",
+      "synonyms": [
+        {
+          "meaning": "sound made by an animal",
+          "word": "call"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "hooting"
+        }
+      ]
+    },
     "v-03855": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "e795738650affe75e19818b3792818ff782f94e48b6ef31b911b33203d9cf01b",
@@ -23717,6 +23903,59 @@
         {
           "type": "noun",
           "word": "swimwear"
+        }
+      ]
+    },
+    "v-03881": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "6e8465c62fa1f7407a62d7098d35448f44737fdba58c82605bb8fbb52a6dba67",
+      "antonyms": [],
+      "cefr": "B2",
+      "collocations": [
+        "martial art training",
+        "martial art discipline",
+        "martial art techniques",
+        "martial art school",
+        "martial art competition"
+      ],
+      "common_mistake_correct": "martial art",
+      "common_mistake_wrong": "marshal art",
+      "definition_en": "a system of combat training that emphasizes discipline and technique",
+      "example_bn": "তিনি পাঁচ বছর ধরে মার্শাল আর্ট অনুশীলন করছেন।",
+      "example_en": "He has been practicing martial art for five years.",
+      "memory_hook": "Remember the spelling: \"martial\" like \"martial law\", not \"marshal\" the officer.",
+      "part_of_speech": "phrase",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "marshal art",
+        "martial art",
+        "martial arts",
+        "marshal arts"
+      ],
+      "quiz_question": "Which spelling is correct for the combat system?",
+      "short_meaning_en": "combat sport",
+      "synonyms": [
+        {
+          "meaning": "Japanese martial art",
+          "word": "karate"
+        },
+        {
+          "meaning": "Japanese grappling art",
+          "word": "judo"
+        },
+        {
+          "meaning": "Chinese martial art",
+          "word": "kung fu"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "martial"
+        },
+        {
+          "type": "noun",
+          "word": "martial arts"
         }
       ]
     },
@@ -24442,6 +24681,46 @@
         {
           "type": "plural noun",
           "word": "mangoes"
+        }
+      ]
+    },
+    "v-04249": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "7df3853f9d74b3bf9c4eb6151e50a772fc548de4bbf16ee67fd641541d5a692a",
+      "antonyms": [],
+      "cefr": "A2",
+      "collocations": [
+        "tamarind sauce",
+        "tamarind candy",
+        "tamarind juice",
+        "tamarind soup",
+        "tamarind flavor"
+      ],
+      "common_mistake_correct": "",
+      "common_mistake_wrong": "",
+      "definition_en": "a tropical fruit with a tangy pulp used in cooking and drinks",
+      "example_bn": "সে স্যুপে টক স্বাদের জন্য এক চামচ তেঁতুল যোগ করেছে।",
+      "example_en": "She added a spoonful of tamarind to the soup for a sour kick.",
+      "memory_hook": "Remember \"tam a rind\" – a rind that tastes tangy.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "dessert topping",
+        "sour flavoring",
+        "sweetening drinks",
+        "baking bread"
+      ],
+      "quiz_question": "What is tamarind most commonly used for?",
+      "short_meaning_en": "sour fruit",
+      "synonyms": [],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "tamarind paste"
+        },
+        {
+          "type": "noun",
+          "word": "tamarind juice"
         }
       ]
     },
@@ -25474,6 +25753,14 @@
       "source_fingerprint": "3705c80e2f9d0f911ab7a25ee7dbb53cec52b8e799761914580661f27573d2ba",
       "status": "valid"
     },
+    "v-00754": {
+      "audited_at": "2026-12-12T16:34:10.644409+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "উন্নয়নশীল, উঠতি",
+      "reason": "The Bangla meaning accurately captures the meaning of the English word 'developing'.",
+      "source_fingerprint": "7c7a60f486ca09563e98f3e4ab3bc361bea1f60b7d688685e5a31e9d8d3c1185",
+      "status": "valid"
+    },
     "v-00762": {
       "audited_at": "2026-09-27T00:35:50.172670+00:00",
       "confidence": 0.99,
@@ -25928,6 +26215,14 @@
       "meaning_bn": "যিনি পরিচালনা করেন",
       "reason": "The meaning conveys the sense of a person who governs or administers, matching the word 'governor'.",
       "source_fingerprint": "b66a12779465a52dcefa7ddc2ba4d01d0912c3c3aaaab127a9ddd9f0b5d04b75",
+      "status": "valid"
+    },
+    "v-01203": {
+      "audited_at": "2026-12-12T16:34:10.644299+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "বৃহৎ, প্রধান, চমৎকার",
+      "reason": "The Bangla meaning accurately reflects the senses of the English word 'grand'.",
+      "source_fingerprint": "b4ab537af80a9bef56614bc46e63901173c20ad6b2298fa70ea8bf96e7f2d681",
       "status": "valid"
     },
     "v-01205": {
@@ -27802,6 +28097,14 @@
       "source_fingerprint": "7217b804f19a3699314ebb2472c06a3ccb28176d169bdf04c972577cd5d280bf",
       "status": "valid"
     },
+    "v-03842": {
+      "audited_at": "2026-12-12T16:34:10.644442+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "পেঁচা ডাক",
+      "reason": "The Bangla meaning correctly describes the sound made by a 'Hoot' (owl).",
+      "source_fingerprint": "581ace3e94a2692d6c429c19f11afdd9c8dffc73a8e78d98b8805a57e50a8ca8",
+      "status": "valid"
+    },
     "v-03855": {
       "audited_at": "2026-09-27T00:50:34.245030+00:00",
       "confidence": 0.99,
@@ -27825,6 +28128,14 @@
       "reason": "The meaning matches the noun 'Swimming'.",
       "source_fingerprint": "e1ee7c831a6d2cb723317e9f62dcdde13c508e85a803860a5afd1dc0e96cf0c4",
       "status": "valid"
+    },
+    "v-03881": {
+      "audited_at": "2026-12-12T16:34:10.644476+00:00",
+      "confidence": 0.95,
+      "meaning_bn": "মার্শাল আর্ট",
+      "reason": "The English headword appears to be a typo ('Marshal art' instead of 'martial art'); the Bangla meaning should correspond to 'martial art', which is correctly given as 'মার্শাল আর্ট'.",
+      "source_fingerprint": "6e8465c62fa1f7407a62d7098d35448f44737fdba58c82605bb8fbb52a6dba67",
+      "status": "corrected"
     },
     "v-03891": {
       "audited_at": "2026-11-04T08:41:37.763326+00:00",
@@ -27928,6 +28239,14 @@
       "meaning_bn": "আম",
       "reason": "The Bangla meaning correctly translates the English word 'Mango'.",
       "source_fingerprint": "8f0e4e69bd8264cd2944f5eb913998111b50251c800a788f51d4dae1ea1e747e",
+      "status": "valid"
+    },
+    "v-04249": {
+      "audited_at": "2026-12-12T16:34:10.644376+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "তেঁতুল",
+      "reason": "The Bangla meaning correctly translates the English word 'Tamarind'.",
+      "source_fingerprint": "7df3853f9d74b3bf9c4eb6151e50a772fc548de4bbf16ee67fd641541d5a692a",
       "status": "valid"
     },
     "v-04254": {
@@ -28538,6 +28857,12 @@
       "photo_file_id": "AgACAgUAAxUHavbTy--aQUWLL21aS8JbGRp2bVAAAkMgaxseELlXjexh03d74n0BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-00754": {
+      "audio_file_id": "CQACAgUAAxUHax13keegLvnGBfqPjp8m8PtRPrYAAlYqAAITVOhU2kVUlBsYdN49BA",
+      "cached_at": "2026-12-12T16:34:26.556804+00:00",
+      "photo_file_id": "AgACAgUAAxUHax13ksY8STL1Y01pGSYC68y084cAArUTaxsTVOhUtbzd1pGB6IUBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-00756": {
       "cached_at": "2026-09-25T12:21:26.261504+00:00",
       "photo_file_id": "AgACAgUAAxUHarZnRQbYzJx6Uwxh26x4-FGpzVMAAm8RaxvpIbFVhHFfw5IimW8BAAMCAANzAAM9BA",
@@ -28901,6 +29226,12 @@
       "audio_file_id": "CQACAgUAAxUHaxPkmcgoUwfU1e9u_je7kZaNY_AAAq0iAALsI6BUiMQbns1cQm89BA",
       "cached_at": "2026-12-05T10:16:58.223457+00:00",
       "photo_file_id": "AgACAgUAAxUHaxPkmVhIqWBwWZPyKxOBPyl3rZwAAqUaaxvsI6BUVQYPw_MUPNIBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01203": {
+      "audio_file_id": "CQACAgUAAxUHax13iV8XhfrXu7w2DGVoyplNRVcAAlQqAAITVOhUr6EVehCz2Wg9BA",
+      "cached_at": "2026-12-12T16:34:18.741886+00:00",
+      "photo_file_id": "AgACAgUAAxUHax13iqtwDnFQio6ZOk7m9CrUOxAAArMTaxsTVOhU63P5ie65rjMBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01205": {
@@ -30423,6 +30754,12 @@
       "photo_file_id": "AgACAgUAAxUHavA1NcoU4clWEKcB0_-F1NAaZwIAAvYWaxsIwIFXAAFfBVNtU29GAQADAgADcwADPQQ",
       "version": "1.2.5"
     },
+    "v-03842": {
+      "audio_file_id": "CQACAgUAAxUHax13ld_SGzd8RrahODneT3M_8uYAAlcqAAITVOhUQgRFAv1tRw89BA",
+      "cached_at": "2026-12-12T16:34:30.312772+00:00",
+      "photo_file_id": "AgACAgUAAxUHax13lfvDpbHygET7__CO-lq_O_oAArYTaxsTVOhUSj77I5EGdYoBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-03855": {
       "audio_file_id": "CQACAgUAAxUHarhoXQlsgXOaMk23tVnHL_6I3tQAAn8hAAKcC8lVJbpqm2mP1gE9BA",
       "cached_at": "2026-09-27T00:50:38.337514+00:00",
@@ -30439,6 +30776,12 @@
       "audio_file_id": "CQACAgUAAxUHawABFnVrQEo2bRKa9I4hQ9vrE5FJAAKyJAAC4-MBVL6oopDsCqDHPQQ",
       "cached_at": "2026-11-20T09:44:22.362133+00:00",
       "photo_file_id": "AgACAgUAAxUHawABFnUHZqdqVWh2w6VbLznLPAewAAIWF2sb4-MBVDhRkRWhT4zRAQADAgADcwADPQQ",
+      "version": "1.2.5"
+    },
+    "v-03881": {
+      "audio_file_id": "CQACAgUAAxUHax13mHNMJAWXwc9WllQbnQLMijsAAlgqAAITVOhUAzfJGE5abH49BA",
+      "cached_at": "2026-12-12T16:34:33.317049+00:00",
+      "photo_file_id": "AgACAgUAAxUHax13mDdIHqrJWtT6TKC-xbgxGFUAArcTaxsTVOhURvB3AswpmAkBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-03891": {
@@ -30523,6 +30866,12 @@
       "audio_file_id": "CQACAgUAAxUHatxWK68WEt2TdJTXIh0UrhgVKkAAAj4hAAL30eBW4oRTWjEjR-Q9BA",
       "cached_at": "2026-10-24T06:54:35.611142+00:00",
       "photo_file_id": "AgACAgUAAxUHatxWKzWHx5XPIKTDo8KnHID7uWMAAqERaxv30eBWoUm5q1Oa-YUBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-04249": {
+      "audio_file_id": "CQACAgUAAxUHax13jp6nf6rA-LuK7f735b8h6VcAAlUqAAITVOhUkQeMZrr1Z_E9BA",
+      "cached_at": "2026-12-12T16:34:23.023166+00:00",
+      "photo_file_id": "AgACAgUAAxUHax13jq_8TwFqFgd8Ugij_lE8v8UAArQTaxsTVOhUnSprdIVyQ0wBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-04254": {
@@ -31120,6 +31469,12 @@
       "last_message_id": 321,
       "published_at": "2026-11-13T09:09:31.636791+00:00"
     },
+    "v-00754": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 460,
+      "published_at": "2026-12-12T16:34:26.556829+00:00"
+    },
     "v-00756": {
       "count": 1,
       "last_cycle": 1,
@@ -31489,6 +31844,12 @@
       "last_cycle": 1,
       "last_message_id": 427,
       "published_at": "2026-12-05T10:16:58.223480+00:00"
+    },
+    "v-01203": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 458,
+      "published_at": "2026-12-12T16:34:18.741911+00:00"
     },
     "v-01205": {
       "count": 1,
@@ -33027,6 +33388,12 @@
       "last_message_id": 294,
       "published_at": "2026-11-08T08:39:17.627669+00:00"
     },
+    "v-03842": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 461,
+      "published_at": "2026-12-12T16:34:30.312795+00:00"
+    },
     "v-03855": {
       "count": 1,
       "last_cycle": 1,
@@ -33044,6 +33411,12 @@
       "last_cycle": 1,
       "last_message_id": 355,
       "published_at": "2026-11-20T09:44:22.362158+00:00"
+    },
+    "v-03881": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 462,
+      "published_at": "2026-12-12T16:34:33.317072+00:00"
     },
     "v-03891": {
       "count": 1,
@@ -33129,6 +33502,12 @@
       "last_message_id": 221,
       "published_at": "2026-10-24T06:54:35.611163+00:00"
     },
+    "v-04249": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 459,
+      "published_at": "2026-12-12T16:34:23.023192+00:00"
+    },
     "v-04254": {
       "count": 1,
       "last_cycle": 1,
@@ -33186,11 +33565,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-01203",
-    "v-04249",
-    "v-00754",
-    "v-03842",
-    "v-03881",
     "v-03749",
     "v-03385",
     "v-00411",
@@ -36261,41 +36635,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261111T085406Z-bd576943": {
-      "completed_at": "2026-11-11T08:54:20.444545+00:00",
-      "created_at": "2026-11-11T08:54:06.010226+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-00597"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00983"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00172"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01875"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02561"
-        }
-      ],
-      "published_ids": [
-        "v-00597",
-        "v-00983",
-        "v-00172",
-        "v-01875",
-        "v-02561"
-      ],
-      "status": "completed"
-    },
     "20261112T092153Z-db0bff81": {
       "completed_at": "2026-11-12T09:22:07.107570+00:00",
       "created_at": "2026-11-12T09:21:53.975213+00:00",
@@ -37308,6 +37647,41 @@
         "v-00967",
         "v-02888",
         "v-02267"
+      ],
+      "status": "completed"
+    },
+    "20261212T163410Z-debfd4e9": {
+      "completed_at": "2026-12-12T16:34:33.370502+00:00",
+      "created_at": "2026-12-12T16:34:10.010514+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-01203"
+        },
+        {
+          "cycle": 1,
+          "id": "v-04249"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00754"
+        },
+        {
+          "cycle": 1,
+          "id": "v-03842"
+        },
+        {
+          "cycle": 1,
+          "id": "v-03881"
+        }
+      ],
+      "published_ids": [
+        "v-01203",
+        "v-04249",
+        "v-00754",
+        "v-03842",
+        "v-03881"
       ],
       "status": "completed"
     }
@@ -40600,6 +40974,43 @@
         "v-02267"
       ],
       "run_id": "20261211T174237Z-cbc1fb63",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-12T16:34:33.370502+00:00",
+      "created_at": "2026-12-12T16:34:10.010514+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-01203"
+        },
+        {
+          "cycle": 1,
+          "id": "v-04249"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00754"
+        },
+        {
+          "cycle": 1,
+          "id": "v-03842"
+        },
+        {
+          "cycle": 1,
+          "id": "v-03881"
+        }
+      ],
+      "published_ids": [
+        "v-01203",
+        "v-04249",
+        "v-00754",
+        "v-03842",
+        "v-03881"
+      ],
+      "run_id": "20261212T163410Z-debfd4e9",
       "status": "completed",
       "unknown_ids": []
     }
