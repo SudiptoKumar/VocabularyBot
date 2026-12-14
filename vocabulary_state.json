@@ -1780,6 +1780,68 @@
         }
       ]
     },
+    "v-00226": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "cd7ce61249c5e49198c062fc48c4834fcbf31422cca7ee0c6394461ab23416e2",
+      "antonyms": [
+        {
+          "meaning": "of high quality",
+          "word": "good"
+        },
+        {
+          "meaning": "producing good results",
+          "word": "beneficial"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "bad habit",
+        "bad weather",
+        "bad news",
+        "bad feeling",
+        "bad idea"
+      ],
+      "common_mistake_correct": "Say \"bad weather\" not \"badly weather\".",
+      "common_mistake_wrong": "Using \"badly\" instead of \"bad\" to describe a noun, e.g., \"badly weather\".",
+      "definition_en": "Of poor quality or harmful in effect.",
+      "example_bn": "খাবারটি খারাপ স্বাদে ছিল, তাই আমরা শেষ করিনি।",
+      "example_en": "The food tasted bad, so we didn't finish it.",
+      "memory_hook": "\"Bad\" rhymes with \"sad\" – both are negative feelings.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "He has a bad habit of smoking.",
+        "She felt badly about the loss.",
+        "The badly weather ruined the picnic.",
+        "It was a badly decision."
+      ],
+      "quiz_question": "Which phrase correctly uses \"bad\"?",
+      "short_meaning_en": "poor",
+      "synonyms": [
+        {
+          "meaning": "very bad",
+          "word": "terrible"
+        },
+        {
+          "meaning": "extremely unpleasant",
+          "word": "awful"
+        },
+        {
+          "meaning": "causing damage",
+          "word": "harmful"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adverb",
+          "word": "badly"
+        },
+        {
+          "type": "noun",
+          "word": "badness"
+        }
+      ]
+    },
     "v-00238": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "a4567c13afc0902efd48592054b10b1efa8bbeb541099a5c815df5949acfa872",
@@ -3191,6 +3253,68 @@
         {
           "type": "verb",
           "word": "chipped"
+        }
+      ]
+    },
+    "v-00460": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "aec08752540d1c94ebbe89d1fa9c6708961c3aa448a8588d7e02fb0c9ba354ec",
+      "antonyms": [
+        {
+          "meaning": "one who does not believe in God",
+          "word": "atheist"
+        },
+        {
+          "meaning": "someone who does not follow the religion",
+          "word": "nonbeliever"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "Christian church",
+        "Christian faith",
+        "Christian belief",
+        "Christian community",
+        "Christian values"
+      ],
+      "common_mistake_correct": "Capitalize: \"Christian\".",
+      "common_mistake_wrong": "Writing \"christian\" with a lowercase \"c\" when referring to the religion.",
+      "definition_en": "A person who follows the religion of Christianity.",
+      "example_bn": "অনেক খ্রিস্টান পরিবার রবিবারের উপাসনায় একত্রিত হয়।",
+      "example_en": "Many Christian families gather for Sunday worship.",
+      "memory_hook": "Christian = \"Christ\" + \"ian\" – a person of Christ.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "She is a christian who volunteers daily.",
+        "The Christian community organized a charity event.",
+        "Many Christian live in the city.",
+        "Christian values are taught in schools."
+      ],
+      "quiz_question": "Which sentence correctly uses \"Christian\"?",
+      "short_meaning_en": "follower of Christ",
+      "synonyms": [
+        {
+          "meaning": "one who believes in Christ",
+          "word": "believer"
+        },
+        {
+          "meaning": "a follower of Christ",
+          "word": "disciple"
+        },
+        {
+          "meaning": "someone who adheres to a faith",
+          "word": "follower"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "Christianity"
+        },
+        {
+          "type": "verb",
+          "word": "Christianize"
         }
       ]
     },
@@ -13359,6 +13483,68 @@
         }
       ]
     },
+    "v-01728": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "ceeb6fe06c21af86b7cfda18c1682001537b42df0715940e345b6f04e40c63df",
+      "antonyms": [
+        {
+          "meaning": "having great width",
+          "word": "wide"
+        },
+        {
+          "meaning": "extensive in width",
+          "word": "broad"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "narrow road",
+        "narrow margin",
+        "narrow escape",
+        "narrow view",
+        "narrow focus"
+      ],
+      "common_mistake_correct": "Use the verb \"narrow\" with an object: \"I narrowed the gap.\"",
+      "common_mistake_wrong": "Using \"narrow\" as a verb without context, e.g., \"I narrow the gap\".",
+      "definition_en": "Having a small width or limited space.",
+      "example_bn": "সংকীর্ণ হলওয়ে দিয়ে সোফা সরানো কঠিন হয়ে গেল।",
+      "example_en": "The narrow hallway made it hard to move a sofa through.",
+      "memory_hook": "Think of \"narrow\" as \"near\" + \"ow\" – something close and tight.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "The narrow garden was perfect for a big party.",
+        "She has a narrow mind about new ideas.",
+        "The narrow river flows quickly.",
+        "He bought a narrow car for city driving."
+      ],
+      "quiz_question": "Which sentence uses \"narrow\" correctly?",
+      "short_meaning_en": "small width",
+      "synonyms": [
+        {
+          "meaning": "having little space",
+          "word": "tight"
+        },
+        {
+          "meaning": "thin in width",
+          "word": "slim"
+        },
+        {
+          "meaning": "restricted in space",
+          "word": "confined"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "narrowness"
+        },
+        {
+          "type": "adverb",
+          "word": "narrowly"
+        }
+      ]
+    },
     "v-01738": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "a5d5c9e3aa73e8334564e9c71da2cece6a8d3397c14863371274d3dc098bcb9d",
@@ -17341,6 +17527,60 @@
         {
           "type": "verb",
           "word": "rolling"
+        }
+      ]
+    },
+    "v-02292": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "6e16f00496044dfce8fdaa7e51c315f305487f570c55dd3a45d2be355c09a96b",
+      "antonyms": [
+        {
+          "meaning": "relating to a city",
+          "word": "urban"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "rural area",
+        "rural community",
+        "rural life",
+        "rural development",
+        "rural setting"
+      ],
+      "common_mistake_correct": "Use it as an adjective: \"the rural areas are beautiful.\"",
+      "common_mistake_wrong": "Using \"rural\" as a noun, e.g., \"the rural are beautiful.\"",
+      "definition_en": "Relating to the countryside rather than a city.",
+      "example_bn": "তারা শান্ত জীবন উপভোগ করতে গ্রাম্য এলাকায় চলে গেল।",
+      "example_en": "They moved to a rural area to enjoy a quieter life.",
+      "memory_hook": "\"Rural\" sounds like \"rule all\" – think of the rules that govern the countryside.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "The rural are beautiful.",
+        "She lives in a rural village.",
+        "They visited a rural museum.",
+        "Rural is a type of music."
+      ],
+      "quiz_question": "Select the sentence that correctly uses \"rural\".",
+      "short_meaning_en": "countryside",
+      "synonyms": [
+        {
+          "meaning": "simple and rural",
+          "word": "rustic"
+        },
+        {
+          "meaning": "relating to country life",
+          "word": "pastoral"
+        },
+        {
+          "meaning": "of the countryside",
+          "word": "country"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adverb",
+          "word": "rurally"
         }
       ]
     },
@@ -22046,6 +22286,68 @@
         }
       ]
     },
+    "v-02923": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "632f07029a48c2a587ab50d2ae8eaf95edc2a2012020b4416b752ee78e35e8e8",
+      "antonyms": [
+        {
+          "meaning": "the quality of being light",
+          "word": "lightness"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "weight loss",
+        "weight gain",
+        "body weight",
+        "weight limit",
+        "weight of evidence"
+      ],
+      "common_mistake_correct": "\"I weigh 70 kg.\"",
+      "common_mistake_wrong": "\"I weight 70 kg.\"",
+      "definition_en": "The measure of how heavy something is.",
+      "example_bn": "প্যাকেজের ওজন এয়ারলাইনের সীমা অতিক্রম করেছে।",
+      "example_en": "The weight of the package exceeded the airline's limit.",
+      "memory_hook": "Weight sounds like \"wait\" – you wait for the scale to show the number.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "She wants to weight less next year.",
+        "The weight of the book is two kilograms.",
+        "We need to weight the ingredients carefully.",
+        "He has a heavy weight in his pocket."
+      ],
+      "quiz_question": "Choose the correct sentence about \"weight\".",
+      "short_meaning_en": "mass",
+      "synonyms": [
+        {
+          "meaning": "amount of matter",
+          "word": "mass"
+        },
+        {
+          "meaning": "the quality of being heavy",
+          "word": "heaviness"
+        },
+        {
+          "meaning": "a load or weight",
+          "word": "burden"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "weigh"
+        },
+        {
+          "type": "adjective",
+          "word": "weighted"
+        },
+        {
+          "type": "noun",
+          "word": "weighing"
+        }
+      ]
+    },
     "v-02935": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "5583cedfd66deefd845f258d888099ddc88b45980cb08ab439d96de0348fd814",
@@ -25621,6 +25923,14 @@
       "source_fingerprint": "7b288028768fd46c848bd261f780cec79825ef9670747c1b29999178dc6350ea",
       "status": "corrected"
     },
+    "v-00226": {
+      "audited_at": "2026-12-14T16:54:53.714271+00:00",
+      "confidence": 0.97,
+      "meaning_bn": "খারাপ, ক্ষতিকর",
+      "reason": "The Bangla meanings correctly reflect the adjective sense of 'bad'.",
+      "source_fingerprint": "cd7ce61249c5e49198c062fc48c4834fcbf31422cca7ee0c6394461ab23416e2",
+      "status": "valid"
+    },
     "v-00238": {
       "audited_at": "2026-11-02T08:56:01.228069+00:00",
       "confidence": 0.99,
@@ -25803,6 +26113,14 @@
       "meaning_bn": "কুচি কুচি করিয়া কাটা",
       "reason": "The Bangla meaning correctly describes the verb sense of 'chip' (to cut into small pieces).",
       "source_fingerprint": "64b7247f2fddd4fcfc8ae94ee8dfc78f3b36f8a86713d91ffb3020f202e30f34",
+      "status": "valid"
+    },
+    "v-00460": {
+      "audited_at": "2026-12-14T16:54:53.714310+00:00",
+      "confidence": 0.98,
+      "meaning_bn": "খ্রীষ্টধর্মাবলম্বী",
+      "reason": "The Bangla meaning correctly defines the noun/adjective 'Christian'.",
+      "source_fingerprint": "aec08752540d1c94ebbe89d1fa9c6708961c3aa448a8588d7e02fb0c9ba354ec",
       "status": "valid"
     },
     "v-00475": {
@@ -27077,6 +27395,14 @@
       "source_fingerprint": "f53e799a35e880e761c703231a09c507cb7c53b3b9a411defcd15bfea59831c2",
       "status": "valid"
     },
+    "v-01728": {
+      "audited_at": "2026-12-14T16:54:53.714181+00:00",
+      "confidence": 0.95,
+      "meaning_bn": "সংকীর্ণ, সীমাবদ্ধ, সীমিত রাখতে",
+      "reason": "The Bangla meaning accurately captures the verb sense of 'narrow' as to make something narrow or limited.",
+      "source_fingerprint": "ceeb6fe06c21af86b7cfda18c1682001537b42df0715940e345b6f04e40c63df",
+      "status": "valid"
+    },
     "v-01738": {
       "audited_at": "2026-12-02T23:56:18.981556+00:00",
       "confidence": 0.99,
@@ -27587,6 +27913,14 @@
       "meaning_bn": "গুটান বা জড়ান বস্তা",
       "reason": "The meaning correctly corresponds to the noun sense of 'roll' (a rolled piece of material).",
       "source_fingerprint": "acf00d3e6646cda8439fdb1056b9ecac9240558375ecdc5a3ee7327eb5c415ae",
+      "status": "valid"
+    },
+    "v-02292": {
+      "audited_at": "2026-12-14T16:54:53.714291+00:00",
+      "confidence": 0.96,
+      "meaning_bn": "গ্রাম্য, পাড়াগায়ে",
+      "reason": "The meanings accurately represent the adjective 'rural'.",
+      "source_fingerprint": "6e16f00496044dfce8fdaa7e51c315f305487f570c55dd3a45d2be355c09a96b",
       "status": "valid"
     },
     "v-02295": {
@@ -28179,6 +28513,14 @@
       "meaning_bn": "বিবাহ, পরিণয়, বিবাহসংসদ",
       "reason": "The Bangla meanings correspond to the noun “wedding”.",
       "source_fingerprint": "85d9baee663e6990ec88dec2dd0c9ff44a95c4ed0540e4a437cefe77f8a3a825",
+      "status": "valid"
+    },
+    "v-02923": {
+      "audited_at": "2026-12-14T16:54:53.714246+00:00",
+      "confidence": 0.9,
+      "meaning_bn": "ওজন, ভার, বাটখারা",
+      "reason": "The provided meanings correspond to the primary noun senses of 'weight' (mass, burden) and an additional figurative sense, all appropriate.",
+      "source_fingerprint": "632f07029a48c2a587ab50d2ae8eaf95edc2a2012020b4416b752ee78e35e8e8",
       "status": "valid"
     },
     "v-02935": {
@@ -28833,6 +29175,12 @@
       "photo_file_id": "AgACAgUAAxUHaumjpLDlyIJpvFKmgp0TdhMXpHIAAn4caxstf0lX7JbFbUj8VSkBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-00226": {
+      "audio_file_id": "CQACAgUAAxUHayAfZMjOE3GnF_14GhUhRb1NhOIAAoEkAAInHgABVRIGOWv-mD6iPQQ",
+      "cached_at": "2026-12-14T16:55:01.642899+00:00",
+      "photo_file_id": "AgACAgUAAxUHayAfZd_jQGsZXAxy5TrF3r6lnLsAAlIWaxsnHgABVX48K0oQ7IY0AQADAgADcwADPQQ",
+      "version": "1.2.5"
+    },
     "v-00238": {
       "audio_file_id": "CQACAgUAAxUHauhQKqN7yaI8BQOLgF5A2RkTqLAAAnUjAAItf0FXjLY7Sqx3gMc9BA",
       "cached_at": "2026-11-02T08:56:11.505298+00:00",
@@ -28987,6 +29335,12 @@
       "audio_file_id": "CQACAgUAAxUHawv2Vxvv0ePhua6LlwpdOlGAvPoAAr0tAALYemBUN7l3UYEBmUI9BA",
       "cached_at": "2026-11-29T09:54:32.229303+00:00",
       "photo_file_id": "AgACAgUAAxUHawv2V5XJ8s7YpVIRRenmByl0RVEAAloUaxvYemBUKbmhhKnV66EBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-00460": {
+      "audio_file_id": "CQACAgUAAxUHayAfaWTIEcCfdSMYxhBLQRUDEokAAoMkAAInHgABVZdz5k-HPOYGPQQ",
+      "cached_at": "2026-12-14T16:55:06.507124+00:00",
+      "photo_file_id": "AgACAgUAAxUHayAfatifYf8OZj5SwY1MaEQGFKAAAlQWaxsnHgABVTCVTH2n7y6gAQADAgADcwADPQQ",
       "version": "1.2.5"
     },
     "v-00475": {
@@ -30011,6 +30365,12 @@
       "photo_file_id": "AgACAgUAAxUHatB6SbwWwTueUg3WeU0BXbGKd4kAAlATaxvrMoFWMizkXyMCKR0BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-01728": {
+      "audio_file_id": "CQACAgUAAxUHayAfYDll5nva6dYYMOU_Gi3NqXEAAn8kAAInHgABVVYCXfhitHZCPQQ",
+      "cached_at": "2026-12-14T16:54:57.487247+00:00",
+      "photo_file_id": "AgACAgUAAxUHayAfYamQ-UFJCh9IWySHv_MozcAAAlAWaxsnHgABVXOdHD4GUwqJAQADAgADcwADPQQ",
+      "version": "1.2.5"
+    },
     "v-01738": {
       "audio_file_id": "CQACAgUAAxUHaxCwLo-L1J_N-IQnkkKr1QdMKUMAAoQqAAKLKoBU2kjexu5FtK89BA",
       "cached_at": "2026-12-02T23:56:30.453922+00:00",
@@ -30423,6 +30783,12 @@
       "audio_file_id": "CQACAgUAAxUHatHIYtjI23qaPioXT5rkPsh9aQ0AAu0gAALrMolWxB2vLVjbwkg9BA",
       "cached_at": "2026-10-16T06:46:59.667086+00:00",
       "photo_file_id": "AgACAgUAAxUHatHIY6CutYFtfLT0nOIGrbBnsvgAAhQWaxvrMolWBwTNzkApVu0BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-02292": {
+      "audio_file_id": "CQACAgUAAxUHayAfZ010IgcMluC_tTOrYTScQN8AAoIkAAInHgABVZWit1derTewPQQ",
+      "cached_at": "2026-12-14T16:55:04.070386+00:00",
+      "photo_file_id": "AgACAgUAAxUHayAfZ1OJLlULMvTOKZ5Kq60t1wgAAlMWaxsnHgABVb9AU1uPJiTfAQADAgADcwADPQQ",
       "version": "1.2.5"
     },
     "v-02295": {
@@ -30896,6 +31262,12 @@
       "audio_file_id": "CQACAgUAAxUHau7gQY7eSjH-HEGm7fPBBUbpKAkAArElAAJ0bXFXlJnF0ImByEY9BA",
       "cached_at": "2026-11-07T08:24:34.466519+00:00",
       "photo_file_id": "AgACAgUAAxUHau7gQUzUtRYns-bZmCi-4yk0GEYAArUTaxt0bXFXRQ4fRhIlaPQBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-02923": {
+      "audio_file_id": "CQACAgUAAxUHayAfYnmTodENQ3d4rm2JAAFoq-yzAAKAJAACJx4AAVV_tXXFt1uB8D0E",
+      "cached_at": "2026-12-14T16:54:59.521387+00:00",
+      "photo_file_id": "AgACAgUAAxUHayAfY8531mjZSj-CkVdKNhiaKG4AAlEWaxsnHgABVRiRsHHl0t6hAQADAgADcwADPQQ",
       "version": "1.2.5"
     },
     "v-02935": {
@@ -31473,6 +31845,12 @@
       "last_message_id": 270,
       "published_at": "2026-11-03T09:04:37.346089+00:00"
     },
+    "v-00226": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 470,
+      "published_at": "2026-12-14T16:55:01.642929+00:00"
+    },
     "v-00238": {
       "count": 1,
       "last_cycle": 1,
@@ -31629,6 +32007,12 @@
       "last_cycle": 1,
       "last_message_id": 401,
       "published_at": "2026-11-29T09:54:32.229330+00:00"
+    },
+    "v-00460": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 472,
+      "published_at": "2026-12-14T16:55:06.507155+00:00"
     },
     "v-00475": {
       "count": 1,
@@ -32666,6 +33050,12 @@
       "last_message_id": 178,
       "published_at": "2026-10-15T07:01:29.941518+00:00"
     },
+    "v-01728": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 468,
+      "published_at": "2026-12-14T16:54:57.487278+00:00"
+    },
     "v-01738": {
       "count": 1,
       "last_cycle": 1,
@@ -33081,6 +33471,12 @@
       "last_cycle": 1,
       "last_message_id": 184,
       "published_at": "2026-10-16T06:46:59.667113+00:00"
+    },
+    "v-02292": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 471,
+      "published_at": "2026-12-14T16:55:04.070413+00:00"
     },
     "v-02295": {
       "count": 1,
@@ -33559,6 +33955,12 @@
       "last_message_id": 290,
       "published_at": "2026-11-07T08:24:34.466551+00:00"
     },
+    "v-02923": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 469,
+      "published_at": "2026-12-14T16:54:59.521418+00:00"
+    },
     "v-02935": {
       "count": 1,
       "last_cycle": 1,
@@ -33949,11 +34351,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-01728",
-    "v-02923",
-    "v-00226",
-    "v-02292",
-    "v-00460",
     "v-02249",
     "v-01019",
     "v-00667",
@@ -37014,41 +37411,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261113T090858Z-14f68d22": {
-      "completed_at": "2026-11-13T09:09:34.139787+00:00",
-      "created_at": "2026-11-13T09:08:58.470936+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-01427"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01621"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01850"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00739"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01910"
-        }
-      ],
-      "published_ids": [
-        "v-01427",
-        "v-01621",
-        "v-01850",
-        "v-00739",
-        "v-01910"
-      ],
-      "status": "completed"
-    },
     "20261114T083937Z-08887c78": {
       "completed_at": "2026-11-14T08:39:52.437444+00:00",
       "created_at": "2026-11-14T08:39:37.872358+00:00",
@@ -38061,6 +38423,41 @@
         "v-00411",
         "v-00440",
         "v-01624"
+      ],
+      "status": "completed"
+    },
+    "20261214T165453Z-18dfa0b0": {
+      "completed_at": "2026-12-14T16:55:06.543407+00:00",
+      "created_at": "2026-12-14T16:54:53.301419+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-01728"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02923"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00226"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02292"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00460"
+        }
+      ],
+      "published_ids": [
+        "v-01728",
+        "v-02923",
+        "v-00226",
+        "v-02292",
+        "v-00460"
       ],
       "status": "completed"
     }
@@ -41427,6 +41824,43 @@
         "v-01624"
       ],
       "run_id": "20261213T153633Z-302eb341",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-14T16:55:06.543407+00:00",
+      "created_at": "2026-12-14T16:54:53.301419+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-01728"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02923"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00226"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02292"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00460"
+        }
+      ],
+      "published_ids": [
+        "v-01728",
+        "v-02923",
+        "v-00226",
+        "v-02292",
+        "v-00460"
+      ],
+      "run_id": "20261214T165453Z-18dfa0b0",
       "status": "completed",
       "unknown_ids": []
     }
