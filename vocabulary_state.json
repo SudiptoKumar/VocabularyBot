@@ -3318,6 +3318,68 @@
         }
       ]
     },
+    "v-00473": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "67aaad8ecbec6f524a423b414ec3659c6db8a027146c08097a483dc176c44910",
+      "antonyms": [
+        {
+          "meaning": "contemporary",
+          "word": "modern"
+        },
+        {
+          "meaning": "new, not traditional",
+          "word": "novelty"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "classic novel",
+        "classic style",
+        "classic car",
+        "classic literature",
+        "classic example"
+      ],
+      "common_mistake_correct": "classic is a noun or adjective, not a verb",
+      "common_mistake_wrong": "classic (verb)",
+      "definition_en": "A work of art that has lasting value and is considered a model of its kind.",
+      "example_bn": "শেক্সপিয়ারের নাটকগুলো ইংরেজি সাহিত্যের ক্লাসিক উদাহরণ।",
+      "example_en": "Shakespeare's plays are classic examples of English literature.",
+      "memory_hook": "Classic = \"class\" + \"ic\" – something taught in class because it’s iconic.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "modern",
+        "classic",
+        "ancient",
+        "novel"
+      ],
+      "quiz_question": "Which term means \"প্রাচীন গ্রীক-ল্যাটিন সাহিত্য\"?",
+      "short_meaning_en": "timeless work",
+      "synonyms": [
+        {
+          "meaning": "a work of outstanding artistry",
+          "word": "masterpiece"
+        },
+        {
+          "meaning": "a recognized model",
+          "word": "standard"
+        },
+        {
+          "meaning": "a typical example",
+          "word": "exemplar"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "classicism"
+        },
+        {
+          "type": "adverb",
+          "word": "classically"
+        }
+      ]
+    },
     "v-00475": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "f7fd9758f3cfaba357f0703cddbc5ae9ebc8ffc08e6f88387c1a88607164a7b7",
@@ -4818,6 +4880,68 @@
         {
           "type": "verb",
           "word": "cried"
+        }
+      ]
+    },
+    "v-00667": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "a45884c6c443983bca26ac3984f804b70b81b45d83214ba102b1a829469dcd74",
+      "antonyms": [
+        {
+          "meaning": "contemporary",
+          "word": "modern"
+        },
+        {
+          "meaning": "not specific to any culture",
+          "word": "universal"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "cultural heritage",
+        "cultural differences",
+        "cultural exchange",
+        "cultural identity",
+        "cultural norms"
+      ],
+      "common_mistake_correct": "cultural is an adjective, not a noun",
+      "common_mistake_wrong": "cultural (noun)",
+      "definition_en": "Relating to the ideas, customs, and achievements of a society.",
+      "example_bn": "উৎসবটি অনেক সাংস্কৃতিক ঐতিহ্য প্রদর্শন করেছে।",
+      "example_en": "The festival showcased many cultural traditions.",
+      "memory_hook": "Cultural starts with \"cult\" – think of a cult’s shared customs.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "cultural",
+        "cautious",
+        "cubic",
+        "candid"
+      ],
+      "quiz_question": "Which word describes \"সাংস্কৃতিক\"?",
+      "short_meaning_en": "relating to culture",
+      "synonyms": [
+        {
+          "meaning": "pertaining to customs",
+          "word": "traditional"
+        },
+        {
+          "meaning": "relating to a particular group",
+          "word": "ethnic"
+        },
+        {
+          "meaning": "cultural inheritance",
+          "word": "heritage"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "culture"
+        },
+        {
+          "type": "adverb",
+          "word": "culturally"
         }
       ]
     },
@@ -7478,6 +7602,68 @@
         }
       ]
     },
+    "v-01019": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "8c653b3f259911374d73ebb7bbbe01532e20b591e56c9e05c47c686ea565da1d",
+      "antonyms": [
+        {
+          "meaning": "lack of belief",
+          "word": "doubt"
+        },
+        {
+          "meaning": "questioning attitude",
+          "word": "skepticism"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "have faith",
+        "faith in God",
+        "faithful friend",
+        "lose faith",
+        "faith community"
+      ],
+      "common_mistake_correct": "faith is a noun; the verb form is \"faithful\" as an adjective",
+      "common_mistake_wrong": "faith (verb)",
+      "definition_en": "A strong belief or trust in something or someone.",
+      "example_bn": "তার বিশ্বাস আছে যে সবকিছু ঠিক হয়ে যাবে।",
+      "example_en": "She has faith that everything will turn out okay.",
+      "memory_hook": "Faith sounds like \"fate\" – you trust your fate.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "প্রত্যয়",
+        "খাবার",
+        "গতি",
+        "বই"
+      ],
+      "quiz_question": "What does \"faith\" mean in Bangla?",
+      "short_meaning_en": "belief",
+      "synonyms": [
+        {
+          "meaning": "acceptance that something is true",
+          "word": "belief"
+        },
+        {
+          "meaning": "reliance on the integrity of someone",
+          "word": "trust"
+        },
+        {
+          "meaning": "assurance in a outcome",
+          "word": "confidence"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "faithful"
+        },
+        {
+          "type": "adverb",
+          "word": "faithfully"
+        }
+      ]
+    },
     "v-01025": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "c6202a64643a295cbe14b25941a031a08f690ccee5f507202b14e96226dfec1f",
@@ -9247,6 +9433,68 @@
         {
           "type": "adjective",
           "word": "grown"
+        }
+      ]
+    },
+    "v-01225": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "7eecb5504a01d68305b85637a61d89a0211751b2bd4ffe8f54adb592faac4318",
+      "antonyms": [
+        {
+          "meaning": "not guilty",
+          "word": "innocent"
+        },
+        {
+          "meaning": "free from blame",
+          "word": "blameless"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "feel guilty",
+        "guilty plea",
+        "guilty conscience",
+        "guilty party",
+        "guilty verdict"
+      ],
+      "common_mistake_correct": "guilty is an adjective; the noun is \"guilt\"",
+      "common_mistake_wrong": "guilty (noun)",
+      "definition_en": "Feeling responsible for a wrongdoing or having done something illegal.",
+      "example_bn": "ভাসা ভাঙার পরে তিনি দোষী অনুভব করলেন।",
+      "example_en": "He felt guilty after breaking the vase.",
+      "memory_hook": "Guilty sounds like \"guilt-y\" – if you have guilt, you are guilty.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "guilty",
+        "happy",
+        "tired",
+        "bright"
+      ],
+      "quiz_question": "What does \"অপরাধ, দোষাবহ\" refer to?",
+      "short_meaning_en": "responsible for crime",
+      "synonyms": [
+        {
+          "meaning": "accountable for an act",
+          "word": "responsible"
+        },
+        {
+          "meaning": "feeling deep regret",
+          "word": "remorseful"
+        },
+        {
+          "meaning": "deserving blame",
+          "word": "culpable"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "guilt"
+        },
+        {
+          "type": "adjective",
+          "word": "guiltless"
         }
       ]
     },
@@ -17284,6 +17532,59 @@
         {
           "type": "adjective",
           "word": "resolute"
+        }
+      ]
+    },
+    "v-02249": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "35228195fa7791949f552dfa434fe0e6ce6875fd063c3b35468bd359ab592879",
+      "antonyms": [],
+      "cefr": "A1",
+      "collocations": [
+        "fine restaurant",
+        "family restaurant",
+        "restaurant menu",
+        "restaurant staff",
+        "restaurant reservation"
+      ],
+      "common_mistake_correct": "restaurant is a noun, not a verb",
+      "common_mistake_wrong": "restaurant (verb)",
+      "definition_en": "A place where you can buy and eat meals.",
+      "example_bn": "আমরা শহরের নতুন রেস্টুরেন্টে রাতের খাবার খাওয়ার জন্য মিলিত হলাম।",
+      "example_en": "We met for dinner at a new restaurant downtown.",
+      "memory_hook": "Think of \"rest\" + \"aurant\" (a place to rest while you eat).",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "café",
+        "restaurant",
+        "library",
+        "park"
+      ],
+      "quiz_question": "Which word best matches the meaning \"খাবার খাওয়ার স্থান\"?",
+      "short_meaning_en": "eating place",
+      "synonyms": [
+        {
+          "meaning": "a place where food is served",
+          "word": "eatery"
+        },
+        {
+          "meaning": "a casual restaurant",
+          "word": "diner"
+        },
+        {
+          "meaning": "a small, informal restaurant",
+          "word": "bistro"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "restaurant's"
+        },
+        {
+          "type": "adjective",
+          "word": "restaurant-like"
         }
       ]
     },
@@ -26123,6 +26424,14 @@
       "source_fingerprint": "aec08752540d1c94ebbe89d1fa9c6708961c3aa448a8588d7e02fb0c9ba354ec",
       "status": "valid"
     },
+    "v-00473": {
+      "audited_at": "2026-12-15T21:15:31.034334+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "প্রাচীন গ্রীক-ল্যাটিন সাহিত্য",
+      "reason": "The meaning corresponds to a valid sense of 'classic' referring to ancient Greek and Latin literature.",
+      "source_fingerprint": "67aaad8ecbec6f524a423b414ec3659c6db8a027146c08097a483dc176c44910",
+      "status": "valid"
+    },
     "v-00475": {
       "audited_at": "2026-10-31T08:02:01.457405+00:00",
       "confidence": 0.97,
@@ -26305,6 +26614,14 @@
       "meaning_bn": "সংকটকাল, সন্ধিক্ষণ",
       "reason": "The Bangla meaning accurately reflects the noun 'crisis'.",
       "source_fingerprint": "bcddeaac2fd60bb12c14deec28ba2c2a4caef858354b53de51c189c76bd2f731",
+      "status": "valid"
+    },
+    "v-00667": {
+      "audited_at": "2026-12-15T21:15:31.034268+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "সাংস্কৃতিক",
+      "reason": "The meaning correctly reflects the adjective 'cultural'.",
+      "source_fingerprint": "a45884c6c443983bca26ac3984f804b70b81b45d83214ba102b1a829469dcd74",
       "status": "valid"
     },
     "v-00669": {
@@ -26635,6 +26952,14 @@
       "source_fingerprint": "511a40e794eca9c22fc49a403f498fd6e2fcf3bdb026ab7bed9a2d534623c355",
       "status": "corrected"
     },
+    "v-01019": {
+      "audited_at": "2026-12-15T21:15:31.034237+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "প্রত্যয়, বিশ্বাস, বিশ্বস্ততা",
+      "reason": "The Bangla meaning accurately captures the senses of the English word 'faith'.",
+      "source_fingerprint": "8c653b3f259911374d73ebb7bbbe01532e20b591e56c9e05c47c686ea565da1d",
+      "status": "valid"
+    },
     "v-01025": {
       "audited_at": "2026-11-19T09:56:10.305439+00:00",
       "confidence": 0.96,
@@ -26857,6 +27182,14 @@
       "meaning_bn": "বড় হওয়া, উৎপাদন করা, বৃদ্ধি করতে",
       "reason": "The Bangla meaning correctly reflects the noun and verb senses of 'grow'.",
       "source_fingerprint": "a409b3a2fd0f5ebe10fe3cfdb30f570a76f2d5b464cb3cabdfb5d99610aec9c5",
+      "status": "valid"
+    },
+    "v-01225": {
+      "audited_at": "2026-12-15T21:15:31.034296+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "অপরাধ, দোষাবহ",
+      "reason": "The Bangla meaning accurately represents the senses of 'guilty'.",
+      "source_fingerprint": "7eecb5504a01d68305b85637a61d89a0211751b2bd4ffe8f54adb592faac4318",
       "status": "valid"
     },
     "v-01235": {
@@ -27881,6 +28214,14 @@
       "meaning_bn": "সিদ্ধান্ত, সমাধান, দৃঢ়সংকল্প",
       "reason": "The given meanings (প্রতিরোধ, সহানুভূতি) do not correspond to any sense of \"resolution\". Correct senses are decision, solution, or determination.",
       "source_fingerprint": "7a5cd88d62919f0837cf05e03c4e52874deb16e1a1a952597c6ec9128c270512",
+      "status": "corrected"
+    },
+    "v-02249": {
+      "audited_at": "2026-12-15T21:15:31.034167+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "রেস্টুরেন্ট • খাবার খাওয়ার স্থান",
+      "reason": "The supplied Bangla meaning 'বিশ্রাম, ঘুম।' (rest, sleep) does not correspond to the English word 'restaurant', which refers to a place where meals are served.",
+      "source_fingerprint": "13361656ab5e1f925b58fa8ea719ceb306da8ce0ba40544f3cad32916b94832d",
       "status": "corrected"
     },
     "v-02254": {
@@ -29343,6 +29684,12 @@
       "photo_file_id": "AgACAgUAAxUHayAfatifYf8OZj5SwY1MaEQGFKAAAlQWaxsnHgABVTCVTH2n7y6gAQADAgADcwADPQQ",
       "version": "1.2.5"
     },
+    "v-00473": {
+      "audio_file_id": "CQACAgUAAxUHayGuAAFcCjKv_5YO7iK3h_WdRb9iAAK4IQACJx4QVYbyAnZmKtbuPQQ",
+      "cached_at": "2026-12-15T21:15:45.225212+00:00",
+      "photo_file_id": "AgACAgUAAxUHayGuAAHiacf8fCeaWy3gHV8bL6gxAAJ3E2sbJx4QVbTk6NVIfLlzAQADAgADcwADPQQ",
+      "version": "1.2.5"
+    },
     "v-00475": {
       "audio_file_id": "CQACAgUAAxUHauWggctRLjzUqKPpU3DDs4YyvcwAAgwhAALv5yhXP_bOnERjV9s9BA",
       "cached_at": "2026-10-31T08:02:10.247479+00:00",
@@ -29492,6 +29839,12 @@
       "photo_file_id": "AgACAgUAAxUHaralHkcNMa4j4niXkAj9P4gDFNgAAoURaxvpIblV0FLvM5btV4IBAAMCAANzAAM9BA",
       "version": "1.1.0",
       "voice_file_id": "AwACAgUAAxUHaralHm7xLIvnZtLlMbMvOfZ44ocAAikfAALpIblV2qyJGpSSAmQ9BA"
+    },
+    "v-00667": {
+      "audio_file_id": "CQACAgUAAxUHayGt-yPPUplP6ZgqKYSyQ1INs9kAArYhAAInHhBVojrclcF_8IU9BA",
+      "cached_at": "2026-12-15T21:15:40.375808+00:00",
+      "photo_file_id": "AgACAgUAAxUHayGt-51ru7_X90wtNkPHWDipL6MAAnUTaxsnHhBVBXEc7jZeU64BAAMCAANzAAM9BA",
+      "version": "1.2.5"
     },
     "v-00669": {
       "audio_file_id": "CQACAgUAAxUHartvH0wx2peS6Fpe6xP700veNGQAAsIgAAJT7NlV_2WkXCbYiJk9BA",
@@ -29757,6 +30110,12 @@
       "photo_file_id": "AgACAgUAAxUHawFhdyD-ykww9y25lYbr5IyJxHcAAjseaxvj4wlUxEv7ZN42_qEBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-01019": {
+      "audio_file_id": "CQACAgUAAxUHayGt-FLe2LW_wSa-REEv4fFJNV4AArUhAAInHhBVQpPcAXAVFVM9BA",
+      "cached_at": "2026-12-15T21:15:37.872494+00:00",
+      "photo_file_id": "AgACAgUAAxUHayGt-d1RA9nMF2JdcPZLei2Z9ScAAnQTaxsnHhBVshK82U0pD_gBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-01025": {
       "audio_file_id": "CQACAgUAAxUHav7Hxl4Reo1QKVBF13OV_xvHabYAAsIlAAKEo_hXyuefdxl-A6Q9BA",
       "cached_at": "2026-11-19T09:56:23.546727+00:00",
@@ -29934,6 +30293,12 @@
       "audio_file_id": "CQACAgUAAxUHar9kUVwUQgp4EsUJZZRg0VFv5SgAAhMhAAKXRvhVgGgQMmenzVk9BA",
       "cached_at": "2026-10-02T07:59:14.259461+00:00",
       "photo_file_id": "AgACAgUAAxUHar9kUU4lY4NYbuRGeMgs3zQEF4wAAtURaxuXRvhVZzcs3yzLouQBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01225": {
+      "audio_file_id": "CQACAgUAAxUHayGt_u2BvpVOGg2NN6jK-WAsvWgAArchAAInHhBVg0whOpBAV989BA",
+      "cached_at": "2026-12-15T21:15:42.618996+00:00",
+      "photo_file_id": "AgACAgUAAxUHayGt_j8ZnoOh8eCnVhT8YU82mCAAAnYTaxsnHhBV8GAHJ2WI4nwBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01235": {
@@ -30759,6 +31124,12 @@
       "audio_file_id": "CQACAgUAAxUHasNfRGqdAuzt01--KdFA9klFgAYAAh0hAAJCJRhW__uqy4cKQ4c9BA",
       "cached_at": "2026-10-05T08:26:45.270650+00:00",
       "photo_file_id": "AgACAgUAAxUHasNfRLjYs_PW11HDMVHUdRtQcxEAAmcUaxtCJRhW5wVfA3Tr5T0BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-02249": {
+      "audio_file_id": "CQACAgUAAxUHayGt9iVGlTUBHlE4BQN1ScP5AWcAArQhAAInHhBVRqiuhzwjb_Q9BA",
+      "cached_at": "2026-12-15T21:15:35.021155+00:00",
+      "photo_file_id": "AgACAgUAAxUHayGt9kxhvu6ma4isFqB7O6amPrgAAnMTaxsnHhBV20W845ESlk0BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-02254": {
@@ -32014,6 +32385,12 @@
       "last_message_id": 472,
       "published_at": "2026-12-14T16:55:06.507155+00:00"
     },
+    "v-00473": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 477,
+      "published_at": "2026-12-15T21:15:45.225239+00:00"
+    },
     "v-00475": {
       "count": 1,
       "last_cycle": 1,
@@ -32163,6 +32540,12 @@
       "last_cycle": 1,
       "last_message_id": 56,
       "published_at": "2026-09-25T16:45:18.987950+00:00"
+    },
+    "v-00667": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 475,
+      "published_at": "2026-12-15T21:15:40.375842+00:00"
     },
     "v-00669": {
       "count": 1,
@@ -32431,6 +32814,12 @@
       "last_message_id": 358,
       "published_at": "2026-11-21T09:16:40.494936+00:00"
     },
+    "v-01019": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 474,
+      "published_at": "2026-12-15T21:15:37.872523+00:00"
+    },
     "v-01025": {
       "count": 1,
       "last_cycle": 1,
@@ -32612,6 +33001,12 @@
       "last_cycle": 1,
       "last_message_id": 116,
       "published_at": "2026-10-02T07:59:14.259488+00:00"
+    },
+    "v-01225": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 476,
+      "published_at": "2026-12-15T21:15:42.619021+00:00"
     },
     "v-01235": {
       "count": 1,
@@ -33447,6 +33842,12 @@
       "last_cycle": 1,
       "last_message_id": 130,
       "published_at": "2026-10-05T08:26:45.270677+00:00"
+    },
+    "v-02249": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 473,
+      "published_at": "2026-12-15T21:15:35.021182+00:00"
     },
     "v-02254": {
       "count": 1,
@@ -34351,11 +34752,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-02249",
-    "v-01019",
-    "v-00667",
-    "v-01225",
-    "v-00473",
     "v-02531",
     "v-01236",
     "v-02755",
@@ -37411,41 +37807,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261114T083937Z-08887c78": {
-      "completed_at": "2026-11-14T08:39:52.437444+00:00",
-      "created_at": "2026-11-14T08:39:37.872358+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-01096"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02659"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01764"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01398"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02446"
-        }
-      ],
-      "published_ids": [
-        "v-01096",
-        "v-02659",
-        "v-01764",
-        "v-01398",
-        "v-02446"
-      ],
-      "status": "completed"
-    },
     "20261115T085238Z-fdb6788a": {
       "completed_at": "2026-11-15T08:53:03.271076+00:00",
       "created_at": "2026-11-15T08:52:38.546424+00:00",
@@ -38458,6 +38819,41 @@
         "v-00226",
         "v-02292",
         "v-00460"
+      ],
+      "status": "completed"
+    },
+    "20261215T211530Z-19b29e49": {
+      "completed_at": "2026-12-15T21:15:45.283093+00:00",
+      "created_at": "2026-12-15T21:15:30.573847+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-02249"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01019"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00667"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01225"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00473"
+        }
+      ],
+      "published_ids": [
+        "v-02249",
+        "v-01019",
+        "v-00667",
+        "v-01225",
+        "v-00473"
       ],
       "status": "completed"
     }
@@ -41861,6 +42257,43 @@
         "v-00460"
       ],
       "run_id": "20261214T165453Z-18dfa0b0",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-15T21:15:45.283093+00:00",
+      "created_at": "2026-12-15T21:15:30.573847+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-02249"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01019"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00667"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01225"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00473"
+        }
+      ],
+      "published_ids": [
+        "v-02249",
+        "v-01019",
+        "v-00667",
+        "v-01225",
+        "v-00473"
+      ],
+      "run_id": "20261215T211530Z-19b29e49",
       "status": "completed",
       "unknown_ids": []
     }
