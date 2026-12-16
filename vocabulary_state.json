@@ -505,6 +505,59 @@
         }
       ]
     },
+    "v-00056": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "8df796b6daf84f37b6fbf439093d221409874d77d098ea534d95a37907fa4bca",
+      "antonyms": [
+        {
+          "meaning": "young person",
+          "word": "child"
+        },
+        {
+          "meaning": "person under legal age",
+          "word": "minor"
+        }
+      ],
+      "cefr": "A1",
+      "collocations": [
+        "adult education",
+        "adult content",
+        "adult supervision",
+        "adult ticket",
+        "adult population"
+      ],
+      "common_mistake_correct": "He is an adult now.",
+      "common_mistake_wrong": "He is an adult now.",
+      "definition_en": "A person who is fully grown or has reached the legal age of responsibility.",
+      "example_bn": "শুধুমাত্র বয়ঃপ্রাপ্ত ব্যক্তি গাড়ি ভাড়া নিতে পারে।",
+      "example_en": "Only adults can rent a car.",
+      "memory_hook": "Adult starts with \"ad\" like \"advertise\" – grown‑up ads.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 0,
+      "quiz_options": [],
+      "quiz_question": "Which sentence is correct?",
+      "short_meaning_en": "grown‑up",
+      "synonyms": [
+        {
+          "meaning": "adult",
+          "word": "grown‑up"
+        },
+        {
+          "meaning": "fully developed individual",
+          "word": "mature person"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "adulthood"
+        },
+        {
+          "type": "adverb",
+          "word": "adultly"
+        }
+      ]
+    },
     "v-00067": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "20ff90ad21567c3f43eecf95cfa9da8b5abd738bf69010a26fa8964378e53c49",
@@ -9564,6 +9617,72 @@
         }
       ]
     },
+    "v-01236": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "938ad34c538f8664b08644e5cd131a38440d1d81443f48361ea0a4905b1cbc57",
+      "antonyms": [
+        {
+          "meaning": "bring down",
+          "word": "lower"
+        },
+        {
+          "meaning": "let fall",
+          "word": "drop"
+        },
+        {
+          "meaning": "remove from hanging",
+          "word": "detach"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "hang on",
+        "hang up",
+        "hang out",
+        "hang around",
+        "hang a picture"
+      ],
+      "common_mistake_correct": "He hung the coat on the hook.",
+      "common_mistake_wrong": "He hanged the coat on the hook.",
+      "definition_en": "To suspend something from a higher point so that it hangs down.",
+      "example_bn": "দয়া করে আপনার কোটটি ঝুলিয়ে রাখুন।",
+      "example_en": "Please hang your coat on the rack.",
+      "memory_hook": "Hang a coat like a hanger keeps clothes.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "hanged",
+        "hung",
+        "hangs",
+        "hang"
+      ],
+      "quiz_question": "Which form is correct? \"She ___ the keys on the hook.\"",
+      "short_meaning_en": "suspend",
+      "synonyms": [
+        {
+          "meaning": "hang temporarily",
+          "word": "suspend"
+        },
+        {
+          "meaning": "hang loosely",
+          "word": "dangle"
+        },
+        {
+          "meaning": "move while hanging",
+          "word": "swing"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "hanging"
+        },
+        {
+          "type": "verb",
+          "word": "hung"
+        }
+      ]
+    },
     "v-01237": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "45865b51681858717e47bb68eed27beb329a6164798194e61356779d17179afe",
@@ -11293,6 +11412,55 @@
         }
       ],
       "word_family": []
+    },
+    "v-01448": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "3b7468bff3bc3cf8c46c6de0b81b6fe16acf1443ec057a6947b9cf0ae7c4fe15",
+      "antonyms": [],
+      "cefr": "B1",
+      "collocations": [
+        "Jewish community",
+        "Jewish tradition",
+        "Jewish holiday",
+        "Jewish people",
+        "Jewish culture"
+      ],
+      "common_mistake_correct": "He is Jewish.",
+      "common_mistake_wrong": "He is a Jewish.",
+      "definition_en": "A person who follows Judaism or belongs to the Jewish ethnic group.",
+      "example_bn": "অনেক ইহুদী বসন্তে পাসওভার উদযাপন করে।",
+      "example_en": "Many Jews celebrate Passover each spring.",
+      "memory_hook": "Jew sounds like the start of \"jewel\" – think of a precious person.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "Jew",
+        "Jewish",
+        "Jews",
+        "Jewishness"
+      ],
+      "quiz_question": "Which word correctly completes the sentence? \"She is a ___ woman.\"",
+      "short_meaning_en": "Jewish person",
+      "synonyms": [
+        {
+          "meaning": "historical term for a Jew",
+          "word": "Hebrew"
+        },
+        {
+          "meaning": "ancient term for a Jew",
+          "word": "Israelite"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "Jewish"
+        },
+        {
+          "type": "noun",
+          "word": "Judaism"
+        }
+      ]
     },
     "v-01449": {
       "_content_version": "1.2.4",
@@ -19563,6 +19731,64 @@
         }
       ]
     },
+    "v-02531": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "13f95d6927026b27e2c9334b3cc6fa20ac08b078c46f509aa660a8cccfca9165",
+      "antonyms": [
+        {
+          "meaning": "look briefly",
+          "word": "glance"
+        },
+        {
+          "meaning": "turn eyes away",
+          "word": "look away"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "stare at",
+        "stare into",
+        "stare blankly",
+        "stare down",
+        "stare fixedly"
+      ],
+      "common_mistake_correct": "She stared at the painting.",
+      "common_mistake_wrong": "She stared the painting.",
+      "definition_en": "To look at someone or something with eyes fixed and unmoving for a long time.",
+      "example_bn": "সে কয়েক মিনিট ধরে চিত্রটি বদ্ধদৃষ্টিতে তাকাল।",
+      "example_en": "She stared at the painting for several minutes.",
+      "memory_hook": "Think of staring at a star in the night sky.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "glance",
+        "stare",
+        "peek",
+        "watch"
+      ],
+      "quiz_question": "Which word best fits: \"He couldn't stop ___ at the fireworks.\"",
+      "short_meaning_en": "look fixed",
+      "synonyms": [
+        {
+          "meaning": "look steadily",
+          "word": "gaze"
+        },
+        {
+          "meaning": "look foolishly",
+          "word": "gawk"
+        },
+        {
+          "meaning": "look closely",
+          "word": "peer"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "staring"
+        }
+      ]
+    },
     "v-02543": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "e921520e3f10aa10ee9230a524a568b0cfd62cad775e17818040c60b2968b768",
@@ -21003,6 +21229,59 @@
           "word": "togetherness"
         }
       ]
+    },
+    "v-02755": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "f765d4fe499b50ed4d73069b2e5fb030975b08e6c5a9de48ba48d7e0395cac18",
+      "antonyms": [
+        {
+          "meaning": "non-competitive display",
+          "word": "exhibition"
+        },
+        {
+          "meaning": "non-competitive match",
+          "word": "friendly game"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "tournament bracket",
+        "tournament schedule",
+        "tournament winner",
+        "tournament game",
+        "tournament organizer"
+      ],
+      "common_mistake_correct": "We took part in a tournament yesterday.",
+      "common_mistake_wrong": "We played a tournament yesterday.",
+      "definition_en": "An organized series of contests in which participants compete to determine a winner.",
+      "example_bn": "স্কুলটি আগামী মাসে একটি দাবা টুর্নামেন্টের আয়োজন করছে।",
+      "example_en": "The school is hosting a chess tournament next month.",
+      "memory_hook": "Think of a tournament as a ‘tour‑ney’ where many teams tour the competition.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "a single friendly match",
+        "a series of contests",
+        "a practice session",
+        "a solo performance"
+      ],
+      "quiz_question": "A tournament is best described as:",
+      "short_meaning_en": "competition",
+      "synonyms": [
+        {
+          "meaning": "contest",
+          "word": "competition"
+        },
+        {
+          "meaning": "event to determine a winner",
+          "word": "contest"
+        },
+        {
+          "meaning": "series to crown a champion",
+          "word": "championship"
+        }
+      ],
+      "word_family": []
     },
     "v-02757": {
       "_content_version": "1.2.4",
@@ -26064,6 +26343,14 @@
       "source_fingerprint": "b09d481943c97103ab8e396670fabdc81e5ea88d0a68d59b4a9da5fe13790ff2",
       "status": "valid"
     },
+    "v-00056": {
+      "audited_at": "2026-12-16T13:13:18.076385+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "বয়ঃপ্রাপ্ত ব্যক্তি",
+      "reason": "Accurate meaning for 'adult'.",
+      "source_fingerprint": "8df796b6daf84f37b6fbf439093d221409874d77d098ea534d95a37907fa4bca",
+      "status": "valid"
+    },
     "v-00067": {
       "audited_at": "2026-11-26T10:30:06.457596+00:00",
       "confidence": 0.97,
@@ -27200,6 +27487,14 @@
       "source_fingerprint": "a5150832d154793ee82039683ae496d30787d86b3a1af993d23ccb2827f50073",
       "status": "corrected"
     },
+    "v-01236": {
+      "audited_at": "2026-12-16T13:13:18.076320+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "ঝোলা বা ঝোলানো, ঝুলাতে",
+      "reason": "The meaning correctly captures the verb 'hang' including the sense of suspending or hanging.",
+      "source_fingerprint": "938ad34c538f8664b08644e5cd131a38440d1d81443f48361ea0a4905b1cbc57",
+      "status": "valid"
+    },
     "v-01237": {
       "audited_at": "2026-10-09T08:32:28.223028+00:00",
       "confidence": 0.99,
@@ -27422,6 +27717,14 @@
       "meaning_bn": "ইহা স্বয়ং",
       "reason": "The Bangla meaning correctly conveys the reflexive pronoun ‘itself’.",
       "source_fingerprint": "54dcbbfa2e9ae28544f511e331f7c0a682ec79a235363a705a5d1eef6ffaed15",
+      "status": "valid"
+    },
+    "v-01448": {
+      "audited_at": "2026-12-16T13:13:18.076366+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "ইহুদী, ইহুদী ধর্মাবলম্বী",
+      "reason": "Correctly defines the noun 'Jew'.",
+      "source_fingerprint": "3b7468bff3bc3cf8c46c6de0b81b6fe16acf1443ec057a6947b9cf0ae7c4fe15",
       "status": "valid"
     },
     "v-01449": {
@@ -28488,6 +28791,14 @@
       "source_fingerprint": "52e63a93e63700bb245bdf5869026c9d161953b6ed20f6e556213844c0689656",
       "status": "corrected"
     },
+    "v-02531": {
+      "audited_at": "2026-12-16T13:13:18.076264+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "বদ্ধদৃষ্টিতে তাকান",
+      "reason": "The Bangla meaning accurately reflects the English verb 'stare' as 'বদ্ধদৃষ্টিতে তাকানো'.",
+      "source_fingerprint": "13f95d6927026b27e2c9334b3cc6fa20ac08b078c46f509aa660a8cccfca9165",
+      "status": "valid"
+    },
     "v-02543": {
       "audited_at": "2026-10-08T08:28:35.597019+00:00",
       "confidence": 0.98,
@@ -28678,6 +28989,14 @@
       "meaning_bn": "একসাথে, একত্রে",
       "reason": "The meaning matches the English word 'together'.",
       "source_fingerprint": "abd700c9641bec8142352130709d324072a73f6e9941abc4d0fa93e028932a23",
+      "status": "valid"
+    },
+    "v-02755": {
+      "audited_at": "2026-12-16T13:13:18.076345+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "ক্রীড়া-প্রতিযোগিতা",
+      "reason": "Accurate translation of 'tournament'.",
+      "source_fingerprint": "f765d4fe499b50ed4d73069b2e5fb030975b08e6c5a9de48ba48d7e0395cac18",
       "status": "valid"
     },
     "v-02757": {
@@ -29382,6 +29701,12 @@
       "audio_file_id": "CQACAgUAAxUHawV9A2mvNmU8rXKx0DEIn7odczAAAiQlAAJagChUIUkimmvHqB09BA",
       "cached_at": "2026-11-24T12:03:15.940987+00:00",
       "photo_file_id": "AgACAgUAAxUHawV9A9U2rUY0MPyGD5WYQSFfnxkAAt4VaxtagChUGqSwyQVI67UBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-00056": {
+      "audio_file_id": "CQACAgUAAxUHayKOfBU3dYPFyCw8uDNCylVqwNsAAkQoAAKFPBFVd-YCPkxs2hU9BA",
+      "cached_at": "2026-12-16T13:13:33.609796+00:00",
+      "photo_file_id": "AgACAgUAAxUHayKOfGI4SEqhv1zsWI-bFGJLSFEAAooVaxuFPBFVr-hGyfTgjeEBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-00067": {
@@ -30307,6 +30632,12 @@
       "photo_file_id": "AgACAgUAAxUHauAtH0lxPrxqEVXp8CBltRLButkAAikcaxsz9whXclAmE6ocIw8BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-01236": {
+      "audio_file_id": "CQACAgUAAxUHayKOdJqFX7-Nw8CyfDhy5vUTS9UAAkEoAAKFPBFV4C_-cemsGyI9BA",
+      "cached_at": "2026-12-16T13:13:25.396481+00:00",
+      "photo_file_id": "AgACAgUAAxUHayKOdBMogQT3E493-mL2J13XpzcAAocVaxuFPBFVrXHZtIaZiFABAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-01237": {
       "audio_file_id": "CQACAgUAAxUHasimn9XXYk3kyAQqPzPbcOy-aNAAApMmAALvcUlWjUPUrShBrhs9BA",
       "cached_at": "2026-10-09T08:32:32.173780+00:00",
@@ -30485,6 +30816,12 @@
       "audio_file_id": "CQACAgUAAxUHavA1N4ePNJiOHzAoM0fBbXEO_dwAAtUnAAIIwIFXWS_mdYuQrfE9BA",
       "cached_at": "2026-11-08T08:39:19.944224+00:00",
       "photo_file_id": "AgACAgUAAxUHavA1N0vmMCsaYuVkumWIsrWfq3IAAvcWaxsIwIFXxrIJDn2P8mkBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01448": {
+      "audio_file_id": "CQACAgUAAxUHayKOei1elVgCG0JLEaZRTP3i5b0AAkMoAAKFPBFV0DfKdrF99wM9BA",
+      "cached_at": "2026-12-16T13:13:30.821548+00:00",
+      "photo_file_id": "AgACAgUAAxUHayKOerP_8nA8T7U384IEgwP4puoAAokVaxuFPBFVmFUOIqLNfZ0BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01449": {
@@ -31330,6 +31667,12 @@
       "photo_file_id": "AgACAgUAAxUHaxaSPCOBshN1aQXT-KkF7xlQENwAAl8VaxtPsbFUQ6T1-9jv6ToBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02531": {
+      "audio_file_id": "CQACAgUAAxUHayKOcTBL5aId7HFsupQ8_8RV7WAAAkAoAAKFPBFVYAnQoJ_PD2I9BA",
+      "cached_at": "2026-12-16T13:13:22.518029+00:00",
+      "photo_file_id": "AgACAgUAAxUHayKOcYa0UK_UlzM5JFzDkvhQgzUAAoYVaxuFPBFVvHahQ2vIPSgBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02543": {
       "audio_file_id": "CQACAgUAAxUHasdUP5xK7TlOY48XbGM1E_spvhgAAkQmAAKIuzlWni0myDY5b4Y9BA",
       "cached_at": "2026-10-08T08:28:48.116131+00:00",
@@ -31478,6 +31821,12 @@
       "audio_file_id": "CQACAgUAAxUHatB6TqRwxmp3OUpaQBpXECopfu4AAvUgAALrMoFWqPHsg_vrSqU9BA",
       "cached_at": "2026-10-15T07:01:34.706980+00:00",
       "photo_file_id": "AgACAgUAAxUHatB6TiM3Q5uxFfeJmM36aAqs3oIAAlITaxvrMoFWG82DinGRb68BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-02755": {
+      "audio_file_id": "CQACAgUAAxUHayKOd1jFZqFydvTcYKwj73VCJVUAAkIoAAKFPBFVzVCfMCNJ4Fc9BA",
+      "cached_at": "2026-12-16T13:13:28.213228+00:00",
+      "photo_file_id": "AgACAgUAAxUHayKOd0JvXJbRg7UkbjIIT2dzsgIAAogVaxuFPBFVw2FEc9_jnFgBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-02757": {
@@ -32083,6 +32432,12 @@
       "last_cycle": 1,
       "last_message_id": 376,
       "published_at": "2026-11-24T12:03:15.941009+00:00"
+    },
+    "v-00056": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 482,
+      "published_at": "2026-12-16T13:13:33.609821+00:00"
     },
     "v-00067": {
       "count": 1,
@@ -33014,6 +33369,12 @@
       "last_message_id": 228,
       "published_at": "2026-10-27T04:48:31.749919+00:00"
     },
+    "v-01236": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 479,
+      "published_at": "2026-12-16T13:13:25.396508+00:00"
+    },
     "v-01237": {
       "count": 1,
       "last_cycle": 1,
@@ -33195,6 +33556,12 @@
       "last_cycle": 1,
       "last_message_id": 295,
       "published_at": "2026-11-08T08:39:19.944249+00:00"
+    },
+    "v-01448": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 481,
+      "published_at": "2026-12-16T13:13:30.821572+00:00"
     },
     "v-01449": {
       "count": 1,
@@ -34047,6 +34414,12 @@
       "last_message_id": 433,
       "published_at": "2026-12-07T11:02:21.306494+00:00"
     },
+    "v-02531": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 478,
+      "published_at": "2026-12-16T13:13:22.518059+00:00"
+    },
     "v-02543": {
       "count": 1,
       "last_cycle": 1,
@@ -34196,6 +34569,12 @@
       "last_cycle": 1,
       "last_message_id": 180,
       "published_at": "2026-10-15T07:01:34.707009+00:00"
+    },
+    "v-02755": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 480,
+      "published_at": "2026-12-16T13:13:28.213252+00:00"
     },
     "v-02757": {
       "count": 1,
@@ -34752,11 +35131,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-02531",
-    "v-01236",
-    "v-02755",
-    "v-01448",
-    "v-00056",
     "v-00609",
     "v-02148",
     "v-03944",
@@ -37807,41 +38181,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261115T085238Z-fdb6788a": {
-      "completed_at": "2026-11-15T08:53:03.271076+00:00",
-      "created_at": "2026-11-15T08:52:38.546424+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-01308"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01005"
-        },
-        {
-          "cycle": 1,
-          "id": "v-04265"
-        },
-        {
-          "cycle": 1,
-          "id": "v-03227"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01243"
-        }
-      ],
-      "published_ids": [
-        "v-01308",
-        "v-01005",
-        "v-04265",
-        "v-03227",
-        "v-01243"
-      ],
-      "status": "completed"
-    },
     "20261116T090404Z-3c4bc490": {
       "completed_at": "2026-11-16T09:04:20.555908+00:00",
       "created_at": "2026-11-16T09:04:04.307718+00:00",
@@ -38854,6 +39193,41 @@
         "v-00667",
         "v-01225",
         "v-00473"
+      ],
+      "status": "completed"
+    },
+    "20261216T131317Z-f9bcf4a4": {
+      "completed_at": "2026-12-16T13:13:33.657812+00:00",
+      "created_at": "2026-12-16T13:13:17.527441+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-02531"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01236"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02755"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01448"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00056"
+        }
+      ],
+      "published_ids": [
+        "v-02531",
+        "v-01236",
+        "v-02755",
+        "v-01448",
+        "v-00056"
       ],
       "status": "completed"
     }
@@ -42294,6 +42668,43 @@
         "v-00473"
       ],
       "run_id": "20261215T211530Z-19b29e49",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-16T13:13:33.657812+00:00",
+      "created_at": "2026-12-16T13:13:17.527441+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-02531"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01236"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02755"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01448"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00056"
+        }
+      ],
+      "published_ids": [
+        "v-02531",
+        "v-01236",
+        "v-02755",
+        "v-01448",
+        "v-00056"
+      ],
+      "run_id": "20261216T131317Z-f9bcf4a4",
       "status": "completed",
       "unknown_ids": []
     }
