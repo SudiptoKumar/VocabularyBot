@@ -4504,6 +4504,72 @@
         }
       ]
     },
+    "v-00609": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "8a9464469342243afb8c437c757b25471a01b97693818c86a77e6dd8f12f60e2",
+      "antonyms": [
+        {
+          "meaning": "to persuade not to do something",
+          "word": "dissuade"
+        },
+        {
+          "meaning": "to give false information",
+          "word": "mislead"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "convince someone of",
+        "convince the jury",
+        "convince the audience",
+        "convince yourself",
+        "convince them"
+      ],
+      "common_mistake_correct": "convince someone of",
+      "common_mistake_wrong": "convince of",
+      "definition_en": "To cause someone to believe something is true.",
+      "example_bn": "তিনি তাকে নতুন রেস্টুরেন্টে যাওয়ার জন্য বিশ্বাস করাতে সক্ষম হয়েছেন।",
+      "example_en": "She managed to convince him to try the new restaurant.",
+      "memory_hook": "Think of a \"con\" that wins you over – a con‑vince.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "convince",
+        "convinceable",
+        "conviction",
+        "convince of"
+      ],
+      "quiz_question": "Which word best fits: \"He tried to ___ his friend to study abroad.\"",
+      "short_meaning_en": "cause belief",
+      "synonyms": [
+        {
+          "meaning": "to urge someone to do something",
+          "word": "persuade"
+        },
+        {
+          "meaning": "to influence someone's opinion",
+          "word": "sway"
+        },
+        {
+          "meaning": "to gently persuade",
+          "word": "coax"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "convincing"
+        },
+        {
+          "type": "noun",
+          "word": "conviction"
+        },
+        {
+          "type": "adjective",
+          "word": "convinceable"
+        }
+      ]
+    },
     "v-00623": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "8e07029aa06e7ef7f6bd642d2b88e5e12b7bae29101d89c883e8c0bf75c62493",
@@ -8023,6 +8089,46 @@
         {
           "type": "noun",
           "word": "feeder"
+        }
+      ]
+    },
+    "v-01053": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "1d345590ebb88cdc5d6b136cab9600e33943f962a5b983403bd020f78128300c",
+      "antonyms": [],
+      "cefr": "A1",
+      "collocations": [
+        "fifteen years",
+        "fifteen minutes",
+        "fifteen percent",
+        "fifteen dollars",
+        "fifteen people"
+      ],
+      "common_mistake_correct": "fifteen",
+      "common_mistake_wrong": "fifteenth",
+      "definition_en": "The number that comes after fourteen and before sixteen.",
+      "example_bn": "তিনি খেলায় পনেরো পয়েন্ট পেয়েছেন।",
+      "example_en": "She scored fifteen points in the game.",
+      "memory_hook": "Think of a \"five‑ten\" combo: 5 + 10 = 15.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "fifteen",
+        "fiften",
+        "fifteenth",
+        "fiftee"
+      ],
+      "quiz_question": "Select the correct spelling for the number after fourteen.",
+      "short_meaning_en": "number 15",
+      "synonyms": [],
+      "word_family": [
+        {
+          "type": "ordinal",
+          "word": "fifteenth"
+        },
+        {
+          "type": "adjective",
+          "word": "fifteenfold"
         }
       ]
     },
@@ -17031,6 +17137,125 @@
         }
       ]
     },
+    "v-02134": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "f4f0187ce347a1846562127dc5ac40a1a812660c4140636179f40b26751116b1",
+      "antonyms": [],
+      "cefr": "A2",
+      "collocations": [
+        "rail track",
+        "rail line",
+        "rail system",
+        "rail safety",
+        "rail network"
+      ],
+      "common_mistake_correct": "rail track",
+      "common_mistake_wrong": "railway track",
+      "definition_en": "A metal bar that guides trains or supports a structure.",
+      "example_bn": "ট্রেনটি রেল বরাবর দ্রুত গতি করছিল।",
+      "example_en": "The train sped along the rail as the scenery rushed by.",
+      "memory_hook": "Rail = a \"rail\" you run your hand along.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "rail track",
+        "railway track",
+        "railway line",
+        "rail line"
+      ],
+      "quiz_question": "Which phrase is standard?",
+      "short_meaning_en": "rail",
+      "synonyms": [
+        {
+          "meaning": "the path for trains",
+          "word": "track"
+        },
+        {
+          "meaning": "a railway line",
+          "word": "line"
+        },
+        {
+          "meaning": "the system of rails",
+          "word": "railway"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "railway"
+        },
+        {
+          "type": "noun",
+          "word": "railcar"
+        },
+        {
+          "type": "noun",
+          "word": "railing"
+        }
+      ]
+    },
+    "v-02148": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "9dee17c7d971edc726bbf6cc5cb2b6458c74800edad545ac21e2438f7c5a8e0d",
+      "antonyms": [
+        {
+          "meaning": "to fail to arrive",
+          "word": "miss"
+        },
+        {
+          "meaning": "to leave",
+          "word": "depart"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "reach a destination",
+        "reach an agreement",
+        "reach the goal",
+        "reach out",
+        "reach for"
+      ],
+      "common_mistake_correct": "reach",
+      "common_mistake_wrong": "reach to",
+      "definition_en": "To arrive at a place or achieve a goal after a journey.",
+      "example_bn": "দীর্ঘ হাইকিংয়ের পরে আমরা শেষমেশ শীর্ষে পৌঁছেছি।",
+      "example_en": "We finally reached the summit after a long hike.",
+      "memory_hook": "Think of stretching your arm to \"reach\" something far away.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "reach",
+        "reach to",
+        "reached",
+        "reaching"
+      ],
+      "quiz_question": "Which phrase is correct? \"She will ___ the office by 9 a.m.\"",
+      "short_meaning_en": "arrive",
+      "synonyms": [
+        {
+          "meaning": "to come to a place",
+          "word": "arrive"
+        },
+        {
+          "meaning": "to achieve",
+          "word": "attain"
+        },
+        {
+          "meaning": "to arrive at",
+          "word": "get to"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "reachability"
+        },
+        {
+          "type": "adjective",
+          "word": "reachable"
+        }
+      ]
+    },
     "v-02158": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "eaceafadef829b6a7c39a56a6685647fbe920c23fa56aa89e7d4e199b750ca4f",
@@ -25346,6 +25571,68 @@
       ],
       "word_family": []
     },
+    "v-03944": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "e6279cc6ddc0d4f9fddafb8bc48a28c9151e0cd114182fecda74017e5ded5f68",
+      "antonyms": [
+        {
+          "meaning": "the beginning of daylight",
+          "word": "daybreak"
+        },
+        {
+          "meaning": "the start of morning",
+          "word": "dawn"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "twilight hours",
+        "twilight sky",
+        "twilight zone",
+        "in the twilight",
+        "twilight colors"
+      ],
+      "common_mistake_correct": "",
+      "common_mistake_wrong": "",
+      "definition_en": "The period of dim light after sunset and before full darkness.",
+      "example_bn": "রাস্তার আলো জ্বালানোর আগে শিশুরা গোধূলিতে খেলছিল।",
+      "example_en": "The children played in the twilight before the streetlights turned on.",
+      "memory_hook": "Twilight sounds like \"two light\" – the light is fading to two.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "We walked in the twilight.",
+        "We walked in the twilighted.",
+        "We walked in the twilighting.",
+        "We walked in the twilightness."
+      ],
+      "quiz_question": "Which sentence uses the word correctly?",
+      "short_meaning_en": "dusk",
+      "synonyms": [
+        {
+          "meaning": "the time just after sunset",
+          "word": "dusk"
+        },
+        {
+          "meaning": "the period after day",
+          "word": "evening"
+        },
+        {
+          "meaning": "the time when the sun goes down",
+          "word": "sunset"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "twilights"
+        },
+        {
+          "type": "adjective",
+          "word": "twilighted"
+        }
+      ]
+    },
     "v-03951": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "6d91878b1c87ba2b58dd3d3258756c62518d62d4e4e39027cd7834913bd7ad55",
@@ -26855,6 +27142,14 @@
       "source_fingerprint": "48df293582c30003b098fec3955c2a7d9a50dad16f30c5718c92814b3548d1a7",
       "status": "valid"
     },
+    "v-00609": {
+      "audited_at": "2026-12-17T08:05:58.270756+00:00",
+      "confidence": 0.95,
+      "meaning_bn": "বিশ্বাস করানো, প্ররোচিত করা",
+      "reason": "The given Bangla meaning 'উপলব্ধি করানো, উপলব্ধি করাতে' translates to 'to make perceive' which does not match the verb 'convince' that means to cause someone to believe or persuade them.",
+      "source_fingerprint": "19d12189fbe441d9ecff514f7dc70fd9a307a32b56093175d2f9e55b37919b0e",
+      "status": "corrected"
+    },
     "v-00623": {
       "audited_at": "2026-10-22T07:14:30.163167+00:00",
       "confidence": 0.99,
@@ -27286,6 +27581,14 @@
       "reason": "The Bangla meaning correctly defines the verb 'feed' as to give food.",
       "source_fingerprint": "d80a4a9a00a30d81b325323e75e8ea21c9b042961cc9d5c424c4eeced31019bd",
       "status": "valid"
+    },
+    "v-01053": {
+      "audited_at": "2026-12-17T08:05:58.270936+00:00",
+      "confidence": 0.95,
+      "meaning_bn": "পনেরো, ১৫",
+      "reason": "The term 'পনের' is a typographical error; the correct Bengali word for fifteen is 'পনেরো'.",
+      "source_fingerprint": "7487bc643ca5ef674df8690131ebf7dce9820010a3717acf8301d2a65f8b35cf",
+      "status": "corrected"
     },
     "v-01055": {
       "audited_at": "2026-09-26T23:32:05.945849+00:00",
@@ -28431,6 +28734,22 @@
       "source_fingerprint": "990455e9e7d07c8a0c48463facf4af6a88cd9884ff7ed74871e315bc541beb31",
       "status": "corrected"
     },
+    "v-02134": {
+      "audited_at": "2026-12-17T08:05:58.270910+00:00",
+      "confidence": 1.0,
+      "meaning_bn": "বেড়ার খুঁটি, রেলগাড়ি",
+      "reason": "Both senses given are valid meanings of the noun 'rail'.",
+      "source_fingerprint": "f4f0187ce347a1846562127dc5ac40a1a812660c4140636179f40b26751116b1",
+      "status": "valid"
+    },
+    "v-02148": {
+      "audited_at": "2026-12-17T08:05:58.270856+00:00",
+      "confidence": 1.0,
+      "meaning_bn": "পৌছানো, উপনীত হওয়া, পৌঁছাতে",
+      "reason": "The Bangla meanings correctly correspond to the verb 'reach'.",
+      "source_fingerprint": "9dee17c7d971edc726bbf6cc5cb2b6458c74800edad545ac21e2438f7c5a8e0d",
+      "status": "valid"
+    },
     "v-02158": {
       "audited_at": "2026-11-02T08:56:01.227952+00:00",
       "confidence": 0.99,
@@ -29495,6 +29814,14 @@
       "source_fingerprint": "bf617c549adc7686bdf685953621033359f981f8d7156e1a373d3340492cb33d",
       "status": "valid"
     },
+    "v-03944": {
+      "audited_at": "2026-12-17T08:05:58.270883+00:00",
+      "confidence": 1.0,
+      "meaning_bn": "গোধূলি",
+      "reason": "The meaning accurately matches the noun 'Twilight'.",
+      "source_fingerprint": "e6279cc6ddc0d4f9fddafb8bc48a28c9151e0cd114182fecda74017e5ded5f68",
+      "status": "valid"
+    },
     "v-03951": {
       "audited_at": "2026-11-27T10:34:19.508278+00:00",
       "confidence": 1.0,
@@ -30123,6 +30450,12 @@
       "photo_file_id": "AgACAgUAAxUHartvFvds4UCvFRQkAAEaQ_p7VH4yAALHE2sbU-zZVe8zYJUSV2zUAQADAgADcwADPQQ",
       "version": "1.2.5"
     },
+    "v-00609": {
+      "audio_file_id": "CQACAgUAAxUHayOX6aLrDTvlJBD6p9J2eSrpH_MAApYqAAKFPBlVgQZ3IGawLp49BA",
+      "cached_at": "2026-12-17T08:06:02.678279+00:00",
+      "photo_file_id": "AgACAgUAAxUHayOX6pdwsw8ZnvTMY-LEC1Xla_oAAgsTaxuFPBlVUUr42DPfwqwBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-00623": {
       "audio_file_id": "CQACAgUAAxUHatm32SNRgs1spGaRctMPMJ_TTc8AAqUhAAK63NBWtkZhl84yiu09BA",
       "cached_at": "2026-10-22T07:14:34.536683+00:00",
@@ -30469,6 +30802,12 @@
       "audio_file_id": "CQACAgUAAxUHaxf9dnvUyjWS7I19U7RnnoN6GFkAAk4pAAKfOcFUkO0jE-RWb2s9BA",
       "cached_at": "2026-12-08T12:52:07.668846+00:00",
       "photo_file_id": "AgACAgUAAxUHaxf9d2PG-luGSiWxWk6fvNUeef8AAtoUaxufOcFUOF4IxvsRJgkBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01053": {
+      "audio_file_id": "CQACAgUAAxUHayOX9aLiddixQDac12Fj7aixQAcAApwqAAKFPBlV4Yfdx0mzT3M9BA",
+      "cached_at": "2026-12-17T08:06:14.197238+00:00",
+      "photo_file_id": "AgACAgUAAxUHayOX9Y5P4FxeKqW7cgrWuCpGB4wAAg8TaxuFPBlVxDVPoWzL3OgBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01055": {
@@ -31397,6 +31736,18 @@
       "photo_file_id": "AgACAgUAAxUHar9kTOXfgBTkFnyMQZ3bdOXtod4AAtMRaxuXRvhV8BBgl6R_YNABAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02134": {
+      "audio_file_id": "CQACAgUAAxUHayOX8v8XEESrbat8H8uk3Wp2DrgAApoqAAKFPBlVB9mBTLNF-3M9BA",
+      "cached_at": "2026-12-17T08:06:11.449135+00:00",
+      "photo_file_id": "AgACAgUAAxUHayOX8tzkxbnF00WwWiylghDlnKQAAg4TaxuFPBlV0kgFUzQTyc8BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-02148": {
+      "audio_file_id": "CQACAgUAAxUHayOX7PR_nRODzWFrkQi5-tTDC38AApcqAAKFPBlVsWALApa3eWI9BA",
+      "cached_at": "2026-12-17T08:06:05.912511+00:00",
+      "photo_file_id": "AgACAgUAAxUHayOX7bZT0ldYRGPjNL0oaLi1_EYAAgwTaxuFPBlVIDP5oPhVnpIBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02158": {
       "audio_file_id": "CQACAgUAAxUHauhQJH9T5olvHYV4Sff6u4heGa4AAnMjAAItf0FXYFnYtBv34-o9BA",
       "cached_at": "2026-11-02T08:56:05.871126+00:00",
@@ -32254,6 +32605,12 @@
       "photo_file_id": "AgACAgUAAxUHaub8gTNXyj_OuGa-92qVwaFoitMAAuYSaxud3zlXmJMOeT7mFwkBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-03944": {
+      "audio_file_id": "CQACAgUAAxUHayOX71uIP4JSyu5D-NcM-aMY27kAApkqAAKFPBlVtvHdCqLPENI9BA",
+      "cached_at": "2026-12-17T08:06:08.866632+00:00",
+      "photo_file_id": "AgACAgUAAxUHayOX8F17daOxQUoE3Jydw-ZKzvYAAg0TaxuFPBlVnRYBJVLyI44BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-03951": {
       "audio_file_id": "CQACAgUAAxUHawlctXlACJGDlHkjU4Dzg-_Yx9YAAhsnAAKwrUlUQTM8S1CrCk09BA",
       "cached_at": "2026-11-27T10:34:30.521136+00:00",
@@ -32854,6 +33211,12 @@
       "last_message_id": 98,
       "published_at": "2026-09-29T07:56:07.229267+00:00"
     },
+    "v-00609": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 483,
+      "published_at": "2026-12-17T08:06:02.678311+00:00"
+    },
     "v-00623": {
       "count": 1,
       "last_cycle": 1,
@@ -33204,6 +33567,12 @@
       "last_cycle": 1,
       "last_message_id": 439,
       "published_at": "2026-12-08T12:52:07.668873+00:00"
+    },
+    "v-01053": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 487,
+      "published_at": "2026-12-17T08:06:14.197265+00:00"
     },
     "v-01055": {
       "count": 1,
@@ -34144,6 +34513,18 @@
       "last_message_id": 114,
       "published_at": "2026-10-02T07:59:08.912224+00:00"
     },
+    "v-02134": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 486,
+      "published_at": "2026-12-17T08:06:11.449162+00:00"
+    },
+    "v-02148": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 484,
+      "published_at": "2026-12-17T08:06:05.912540+00:00"
+    },
     "v-02158": {
       "count": 1,
       "last_cycle": 1,
@@ -35008,6 +35389,12 @@
       "last_message_id": 261,
       "published_at": "2026-11-01T08:46:57.913408+00:00"
     },
+    "v-03944": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 485,
+      "published_at": "2026-12-17T08:06:08.866659+00:00"
+    },
     "v-03951": {
       "count": 1,
       "last_cycle": 1,
@@ -35131,11 +35518,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-00609",
-    "v-02148",
-    "v-03944",
-    "v-02134",
-    "v-01053",
     "v-01030",
     "v-02468",
     "v-00930",
@@ -38181,41 +38563,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261116T090404Z-3c4bc490": {
-      "completed_at": "2026-11-16T09:04:20.555908+00:00",
-      "created_at": "2026-11-16T09:04:04.307718+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-01305"
-        },
-        {
-          "cycle": 1,
-          "id": "v-04022"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02757"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02178"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02038"
-        }
-      ],
-      "published_ids": [
-        "v-01305",
-        "v-04022",
-        "v-02757",
-        "v-02178",
-        "v-02038"
-      ],
-      "status": "completed"
-    },
     "20261117T101544Z-f7dd0fd1": {
       "completed_at": "2026-11-17T10:15:59.805655+00:00",
       "created_at": "2026-11-17T10:15:44.927994+00:00",
@@ -39228,6 +39575,41 @@
         "v-02755",
         "v-01448",
         "v-00056"
+      ],
+      "status": "completed"
+    },
+    "20261217T080557Z-4a2fc57c": {
+      "completed_at": "2026-12-17T08:06:14.256770+00:00",
+      "created_at": "2026-12-17T08:05:57.341149+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-00609"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02148"
+        },
+        {
+          "cycle": 1,
+          "id": "v-03944"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02134"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01053"
+        }
+      ],
+      "published_ids": [
+        "v-00609",
+        "v-02148",
+        "v-03944",
+        "v-02134",
+        "v-01053"
       ],
       "status": "completed"
     }
@@ -42705,6 +43087,43 @@
         "v-00056"
       ],
       "run_id": "20261216T131317Z-f9bcf4a4",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-17T08:06:14.256770+00:00",
+      "created_at": "2026-12-17T08:05:57.341149+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-00609"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02148"
+        },
+        {
+          "cycle": 1,
+          "id": "v-03944"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02134"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01053"
+        }
+      ],
+      "published_ids": [
+        "v-00609",
+        "v-02148",
+        "v-03944",
+        "v-02134",
+        "v-01053"
+      ],
+      "run_id": "20261217T080557Z-4a2fc57c",
       "status": "completed",
       "unknown_ids": []
     }
