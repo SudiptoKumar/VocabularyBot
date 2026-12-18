@@ -1,6 +1,31 @@
-# Vocabulary Bot V1.2.5
+<div align="center">
 
-This release keeps the approved photo-card design unchanged and hardens semantic meaning protection.
+<img src=".github/assets/logo.svg" alt="Vocabulary Bot logo" width="112" height="112" />
+
+# Vocabulary Bot
+
+**Daily vocabulary cards for Telegram.**
+
+Photo-card vocabulary lessons with protected word meanings, published daily.
+
+[![Live](https://img.shields.io/badge/Live-GitHub-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/SudiptoKumar/VocabularyBot)
+[![Telegram%20Newsroom](https://img.shields.io/badge/Telegram%20Newsroom-111111?style=for-the-badge)](#tech-stack)
+
+**[Open Vocabulary Bot](https://github.com/SudiptoKumar/VocabularyBot)**
+
+</div>
+
+## Screenshots
+
+<div align="center">
+
+<img src=".github/assets/screenshot-desktop.png" alt="Vocabulary Bot desktop screenshot" width="820" />
+
+| Phone |
+| :---: |
+| <img src=".github/assets/screenshot-phone.png" alt="Vocabulary Bot phone screenshot" width="300" /> |
+
+</div>
 
 ## Meaning protection
 
@@ -54,3 +79,56 @@ The production state branch is compatible because the database IDs and normalize
 
 
 Audio playback: the bot uses Telegram RichBlockAudio/standard music audio, uploads a small MP3 on demand, reuses its Telegram file_id, and sets title to the word with performer "Vocabulary" so clients render "Vocabulary - <Word>" without duplication. The Bot API does not expose a control to force a client to reset the playhead to 0 after completion; replay-at-end behavior is therefore client-side.
+
+## Privacy and safety
+
+- Bot tokens and API keys live in GitHub Actions secrets, never in the repository.
+- Only public channel posts are published; no reader data is collected.
+
+## Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Runtime | GitHub Actions |
+| Language | Python |
+| Publishing | Telegram Bot API |
+| Editorial AI | Cerebras |
+
+## Author
+
+**Sudipto Kumar (Karn)**
+
+[Portfolio](https://sudiptokumar.vercel.app) · [GitHub](https://github.com/SudiptoKumar) · [LinkedIn](https://www.linkedin.com/in/sudipto-kumar) · [Support](https://buymeacoffee.com/sudiptokumar)
+
+## Features
+
+| Feature | What it does |
+| --- | --- |
+| Discovery | Finds fresh vocabulary bot stories from trusted sources |
+| Editorial ranking | Scores and selects only high-value items |
+| Verification | Checks facts and sources before publishing |
+| Image cards | Clean photo cards with source branding |
+| Scheduling | Runs automatically on GitHub Actions |
+| Deduplication | Never repeats the same story |
+
+## How it works
+
+1. **Discover** — collect candidate stories from trusted sources.
+2. **Rank** — score relevance, freshness and materiality.
+3. **Verify** — check the facts against the source.
+4. **Publish** — post the selected stories to Telegram with image cards.
+
+## Setup
+
+Add the required secrets in GitHub Actions settings (bot token, channel and
+API keys named in the workflow file), then enable the workflow. Never commit
+secret values to the repository.
+
+## Project structure
+
+```text
+.github/workflows/   Scheduled publishing workflow
+*.py                 Discovery, ranking and publishing code
+README.md            This file
+```
+
