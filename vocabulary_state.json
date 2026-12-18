@@ -6907,6 +6907,122 @@
         }
       ]
     },
+    "v-00923": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "cb6a3eadebc028ce6d81baee1c7e29bc47aa55a0aaf490d345cbda999b6e7b82",
+      "antonyms": [
+        {
+          "meaning": "the way out",
+          "word": "exit"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "entry fee",
+        "entry form",
+        "entry point",
+        "entry ticket",
+        "entry deadline"
+      ],
+      "common_mistake_correct": "entry (noun) meaning a way in",
+      "common_mistake_wrong": "entry (verb) meaning to write down",
+      "definition_en": "An entry is the act of going into a place or the place where you can go in.",
+      "example_bn": "প্রতিযোগিতায় প্রবেশের আগে দয়া করে এন্ট্রি ফর্মটি পূরণ করুন।",
+      "example_en": "Please fill out the entry form before you enter the competition.",
+      "memory_hook": "Entry starts with “en‑”, think of “entering”.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 3,
+      "quiz_options": [
+        "exit",
+        "fee",
+        "form",
+        "way in"
+      ],
+      "quiz_question": "What does \"entry\" mean in \"entry form\"?",
+      "short_meaning_en": "access",
+      "synonyms": [
+        {
+          "meaning": "the act of entering",
+          "word": "admission"
+        },
+        {
+          "meaning": "the right or opportunity to enter",
+          "word": "access"
+        },
+        {
+          "meaning": "an entrance",
+          "word": "gateway"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "enter"
+        },
+        {
+          "type": "noun",
+          "word": "entrant"
+        },
+        {
+          "type": "noun",
+          "word": "entryway"
+        }
+      ]
+    },
+    "v-00930": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "13c00f3d84c35c4dad0d5feecf8ade663147676f271e901819d2c4ceea8efcbe",
+      "antonyms": [
+        {
+          "meaning": "the current time",
+          "word": "present"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "ancient era",
+        "modern era",
+        "era of change",
+        "era of peace",
+        "era name"
+      ],
+      "common_mistake_correct": "era (noun) meaning a period of time",
+      "common_mistake_wrong": "era (verb) meaning to erase",
+      "definition_en": "An era is a distinct period of history marked by particular events or characteristics.",
+      "example_bn": "ভিক্টোরিয়ান যুগ তার কঠোর সামাজিক নিয়মের জন্য পরিচিত ছিল।",
+      "example_en": "The Victorian era was known for its strict social rules.",
+      "memory_hook": "Era sounds like “air‑a”; imagine the air changing over time.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "mission",
+        "era",
+        "soft",
+        "fashion"
+      ],
+      "quiz_question": "Which word describes a distinct period of history?",
+      "short_meaning_en": "period",
+      "synonyms": [
+        {
+          "meaning": "a notable period in history",
+          "word": "epoch"
+        },
+        {
+          "meaning": "a long period of time",
+          "word": "age"
+        },
+        {
+          "meaning": "a length of time",
+          "word": "period"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "era's"
+        }
+      ]
+    },
     "v-00932": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "463871dd6edb09c8865a2beb4004fbe20e1f6f4db961f5986e9d5705ea704c1b",
@@ -7842,6 +7958,68 @@
         {
           "type": "adjective",
           "word": "fanatic"
+        }
+      ]
+    },
+    "v-01030": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "56492093a5a4956dd44b1587b273edc1a02ed521c675a3b53eb38afd348ddc85",
+      "antonyms": [
+        {
+          "meaning": "clothing that is not fashionable",
+          "word": "outfit"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "fashion industry",
+        "fashion show",
+        "fashion trend",
+        "fashion sense",
+        "high fashion"
+      ],
+      "common_mistake_correct": "fashion (noun) meaning a style of clothing",
+      "common_mistake_wrong": "fashion (verb) meaning to make something fashionable",
+      "definition_en": "A popular style of clothing and accessories at a particular time.",
+      "example_bn": "সে সবসময় সর্বশেষ ফ্যাশন অনুসরণ করে।",
+      "example_en": "She always follows the latest fashion.",
+      "memory_hook": "Think of \"fash\" as “flash” of new clothes each season.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "trend",
+        "fashion",
+        "mission",
+        "era"
+      ],
+      "quiz_question": "Which word best matches the meaning \"popular style of clothing\"?",
+      "short_meaning_en": "style",
+      "synonyms": [
+        {
+          "meaning": "a general direction in which something is developing",
+          "word": "trend"
+        },
+        {
+          "meaning": "a distinctive manner",
+          "word": "style"
+        },
+        {
+          "meaning": "the prevailing fashion",
+          "word": "vogue"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "fashionable"
+        },
+        {
+          "type": "adverb",
+          "word": "fashionably"
+        },
+        {
+          "type": "noun",
+          "word": "fashionista"
         }
       ]
     },
@@ -13594,6 +13772,64 @@
         {
           "type": "noun",
           "word": "milker"
+        }
+      ]
+    },
+    "v-01673": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "46a2e3ffda5c6858e2b797943e298d795bf26b3bc6f08d271de20aa765cb2876",
+      "antonyms": [
+        {
+          "meaning": "failure to act",
+          "word": "neglect"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "mission statement",
+        "mission control",
+        "secret mission",
+        "mission possible",
+        "mission critical"
+      ],
+      "common_mistake_correct": "mission (noun) meaning a special task",
+      "common_mistake_wrong": "mission (verb) meaning to miss",
+      "definition_en": "A mission is a specific task or purpose, often involving travel or a special assignment.",
+      "example_bn": "অ্যাস্ট্রোনটের মিশন ছিল স্যাটেলাইট মেরামত করা।",
+      "example_en": "The astronaut's mission was to repair the satellite.",
+      "memory_hook": "Mission sounds like “mission‑ary”; think of a messenger on a special task.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "soft",
+        "entry",
+        "mission",
+        "era"
+      ],
+      "quiz_question": "Which word best fits the meaning \"a special task\"?",
+      "short_meaning_en": "task",
+      "synonyms": [
+        {
+          "meaning": "a piece of work given to someone",
+          "word": "assignment"
+        },
+        {
+          "meaning": "a piece of work to be done",
+          "word": "task"
+        },
+        {
+          "meaning": "a goal",
+          "word": "objective"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "missionary"
+        },
+        {
+          "type": "verb",
+          "word": "missioned"
         }
       ]
     },
@@ -19710,6 +19946,68 @@
         {
           "type": "noun",
           "word": "societies"
+        }
+      ]
+    },
+    "v-02468": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "449138dbc96e18b7524f65a8113f6804d26089ffbec5b86a3d2182f5ba0a24e1",
+      "antonyms": [
+        {
+          "meaning": "solid and firm",
+          "word": "hard"
+        },
+        {
+          "meaning": "stiff",
+          "word": "rigid"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "soft fabric",
+        "soft voice",
+        "soft skin",
+        "soft light",
+        "soft touch"
+      ],
+      "common_mistake_correct": "soft (adjective) meaning not hard",
+      "common_mistake_wrong": "soft (noun) meaning a soft drink",
+      "definition_en": "Soft means having a smooth, gentle, or not hard texture.",
+      "example_bn": "বালিশটি নরম এবং আরামদায়ক।",
+      "example_en": "The pillow is soft and comfortable.",
+      "memory_hook": "Soft sounds like “so‑ft” – think of a gentle sigh.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "hard",
+        "rough",
+        "not hard",
+        "cold"
+      ],
+      "quiz_question": "What does \"soft\" mean in the sentence \"The blanket is soft\"?",
+      "short_meaning_en": "not hard",
+      "synonyms": [
+        {
+          "meaning": "mild or kind",
+          "word": "gentle"
+        },
+        {
+          "meaning": "even surface",
+          "word": "smooth"
+        },
+        {
+          "meaning": "soft like a cushion",
+          "word": "cushiony"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adverb",
+          "word": "softly"
+        },
+        {
+          "type": "noun",
+          "word": "softness"
         }
       ]
     },
@@ -27430,6 +27728,22 @@
       "source_fingerprint": "1aef20338137e2d7b9f56c1f576adc748417dd226b342fb125355e9ed2dd1596",
       "status": "valid"
     },
+    "v-00923": {
+      "audited_at": "2026-12-18T07:48:06.458516+00:00",
+      "confidence": 0.96,
+      "meaning_bn": "প্রবেশ, এন্ট্রি, প্রবেশপথ",
+      "reason": "The source meaning includes “গমনাগমন” which does not correspond to the primary senses of the English noun “entry”. The appropriate Bangla translations are “প্রবেশ”, “এন্ট্রি” or “প্রবেশপথ”.",
+      "source_fingerprint": "7c54e7c8d9911518e7e0897204efa7262cc9e3db30cee825a27f3d38fe4484b4",
+      "status": "corrected"
+    },
+    "v-00930": {
+      "audited_at": "2026-12-18T07:48:06.186485+00:00",
+      "confidence": 0.96,
+      "meaning_bn": "যুগ, সময়",
+      "reason": "The source meaning includes the nonsensical fragment “অব্দ;” which is not a Bangla translation of “era”. The appropriate Bangla meaning for the noun “era” is “যুগ, সময়”.",
+      "source_fingerprint": "64d3cb92d52a8dbba29ad6e1c6a99fa0e1b771eb361e369a7736d6ccb2178422",
+      "status": "corrected"
+    },
     "v-00932": {
       "audited_at": "2026-12-10T16:25:52.736272+00:00",
       "confidence": 0.96,
@@ -27548,6 +27862,14 @@
       "meaning_bn": "পাখা, উগ্র অনুরাগী",
       "reason": "Both senses of 'fan' are accurately represented.",
       "source_fingerprint": "c6202a64643a295cbe14b25941a031a08f690ccee5f507202b14e96226dfec1f",
+      "status": "valid"
+    },
+    "v-01030": {
+      "audited_at": "2026-12-18T07:48:05.937705+00:00",
+      "confidence": 0.95,
+      "meaning_bn": "পোশাক ইত্যাদির প্রচলিত রীতি",
+      "reason": "The supplied Bangla meaning accurately captures the common sense of the English word “fashion” as a customary style of clothing.",
+      "source_fingerprint": "56492093a5a4956dd44b1587b273edc1a02ed521c675a3b53eb38afd348ddc85",
       "status": "valid"
     },
     "v-01037": {
@@ -28284,6 +28606,14 @@
       "meaning_bn": "দুধ, দুগ্ধ",
       "reason": "The Bangla meaning accurately reflects the English noun 'milk' as a dairy product.",
       "source_fingerprint": "66e08b1eaa1139b8ae5119945ab279614d9e69b209c1be7de95628633224c04a",
+      "status": "valid"
+    },
+    "v-01673": {
+      "audited_at": "2026-12-18T07:48:06.458579+00:00",
+      "confidence": 0.94,
+      "meaning_bn": "দৌতা, দূতের কাজ",
+      "reason": "The supplied meaning aligns with one valid sense of “mission” as a messenger’s task.",
+      "source_fingerprint": "46a2e3ffda5c6858e2b797943e298d795bf26b3bc6f08d271de20aa765cb2876",
       "status": "valid"
     },
     "v-01686": {
@@ -29076,6 +29406,14 @@
       "meaning_bn": "সমাজ, সম্প্রদায়",
       "reason": "The provided Bengali meaning accurately reflects the noun \"society\".",
       "source_fingerprint": "9f3a9ee166503d67a79a78f96fc5d6464060968a3e6b478a0f195eeebe1dc8e2",
+      "status": "valid"
+    },
+    "v-02468": {
+      "audited_at": "2026-12-18T07:48:05.937762+00:00",
+      "confidence": 0.96,
+      "meaning_bn": "নরম, মোলায়েম",
+      "reason": "The meaning correctly corresponds to the adjective “soft”.",
+      "source_fingerprint": "449138dbc96e18b7524f65a8113f6804d26089ffbec5b86a3d2182f5ba0a24e1",
       "status": "valid"
     },
     "v-02470": {
@@ -30690,6 +31028,18 @@
       "photo_file_id": "AgACAgUAAxUHauGq8mIOjUud66tpOQuWZknv7pQAAkAeaxsz9xBXc9_6qXp368YBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-00923": {
+      "audio_file_id": "CQACAgUAAxUHayTlQGpYarzcGzNYEfP8jUGrv_oAArEoAAK79CFVZA8kNPSDy9M9BA",
+      "cached_at": "2026-12-18T07:48:17.457660+00:00",
+      "photo_file_id": "AgACAgUAAxUHayTlQLYo3ukgqLyuyd4AAQ9o6JNSAAKzF2sbu_QhVXsDqoRd3UCIAQADAgADcwADPQQ",
+      "version": "1.2.5"
+    },
+    "v-00930": {
+      "audio_file_id": "CQACAgUAAxUHayTlPjNmpjjeyFs0sXnEvVStHr4AArAoAAK79CFV6MIdO_gLh909BA",
+      "cached_at": "2026-12-18T07:48:15.185619+00:00",
+      "photo_file_id": "AgACAgUAAxUHayTlPvrY1KG9QbL04DQLH-NpUgIAArIXaxu79CFVfPMaECnNqvcBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-00932": {
       "audio_file_id": "CQACAgUAAxUHaxrSl5b7zuNkJp6U2LH66dR2MRkAAq8xAAJhgthU0zKXytEFkic9BA",
       "cached_at": "2026-12-10T16:26:00.510046+00:00",
@@ -30778,6 +31128,12 @@
       "audio_file_id": "CQACAgUAAxUHav7Hxl4Reo1QKVBF13OV_xvHabYAAsIlAAKEo_hXyuefdxl-A6Q9BA",
       "cached_at": "2026-11-19T09:56:23.546727+00:00",
       "photo_file_id": "AgACAgUAAxUHav7Hx4AAAYgAAd9dWrLcWaOwQ1MTcQAC0BRrG4Sj-FeZNUUNOI_AKgEAAwIAA3MAAz0E",
+      "version": "1.2.5"
+    },
+    "v-01030": {
+      "audio_file_id": "CQACAgUAAxUHayTlOckMWw4ECvwguW5rJxfNUvIAAq4oAAK79CFVuih4uXFx_JQ9BA",
+      "cached_at": "2026-12-18T07:48:10.595882+00:00",
+      "photo_file_id": "AgACAgUAAxUHayTlOndqN5cquZrcpWpVFm8m_h4AArAXaxu79CFVd6Qi25HNq0gBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01037": {
@@ -31363,6 +31719,12 @@
       "audio_file_id": "CQACAgUAAxUHauGq6ROqjFWuYvVQ-bhRqzx-v5AAAuUlAAIz9xBXMqVEcMXNWOU9BA",
       "cached_at": "2026-10-28T07:57:30.110905+00:00",
       "photo_file_id": "AgACAgUAAxUHauGq6cJmIRpAuqnxz5__grlKtO8AAjweaxsz9xBXqKOP7hnmM0cBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01673": {
+      "audio_file_id": "CQACAgUAAxUHayTlQzp3r6pPQP8bY961UM2bInYAArIoAAK79CFVKN0Rb3bYDQ49BA",
+      "cached_at": "2026-12-18T07:48:19.799311+00:00",
+      "photo_file_id": "AgACAgUAAxUHayTlQykWSathK2W81wv0Lbby6DwAArQXaxu79CFVBh-0ZI4xJccBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01678": {
@@ -31993,6 +32355,12 @@
       "cached_at": "2026-09-26T12:40:08.781838+00:00",
       "photo_file_id": "AgACAgUAAxUHare9KLdwTWTSEvFqOeVdn4fPdpIAAh0TaxvpIcFVjjRxVIq3RLsBAAMCAANzAAM9BA",
       "version": "1.2.0"
+    },
+    "v-02468": {
+      "audio_file_id": "CQACAgUAAxUHayTlPBCOzR3t8XbSnpJp9bQ4K0kAAq8oAAK79CFVvyejr2UQMgs9BA",
+      "cached_at": "2026-12-18T07:48:12.998650+00:00",
+      "photo_file_id": "AgACAgUAAxUHayTlPMWLe2AnsgKmAjeQyfG3j0YAArEXaxu79CFVhz1_2M8Rof8BAAMCAANzAAM9BA",
+      "version": "1.2.5"
     },
     "v-02470": {
       "audio_file_id": "CQACAgUAAxUHaxCwK3ocLL7pB5JBswu_6WxS2uIAAoMqAAKLKoBUJj8J7udM-NU9BA",
@@ -33454,6 +33822,18 @@
       "last_message_id": 242,
       "published_at": "2026-10-28T07:57:39.349534+00:00"
     },
+    "v-00923": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 491,
+      "published_at": "2026-12-18T07:48:17.457686+00:00"
+    },
+    "v-00930": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 490,
+      "published_at": "2026-12-18T07:48:15.185646+00:00"
+    },
     "v-00932": {
       "count": 1,
       "last_cycle": 1,
@@ -33543,6 +33923,12 @@
       "last_cycle": 1,
       "last_message_id": 351,
       "published_at": "2026-11-19T09:56:23.546753+00:00"
+    },
+    "v-01030": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 488,
+      "published_at": "2026-12-18T07:48:10.595911+00:00"
     },
     "v-01037": {
       "count": 1,
@@ -34137,6 +34523,12 @@
       "last_cycle": 1,
       "last_message_id": 238,
       "published_at": "2026-10-28T07:57:30.110935+00:00"
+    },
+    "v-01673": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 492,
+      "published_at": "2026-12-18T07:48:19.799338+00:00"
     },
     "v-01678": {
       "count": 1,
@@ -34770,6 +35162,12 @@
       "last_cycle": 1,
       "last_message_id": 64,
       "published_at": "2026-09-26T12:40:08.781891+00:00"
+    },
+    "v-02468": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 489,
+      "published_at": "2026-12-18T07:48:12.998679+00:00"
     },
     "v-02470": {
       "count": 1,
@@ -35518,11 +35916,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-01030",
-    "v-02468",
-    "v-00930",
-    "v-00923",
-    "v-01673",
     "v-01477",
     "v-02372",
     "v-01159",
@@ -38563,41 +38956,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261117T101544Z-f7dd0fd1": {
-      "completed_at": "2026-11-17T10:15:59.805655+00:00",
-      "created_at": "2026-11-17T10:15:44.927994+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-00160"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01636"
-        },
-        {
-          "cycle": 1,
-          "id": "v-04254"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01345"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01896"
-        }
-      ],
-      "published_ids": [
-        "v-00160",
-        "v-01636",
-        "v-04254",
-        "v-01345",
-        "v-01896"
-      ],
-      "status": "completed"
-    },
     "20261118T094657Z-1cccc7fb": {
       "completed_at": "2026-11-18T09:47:14.418324+00:00",
       "created_at": "2026-11-18T09:46:57.704512+00:00",
@@ -39610,6 +39968,41 @@
         "v-03944",
         "v-02134",
         "v-01053"
+      ],
+      "status": "completed"
+    },
+    "20261218T074805Z-4fb51b50": {
+      "completed_at": "2026-12-18T07:48:19.880544+00:00",
+      "created_at": "2026-12-18T07:48:05.487255+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-01030"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02468"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00930"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00923"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01673"
+        }
+      ],
+      "published_ids": [
+        "v-01030",
+        "v-02468",
+        "v-00930",
+        "v-00923",
+        "v-01673"
       ],
       "status": "completed"
     }
@@ -43124,6 +43517,43 @@
         "v-01053"
       ],
       "run_id": "20261217T080557Z-4a2fc57c",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-18T07:48:19.880544+00:00",
+      "created_at": "2026-12-18T07:48:05.487255+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-01030"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02468"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00930"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00923"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01673"
+        }
+      ],
+      "published_ids": [
+        "v-01030",
+        "v-02468",
+        "v-00930",
+        "v-00923",
+        "v-01673"
+      ],
+      "run_id": "20261218T074805Z-4fb51b50",
       "status": "completed",
       "unknown_ids": []
     }
