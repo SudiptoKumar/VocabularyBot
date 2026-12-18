@@ -25,6 +25,7 @@ Photo-card vocabulary lessons with protected word meanings, published daily.
 | :---: |
 | <img src=".github/assets/screenshot-phone.png" alt="Vocabulary Bot phone screenshot" width="300" /> |
 
+
 </div>
 
 ## Meaning protection
@@ -87,12 +88,11 @@ Audio playback: the bot uses Telegram RichBlockAudio/standard music audio, uploa
 
 ## Tech stack
 
-| Layer | Technology |
-| --- | --- |
-| Runtime | GitHub Actions |
-| Language | Python |
-| Publishing | Telegram Bot API |
-| Editorial AI | Cerebras |
+- **Runtime** — GitHub Actions
+- **Language** — Python
+- **Publishing** — Telegram Bot API
+- **Editorial AI** — Cerebras
+
 
 ## Author
 
@@ -102,14 +102,13 @@ Audio playback: the bot uses Telegram RichBlockAudio/standard music audio, uploa
 
 ## Features
 
-| Feature | What it does |
-| --- | --- |
-| Discovery | Finds fresh vocabulary bot stories from trusted sources |
-| Editorial ranking | Scores and selects only high-value items |
-| Verification | Checks facts and sources before publishing |
-| Image cards | Clean photo cards with source branding |
-| Scheduling | Runs automatically on GitHub Actions |
-| Deduplication | Never repeats the same story |
+- **Discovery** — Finds fresh vocabulary bot stories from trusted sources
+- **Editorial ranking** — Scores and selects only high-value items
+- **Verification** — Checks facts and sources before publishing
+- **Image cards** — Clean photo cards with source branding
+- **Scheduling** — Runs automatically on GitHub Actions
+- **Deduplication** — Never repeats the same story
+
 
 ## How it works
 
