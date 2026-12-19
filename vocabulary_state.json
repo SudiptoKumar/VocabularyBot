@@ -9128,6 +9128,60 @@
         }
       ]
     },
+    "v-01159": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "43486b040f57cee88530c19111ba0b265040940ccd9c09d8274eb7c653ac7d6a",
+      "antonyms": [
+        {
+          "meaning": "a way out",
+          "word": "exit"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "gate fee",
+        "gate opening",
+        "gate security",
+        "gate lock",
+        "gate number"
+      ],
+      "common_mistake_correct": "*He drove the car through the gate.*",
+      "common_mistake_wrong": "*He gate the car.*",
+      "definition_en": "A movable barrier that controls entry to a place.",
+      "example_bn": "সন্ধ্যায় গেটটি বন্ধ ছিল।",
+      "example_en": "The gate was closed at sunset.",
+      "memory_hook": "Gate sounds like \"gate\" – the gate you open to go in.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "wall",
+        "gate",
+        "window",
+        "roof"
+      ],
+      "quiz_question": "Which word describes a barrier that controls entry?",
+      "short_meaning_en": "entrance",
+      "synonyms": [
+        {
+          "meaning": "a way in",
+          "word": "entrance"
+        },
+        {
+          "meaning": "an opening",
+          "word": "portal"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "gateway"
+        },
+        {
+          "type": "adjective",
+          "word": "gated"
+        }
+      ]
+    },
     "v-01163": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "99198776bc7a387405f2ffe1f34ceaf569493b14121df9f445f0c0cae3d20b53",
@@ -12094,6 +12148,55 @@
         {
           "type": "verb",
           "word": "killed"
+        }
+      ]
+    },
+    "v-01477": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "75a0c7a597ea5fbdb2b96817c414d54ebbaf48d2a8a9b42865006b92399d0e66",
+      "antonyms": [],
+      "cefr": "A1",
+      "collocations": [
+        "kitchen sink",
+        "kitchen table",
+        "kitchen cabinet",
+        "kitchen staff",
+        "kitchen floor"
+      ],
+      "common_mistake_correct": "",
+      "common_mistake_wrong": "",
+      "definition_en": "A room where food is prepared and cooked.",
+      "example_bn": "সে রাতের খাবারের আগে রান্নাঘর পরিষ্কার করেছে।",
+      "example_en": "She cleaned the kitchen before dinner.",
+      "memory_hook": "Think of a KItchen where you KItch the food.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "garage",
+        "kitchen",
+        "library",
+        "bathroom"
+      ],
+      "quiz_question": "Which word means a room for preparing meals?",
+      "short_meaning_en": "cooking room",
+      "synonyms": [
+        {
+          "meaning": "a place where cooking is done",
+          "word": "cookhouse"
+        },
+        {
+          "meaning": "the space used for cooking",
+          "word": "cooking area"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "kitchenette"
+        },
+        {
+          "type": "noun",
+          "word": "kitchenware"
         }
       ]
     },
@@ -16614,6 +16717,59 @@
         }
       ]
     },
+    "v-02051": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "196a31c53adf26ba0155a35330a9c34e9d22e02a0bfb74ff8b9d19e461426081",
+      "antonyms": [
+        {
+          "meaning": "less important",
+          "word": "secondary"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "prime minister",
+        "prime interest rate",
+        "prime location",
+        "prime example",
+        "prime time"
+      ],
+      "common_mistake_correct": "*He is a top student.*",
+      "common_mistake_wrong": "*He is a prime student.*",
+      "definition_en": "Most important or of the highest quality.",
+      "example_bn": "তিনি চাকরির জন্য প্রধান প্রার্থীরূপে নির্বাচিত হয়েছেন।",
+      "example_en": "She was chosen as the prime candidate for the job.",
+      "memory_hook": "Prime sounds like \"prime\" numbers – the first and most important ones.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 0,
+      "quiz_options": [],
+      "quiz_question": "What does \"prime\" mean in \"prime minister\"?",
+      "short_meaning_en": "main",
+      "synonyms": [
+        {
+          "meaning": "most important",
+          "word": "chief"
+        },
+        {
+          "meaning": "primary",
+          "word": "principal"
+        },
+        {
+          "meaning": "first",
+          "word": "primary"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adverb",
+          "word": "primarily"
+        },
+        {
+          "type": "adjective",
+          "word": "primeval"
+        }
+      ]
+    },
     "v-02067": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "446a950b372662aa1afd94abd1f22172c7909e5bd9535c04ae55b1c33c133e8a",
@@ -17732,6 +17888,60 @@
         {
           "type": "adverb",
           "word": "regionally"
+        }
+      ]
+    },
+    "v-02205": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "0f5574b62019fbf2b1816f74bf143f6d46f8dfe89bd594287627969d94737738",
+      "antonyms": [
+        {
+          "meaning": "not connected",
+          "word": "irrelevant"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "relevant information",
+        "relevant experience",
+        "relevant to",
+        "highly relevant",
+        "relevant data"
+      ],
+      "common_mistake_correct": "*This is relevant to the issue.*",
+      "common_mistake_wrong": "*This is relevant about the issue.*",
+      "definition_en": "Connected with the subject being discussed; appropriate.",
+      "example_bn": "আপনার মন্তব্যগুলো বিষয়ের সাথে প্রাসঙ্গিক।",
+      "example_en": "Your comments are relevant to the topic.",
+      "memory_hook": "Remember \"relevant\" uses the preposition \"to\" – \"relevant to\".",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "irrelevant",
+        "relevant",
+        "unrelated",
+        "optional"
+      ],
+      "quiz_question": "Which word means \"connected with the subject\"?",
+      "short_meaning_en": "pertinent",
+      "synonyms": [
+        {
+          "meaning": "relating directly",
+          "word": "pertinent"
+        },
+        {
+          "meaning": "suitable",
+          "word": "applicable"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "relevancy"
+        },
+        {
+          "type": "adjective",
+          "word": "irrelevant"
         }
       ]
     },
@@ -19095,6 +19305,63 @@
         {
           "type": "noun",
           "word": "setter"
+        }
+      ]
+    },
+    "v-02372": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "07def3f1b63dce36ebf59238d11a1dc9bdaca9867387702198d1e9b5b4027508",
+      "antonyms": [
+        {
+          "meaning": "to break up",
+          "word": "disrupt"
+        },
+        {
+          "meaning": "to cause instability",
+          "word": "unsettle"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "settle a dispute",
+        "settle down",
+        "settle the account",
+        "settle in",
+        "settle the matter"
+      ],
+      "common_mistake_correct": "*We need to schedule the meeting.*",
+      "common_mistake_wrong": "*We need to settle the meeting.*",
+      "definition_en": "To make something stable or to resolve a problem.",
+      "example_bn": "ম্যানেজার আগামীকাল বিতর্কটি মীমাংসা করবেন।",
+      "example_en": "The manager will settle the dispute tomorrow.",
+      "memory_hook": "Think of \"settle\" as putting a stone to make the ground steady.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 0,
+      "quiz_options": [],
+      "quiz_question": "What does \"settle\" mean in \"settle a dispute\"?",
+      "short_meaning_en": "establish",
+      "synonyms": [
+        {
+          "meaning": "to find a solution",
+          "word": "resolve"
+        },
+        {
+          "meaning": "to choose a course",
+          "word": "decide"
+        },
+        {
+          "meaning": "to put in order",
+          "word": "arrange"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "settlement"
+        },
+        {
+          "type": "noun",
+          "word": "settler"
         }
       ]
     },
@@ -28008,6 +28275,14 @@
       "source_fingerprint": "64f03527ac568c5c96d7caa783b780ac702f0982980d70b6307024e99d1e131c",
       "status": "valid"
     },
+    "v-01159": {
+      "audited_at": "2026-12-19T07:30:21.260159+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "ফটক, প্রবেশ-পথ",
+      "reason": "Both Bangla terms accurately describe a 'gate' as an entrance or small door.",
+      "source_fingerprint": "43486b040f57cee88530c19111ba0b265040940ccd9c09d8274eb7c653ac7d6a",
+      "status": "valid"
+    },
     "v-01163": {
       "audited_at": "2026-10-07T08:12:46.951587+00:00",
       "confidence": 0.98,
@@ -28398,6 +28673,14 @@
       "meaning_bn": "প্রাণনাশ, হত্যা, নাশ",
       "reason": "The Bangla meanings correctly represent the noun 'killing'.",
       "source_fingerprint": "39a5218f45acba9e62f63f167777483303a50bf89963e935d7d2be2caed0595d",
+      "status": "valid"
+    },
+    "v-01477": {
+      "audited_at": "2026-12-19T07:30:21.260076+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "রান্নাঘর",
+      "reason": "The Bangla meaning correctly matches the English word 'kitchen' as the place where food is prepared.",
+      "source_fingerprint": "75a0c7a597ea5fbdb2b96817c414d54ebbaf48d2a8a9b42865006b92399d0e66",
       "status": "valid"
     },
     "v-01486": {
@@ -28960,6 +29243,14 @@
       "source_fingerprint": "f0462865b86b797fcb972f6cea18d39444ffd91c3f644396437f213e01a7e311",
       "status": "valid"
     },
+    "v-02051": {
+      "audited_at": "2026-12-19T07:30:21.260199+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "প্রধান, উৎকৃষ্ট, উত্তম",
+      "reason": "These Bangla equivalents accurately reflect the adjective 'prime' meaning 'main', 'excellent', or 'best'.",
+      "source_fingerprint": "196a31c53adf26ba0155a35330a9c34e9d22e02a0bfb74ff8b9d19e461426081",
+      "status": "valid"
+    },
     "v-02067": {
       "audited_at": "2026-12-06T09:57:04.555635+00:00",
       "confidence": 0.99,
@@ -29111,6 +29402,14 @@
       "reason": "The supplied Bangla meaning 'অমনোযোগী, অগ্রাহ্য করে।' corresponds to 'neglect' or 'ignore', which does not match the English headword 'region'.",
       "source_fingerprint": "8cf97c680ccd81c4d0fe2c6c69875b361bf3f51ad2825a451cfef053276c8f91",
       "status": "corrected"
+    },
+    "v-02205": {
+      "audited_at": "2026-12-19T07:30:21.260179+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "প্রাসঙ্গিক, সম্পর্কিত",
+      "reason": "The meanings correctly capture the adjective 'relevant' meaning 'pertinent' or 'related'.",
+      "source_fingerprint": "0f5574b62019fbf2b1816f74bf143f6d46f8dfe89bd594287627969d94737738",
+      "status": "valid"
     },
     "v-02210": {
       "audited_at": "2026-11-01T08:46:46.907423+00:00",
@@ -29295,6 +29594,14 @@
       "reason": "The supplied meaning contains an erroneous fragment 'অন্ত যাওয়া' which does not correspond to any sense of 'set'; the correct Bangla meanings are 'স্থাপন করা' and 'নির্ধারণ করা'.",
       "source_fingerprint": "f13cf166002c1684cf4e41dc5f57e7b1e65c8965d61a9f183fa60ca46bee3def",
       "status": "corrected"
+    },
+    "v-02372": {
+      "audited_at": "2026-12-19T07:30:21.260135+00:00",
+      "confidence": 0.98,
+      "meaning_bn": "স্থির করা, মীমাংসা করা, নিশ্চিত করতে",
+      "reason": "The supplied meanings correspond to the verb 'settle' (to make stable, to resolve, to ensure).",
+      "source_fingerprint": "07def3f1b63dce36ebf59238d11a1dc9bdaca9867387702198d1e9b5b4027508",
+      "status": "valid"
     },
     "v-02375": {
       "audited_at": "2026-10-05T08:26:36.600126+00:00",
@@ -31249,6 +31556,12 @@
       "version": "1.0.3",
       "voice_file_id": "AwACAgUAAxUHarZnT-zISsXl57VxKNnfeRFEBkwAAuwkAALpIbFVR9KoeBTEukg9BA"
     },
+    "v-01159": {
+      "audio_file_id": "CQACAgUAAxUHayYylAnqz0x18FQa4ZKzPo1A-okAAi0oAAJUmjhV5g_PQDXC-149BA",
+      "cached_at": "2026-12-19T07:30:29.213411+00:00",
+      "photo_file_id": "AgACAgUAAxUHayYylD8b5L0Kjp0cyJYlPNmPCw4AAl8VaxtUmjhV_ZstwAmhp0wBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-01163": {
       "audio_file_id": "CQACAgUAAxUHasX_BezdqVcyffKIQ54XuFa-SqEAAnMrAAKIuzFWea1nUwtLKyQ9BA",
       "cached_at": "2026-10-07T08:12:53.742570+00:00",
@@ -31553,6 +31866,12 @@
       "audio_file_id": "CQACAgUAAxUHasimpoLZBUKXbQYcoNxU3pPWtKkAApYmAALvcUlWKxomzCv-ais9BA",
       "cached_at": "2026-10-09T08:32:39.639310+00:00",
       "photo_file_id": "AgACAgUAAxUHasimp-qzLL1L2_Tf7EoTnsrHXjcAApYYaxvvcUlWcBRSoc1KacUBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01477": {
+      "audio_file_id": "CQACAgUAAxUHayYykGBjt5fnnqbDSod9dKhCnf0AAisoAAJUmjhV2ihmw2OWdKc9BA",
+      "cached_at": "2026-12-19T07:30:24.922936+00:00",
+      "photo_file_id": "AgACAgUAAxUHayYykOLx83_26NU3r9xRa_BaPhEAAl0VaxtUmjhVtM2Dpk_K8VMBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01486": {
@@ -32020,6 +32339,12 @@
       "photo_file_id": "AgACAgUAAxUHavGO1t7MVqwnPz91OTisJGNqd1sAAt4YaxsIwJFXBagDKY1IOY4BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02051": {
+      "audio_file_id": "CQACAgUAAxUHayYymD9x5Jl5KlBR_o_b1DbL2iYAAi8oAAJUmjhVRVHCDMYzdpI9BA",
+      "cached_at": "2026-12-19T07:30:33.450510+00:00",
+      "photo_file_id": "AgACAgUAAxUHayYymGbENZ1kJU4khl8oTNvAJwUAAmEVaxtUmjhVWbKE4oZr5DoBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02067": {
       "audio_file_id": "CQACAgUAAxUHaxUxe6ZXPqMmAAERNCYbIvp0qp3uAAJqJAACDk6xVMLlXvM6qMyCPQQ",
       "cached_at": "2026-12-06T09:57:16.619642+00:00",
@@ -32132,6 +32457,12 @@
       "audio_file_id": "CQACAgUAAxUHaxf9c899fTr6n5zsnTZC0QJgzqAAAk0pAAKfOcFUZOh8nYNDszA9BA",
       "cached_at": "2026-12-08T12:52:04.533084+00:00",
       "photo_file_id": "AgACAgUAAxUHaxf9dOm8hUKasHsydoA-seGEP4wAAtkUaxufOcFU0BYRe48Kj_ABAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-02205": {
+      "audio_file_id": "CQACAgUAAxUHayYylkgN9ZqwNe77NONWEpfIGCYAAi4oAAJUmjhV8hHl30Bx9-k9BA",
+      "cached_at": "2026-12-19T07:30:31.407190+00:00",
+      "photo_file_id": "AgACAgUAAxUHayYylt9IOGQHqSJYqBkujaynoMIAAmAVaxtUmjhVufpWA04eBLgBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-02210": {
@@ -32271,6 +32602,12 @@
       "cached_at": "2026-09-27T00:35:55.648403+00:00",
       "photo_file_id": "AgACAgUAAxUHarhk6-CmlVcgIdgBe2mc7hQhmg8AAg4UaxucC8lVxgKDTSyfcM8BAAMCAANzAAM9BA",
       "version": "1.2.4"
+    },
+    "v-02372": {
+      "audio_file_id": "CQACAgUAAxUHayYykjKcYm1Zqg0a1yo8G0EUAoMAAiwoAAJUmjhVpNGvVnFlU009BA",
+      "cached_at": "2026-12-19T07:30:26.848353+00:00",
+      "photo_file_id": "AgACAgUAAxUHayYykgkYfwRDmt7iwXcNjXj6EVsAAl4VaxtUmjhVZUnfXoOOQ9cBAAMCAANzAAM9BA",
+      "version": "1.2.5"
     },
     "v-02375": {
       "audio_file_id": "CQACAgUAAxUHasNfQocFhAumnowdJAJSauesSE4AAhwhAAJCJRhWAt5_ji8PJTg9BA",
@@ -34046,6 +34383,12 @@
       "published_at": "2026-09-25T12:21:35.598865+00:00",
       "quiz_message_id": 27
     },
+    "v-01159": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 495,
+      "published_at": "2026-12-19T07:30:29.213439+00:00"
+    },
     "v-01163": {
       "count": 1,
       "last_cycle": 1,
@@ -34353,6 +34696,12 @@
       "last_cycle": 1,
       "last_message_id": 151,
       "published_at": "2026-10-09T08:32:39.639346+00:00"
+    },
+    "v-01477": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 493,
+      "published_at": "2026-12-19T07:30:24.922968+00:00"
     },
     "v-01486": {
       "count": 1,
@@ -34827,6 +35176,12 @@
       "last_message_id": 302,
       "published_at": "2026-11-09T09:13:59.487024+00:00"
     },
+    "v-02051": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 497,
+      "published_at": "2026-12-19T07:30:33.450539+00:00"
+    },
     "v-02067": {
       "count": 1,
       "last_cycle": 1,
@@ -34940,6 +35295,12 @@
       "last_cycle": 1,
       "last_message_id": 438,
       "published_at": "2026-12-08T12:52:04.533114+00:00"
+    },
+    "v-02205": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 496,
+      "published_at": "2026-12-19T07:30:31.407218+00:00"
     },
     "v-02210": {
       "count": 1,
@@ -35078,6 +35439,12 @@
       "last_cycle": 1,
       "last_message_id": 79,
       "published_at": "2026-09-27T00:35:55.648428+00:00"
+    },
+    "v-02372": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 494,
+      "published_at": "2026-12-19T07:30:26.848394+00:00"
     },
     "v-02375": {
       "count": 1,
@@ -35916,11 +36283,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-01477",
-    "v-02372",
-    "v-01159",
-    "v-02205",
-    "v-02051",
     "v-00842",
     "v-01212",
     "v-00251",
@@ -38956,41 +39318,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261118T094657Z-1cccc7fb": {
-      "completed_at": "2026-11-18T09:47:14.418324+00:00",
-      "created_at": "2026-11-18T09:46:57.704512+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-01605"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00938"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01802"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02609"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00680"
-        }
-      ],
-      "published_ids": [
-        "v-01605",
-        "v-00938",
-        "v-01802",
-        "v-02609",
-        "v-00680"
-      ],
-      "status": "completed"
-    },
     "20261119T095609Z-188aa5af": {
       "completed_at": "2026-11-19T09:56:26.405146+00:00",
       "created_at": "2026-11-19T09:56:09.212452+00:00",
@@ -40003,6 +40330,41 @@
         "v-00930",
         "v-00923",
         "v-01673"
+      ],
+      "status": "completed"
+    },
+    "20261219T073020Z-4ab80b78": {
+      "completed_at": "2026-12-19T07:30:33.488785+00:00",
+      "created_at": "2026-12-19T07:30:20.868724+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-01477"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02372"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01159"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02205"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02051"
+        }
+      ],
+      "published_ids": [
+        "v-01477",
+        "v-02372",
+        "v-01159",
+        "v-02205",
+        "v-02051"
       ],
       "status": "completed"
     }
@@ -43554,6 +43916,43 @@
         "v-01673"
       ],
       "run_id": "20261218T074805Z-4fb51b50",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-19T07:30:33.488785+00:00",
+      "created_at": "2026-12-19T07:30:20.868724+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-01477"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02372"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01159"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02205"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02051"
+        }
+      ],
+      "published_ids": [
+        "v-01477",
+        "v-02372",
+        "v-01159",
+        "v-02205",
+        "v-02051"
+      ],
+      "run_id": "20261219T073020Z-4ab80b78",
       "status": "completed",
       "unknown_ids": []
     }
