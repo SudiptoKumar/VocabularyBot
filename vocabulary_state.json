@@ -1957,6 +1957,54 @@
         }
       ]
     },
+    "v-00251": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "f32a69d0f9a0bd71be107e7aa9c17d5877d60df0d2a132439561648df6a10bf5",
+      "antonyms": [],
+      "cefr": "A1",
+      "collocations": [
+        "bean soup",
+        "coffee bean",
+        "baked bean",
+        "bean sprout"
+      ],
+      "common_mistake_correct": "",
+      "common_mistake_wrong": "",
+      "definition_en": "An edible seed of a leguminous plant, often used in cooking.",
+      "example_bn": "সে স্যুপে এক মুঠো শিম যোগ করল।",
+      "example_en": "She added a handful of beans to the soup.",
+      "memory_hook": "BEAN sounds like 'been' – something that has been growing underground.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "carrot",
+        "bean",
+        "potato",
+        "tomato"
+      ],
+      "quiz_question": "Which of these is a type of bean?",
+      "short_meaning_en": "seed",
+      "synonyms": [
+        {
+          "meaning": "bean family plant",
+          "word": "legume"
+        },
+        {
+          "meaning": "edible seed",
+          "word": "pulse"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "phrase",
+          "word": "bean soup"
+        },
+        {
+          "type": "phrase",
+          "word": "coffee bean"
+        }
+      ]
+    },
     "v-00264": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "860cad96b599e14306ea3f175ae1222e70ae9ce930c2c527666abffb679cd843",
@@ -6306,6 +6354,71 @@
       ],
       "word_family": []
     },
+    "v-00842": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "037f66e1101b30af323062ce848199a1960ceeccfd283b448e9c5f9d6c397b01",
+      "antonyms": [
+        {
+          "meaning": "unwilling",
+          "word": "reluctant"
+        },
+        {
+          "meaning": "unconcerned",
+          "word": "indifferent"
+        },
+        {
+          "meaning": "lacking interest",
+          "word": "apathetic"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "eager to learn",
+        "eager for success",
+        "eager anticipation",
+        "eager participant"
+      ],
+      "common_mistake_correct": "eager",
+      "common_mistake_wrong": "eagerly",
+      "definition_en": "Feeling keen and impatient to do something.",
+      "example_bn": "সে নতুন প্রকল্পটি শুরু করতে ব্যগ্র ছিল।",
+      "example_en": "She was eager to start the new project.",
+      "memory_hook": "EAGER = 'E' + 'AGER' – you want to act now, not later.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "reluctant",
+        "indifferent",
+        "keen",
+        "lazy"
+      ],
+      "quiz_question": "Which word means the same as 'eager'?",
+      "short_meaning_en": "enthusiastic",
+      "synonyms": [
+        {
+          "meaning": "eager",
+          "word": "keen"
+        },
+        {
+          "meaning": "full of excitement",
+          "word": "enthusiastic"
+        },
+        {
+          "meaning": "eager, uneasy",
+          "word": "anxious"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adverb",
+          "word": "eagerly"
+        },
+        {
+          "type": "noun",
+          "word": "eagerness"
+        }
+      ]
+    },
     "v-00846": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "93eaf078cf31788cab7b7e76cb1a67c6790eac7d10b08555cebaf44b743ffc68",
@@ -8208,6 +8321,67 @@
         }
       ]
     },
+    "v-01040": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "2841a17ec0dc6acbda0d0c5c428985aa2270fa8bb8894249f5eb553eaf22a28e",
+      "antonyms": [
+        {
+          "meaning": "pertaining to a small area",
+          "word": "local"
+        },
+        {
+          "meaning": "pertaining to a single state",
+          "word": "state"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "federal government",
+        "federal law",
+        "federal court",
+        "federal budget"
+      ],
+      "common_mistake_correct": "federal",
+      "common_mistake_wrong": "federated",
+      "definition_en": "Relating to a central government that shares power with regional units.",
+      "example_bn": "ফেডারেল আইন সব রাজ্যে প্রযোজ্য।",
+      "example_en": "The federal law applies to all states.",
+      "memory_hook": "FED + ERAL – think of the 'fed' (government) that is 'eral' (overall).",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "local",
+        "federal",
+        "private",
+        "regional"
+      ],
+      "quiz_question": "Which term refers to a national authority?",
+      "short_meaning_en": "national",
+      "synonyms": [
+        {
+          "meaning": "pertaining to a nation",
+          "word": "national"
+        },
+        {
+          "meaning": "main, primary",
+          "word": "central"
+        },
+        {
+          "meaning": "joined together",
+          "word": "united"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "federation"
+        },
+        {
+          "type": "adverb",
+          "word": "federally"
+        }
+      ]
+    },
     "v-01042": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "d80a4a9a00a30d81b325323e75e8ea21c9b042961cc9d5c424c4eeced31019bd",
@@ -9762,6 +9936,67 @@
         {
           "type": "noun",
           "word": "grandmotherhood"
+        }
+      ]
+    },
+    "v-01212": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "14e8aec6810782542d0c4d1cf9e89bfe20bed7d9d1cebff77a50fe701f882c58",
+      "antonyms": [
+        {
+          "meaning": "brown color",
+          "word": "brown"
+        },
+        {
+          "meaning": "without color",
+          "word": "colorless"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "green light",
+        "green tea",
+        "greenhouse",
+        "green energy"
+      ],
+      "common_mistake_correct": "",
+      "common_mistake_wrong": "",
+      "definition_en": "Having the color of fresh grass.",
+      "example_bn": "দেয়ালগুলো নরম সবুজ রঙে রাঙানো হয়েছিল।",
+      "example_en": "The walls were painted a soft green.",
+      "memory_hook": "GREEN sounds like 'go' – the traffic light that tells you to go.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "a sound",
+        "a color",
+        "a taste",
+        "a smell"
+      ],
+      "quiz_question": "What does 'green' describe?",
+      "short_meaning_en": "color",
+      "synonyms": [
+        {
+          "meaning": "green, lush",
+          "word": "verdant"
+        },
+        {
+          "meaning": "covered with leaves",
+          "word": "leafy"
+        },
+        {
+          "meaning": "like grass",
+          "word": "grassy"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "greenery"
+        },
+        {
+          "type": "adjective",
+          "word": "greenish"
         }
       ]
     },
@@ -20101,6 +20336,75 @@
         }
       ]
     },
+    "v-02455": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "d9b6b9cfc5b26008eb95b915f9974209b6d1b72eb10ab9c0d3f56d4ef0693468",
+      "antonyms": [
+        {
+          "meaning": "big",
+          "word": "large"
+        },
+        {
+          "meaning": "large",
+          "word": "big"
+        },
+        {
+          "meaning": "very large",
+          "word": "huge"
+        }
+      ],
+      "cefr": "A1",
+      "collocations": [
+        "small town",
+        "small amount",
+        "small child",
+        "small business"
+      ],
+      "common_mistake_correct": "",
+      "common_mistake_wrong": "",
+      "definition_en": "Not large in size, amount, or extent.",
+      "example_bn": "তারা হ্রদের কাছাকাছি একটি ছোট বাড়িতে থাকে।",
+      "example_en": "They live in a small house near the lake.",
+      "memory_hook": "SMALL sounds like 'smell' but means tiny, not a scent.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "big",
+        "huge",
+        "tiny",
+        "massive"
+      ],
+      "quiz_question": "Which word best matches the meaning of 'small'?",
+      "short_meaning_en": "tiny",
+      "synonyms": [
+        {
+          "meaning": "very small",
+          "word": "tiny"
+        },
+        {
+          "meaning": "small",
+          "word": "little"
+        },
+        {
+          "meaning": "small, delicate",
+          "word": "petite"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "comparative",
+          "word": "smaller"
+        },
+        {
+          "type": "superlative",
+          "word": "smallest"
+        },
+        {
+          "type": "noun",
+          "word": "smallness"
+        }
+      ]
+    },
     "v-02465": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "cf580df738760791c6367a0b01439774e72f686cf8b55efffcbe983dc7566e6a",
@@ -27379,6 +27683,14 @@
       "source_fingerprint": "a4567c13afc0902efd48592054b10b1efa8bbeb541099a5c815df5949acfa872",
       "status": "valid"
     },
+    "v-00251": {
+      "audited_at": "2026-12-20T07:38:58.362472+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "শিম, বরবটি, সিম",
+      "reason": "The Bangla terms accurately represent the noun 'bean'.",
+      "source_fingerprint": "f32a69d0f9a0bd71be107e7aa9c17d5877d60df0d2a132439561648df6a10bf5",
+      "status": "valid"
+    },
     "v-00264": {
       "audited_at": "2026-10-11T08:20:56.006848+00:00",
       "confidence": 0.99,
@@ -27923,6 +28235,14 @@
       "source_fingerprint": "4c88803e2e8302e4051aba0ea29728578f881a9154c3ae00e99cc31bf4a51878",
       "status": "valid"
     },
+    "v-00842": {
+      "audited_at": "2026-12-20T07:38:58.362393+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "ব্যগ্র, উৎসুক, অধীরা",
+      "reason": "The supplied Bangla meanings correctly capture the senses of 'eager'.",
+      "source_fingerprint": "037f66e1101b30af323062ce848199a1960ceeccfd283b448e9c5f9d6c397b01",
+      "status": "valid"
+    },
     "v-00846": {
       "audited_at": "2026-11-26T10:30:06.457554+00:00",
       "confidence": 0.99,
@@ -28163,6 +28483,14 @@
       "source_fingerprint": "66099a38404322304241538dd7e375386fe123f8f4547700cc5e5c0ae408feeb",
       "status": "valid"
     },
+    "v-01040": {
+      "audited_at": "2026-12-20T07:38:58.362499+00:00",
+      "confidence": 0.97,
+      "meaning_bn": "ফেডারেল • কেন্দ্রীয় • সংযুক্ত",
+      "reason": "The provided meanings 'সন্ধিবদ্ধ, সংযুক্ত' do not reflect the standard Bengali translation for 'federal'; a correct meaning should include 'ফেডারেল' or 'কেন্দ্রীয়'.",
+      "source_fingerprint": "52669f3bd214cd9e981ae006c3a943959fc5be73c72da1cef80222efbc6c063c",
+      "status": "corrected"
+    },
     "v-01042": {
       "audited_at": "2026-12-08T12:51:59.720370+00:00",
       "confidence": 0.98,
@@ -28361,6 +28689,14 @@
       "meaning_bn": "মাতামহী, দাদী, নানী",
       "reason": "The supplied Bangla meaning accurately reflects the English word 'grandmother'.",
       "source_fingerprint": "401fcc1c878b05eb5c8298fb6aa15c58c6bbf7f596033469a3b926d441962ec5",
+      "status": "valid"
+    },
+    "v-01212": {
+      "audited_at": "2026-12-20T07:38:58.362447+00:00",
+      "confidence": 0.98,
+      "meaning_bn": "সবুজ, শ্যামল, কাচা",
+      "reason": "The meanings correspond to the colour and figurative senses of 'green'.",
+      "source_fingerprint": "14e8aec6810782542d0c4d1cf9e89bfe20bed7d9d1cebff77a50fe701f882c58",
       "status": "valid"
     },
     "v-01216": {
@@ -29699,6 +30035,14 @@
       "source_fingerprint": "185874bd02818cede2c54938058c8304899aa3484d8a4bc798c3ed219fa0065a",
       "status": "valid"
     },
+    "v-02455": {
+      "audited_at": "2026-12-20T07:38:58.362524+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "ছোট, ক্ষুদ্র, অল্প",
+      "reason": "The Bangla meanings accurately correspond to the English word 'small'.",
+      "source_fingerprint": "d9b6b9cfc5b26008eb95b915f9974209b6d1b72eb10ab9c0d3f56d4ef0693468",
+      "status": "valid"
+    },
     "v-02465": {
       "audited_at": "2026-11-03T09:04:25.858527+00:00",
       "confidence": 1.0,
@@ -30825,6 +31169,12 @@
       "photo_file_id": "AgACAgUAAxUHauhQKnmiGH79PbCgHBeqch8q0Q4AAmsbaxstf0FXtdVaYJfrGfUBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-00251": {
+      "audio_file_id": "CQACAgUAAxUHayeGGsuyCknLiX3TakP4Po_krLcAAnklAAJUmkBVUsRbrzS40O49BA",
+      "cached_at": "2026-12-20T07:39:07.197281+00:00",
+      "photo_file_id": "AgACAgUAAxUHayeGGklljQbHHmphRM1xIRPAQ9gAAokVaxtUmkBVQjOlgtapPrYBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-00264": {
       "audio_file_id": "CQACAgUAAxUHastG8Q5kv2FY-Riww8rnbHKht7QAAhMkAALl0VlW7DGoxsaAxSc9BA",
       "cached_at": "2026-10-11T08:21:06.261906+00:00",
@@ -31275,6 +31625,12 @@
       "photo_file_id": "AgACAgUAAxUHarhoZPHqYHv8P-XiqZrnGrbRD0UAAhgUaxucC8lVOavgAAF0bQzZAQADAgADcwADPQQ",
       "version": "1.2.5"
     },
+    "v-00842": {
+      "audio_file_id": "CQACAgUAAxUHayeGFZ1hxb0ZIkkDRrxN0BhPhgwAAnclAAJUmkBVXu1h8qQiW989BA",
+      "cached_at": "2026-12-20T07:39:02.535016+00:00",
+      "photo_file_id": "AgACAgUAAxUHayeGFRtMwpnDlWKIA-GPMLVtYMUAAocVaxtUmkBVeUDIeeXWpGUBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-00846": {
       "audio_file_id": "CQACAgUAAxUHawgKNdE7jSKNwkQtlukIYTfKuFgAAm4lAAKwrUFUF0ywk9KrChM9BA",
       "cached_at": "2026-11-26T10:30:14.444781+00:00",
@@ -31461,6 +31817,12 @@
       "photo_file_id": "AgACAgUAAxUHasX_ArdykdEFPj__UDhYTaKC1mAAAlwRaxuIuzFWkSNL9sEobvMBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-01040": {
+      "audio_file_id": "CQACAgUAAxUHayeGHLZCq-UzD4_AMt7kZoihDcAAAnolAAJUmkBV6pVZKd9Ohd49BA",
+      "cached_at": "2026-12-20T07:39:09.166793+00:00",
+      "photo_file_id": "AgACAgUAAxUHayeGHF2j4VSmpnlo5elU3fTiqCgAAooVaxtUmkBVEpK6XskLSO8BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-01042": {
       "audio_file_id": "CQACAgUAAxUHaxf9dnvUyjWS7I19U7RnnoN6GFkAAk4pAAKfOcFUkO0jE-RWb2s9BA",
       "cached_at": "2026-12-08T12:52:07.668846+00:00",
@@ -31620,6 +31982,12 @@
       "audio_file_id": "CQACAgUAAxUHawgKMddpGOQx1OkaLIYOxVYeSoIAAmwlAAKwrUFUYxIGYKfnE9k9BA",
       "cached_at": "2026-11-26T10:30:10.025566+00:00",
       "photo_file_id": "AgACAgUAAxUHawgKMfjUQWyKF75OqSYC8gNAzPIAAh8XaxuwrUFUsZlyasLInnMBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01212": {
+      "audio_file_id": "CQACAgUAAxUHayeGGDWcMTeZew7cYNz3oUHo4SgAAnglAAJUmkBVEdyqqltKoRM9BA",
+      "cached_at": "2026-12-20T07:39:04.911632+00:00",
+      "photo_file_id": "AgACAgUAAxUHayeGGBwptvvKhqQ7eN7mbWl_7CUAAogVaxtUmkBVIkdyp2Qtm4oBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01216": {
@@ -32681,6 +33049,12 @@
       "photo_file_id": "AgACAgUAAxUHavgeV-djEdczy1CUei4J9Fz7bYIAAxRrG5lmwFfIh6FC14RQNgEAAwIAA3MAAz0E",
       "version": "1.2.5"
     },
+    "v-02455": {
+      "audio_file_id": "CQACAgUAAxUHayeGHggM_btDN6xHCMrAZHNCte4AAnslAAJUmkBVpHwGR_vgMUE9BA",
+      "cached_at": "2026-12-20T07:39:11.299262+00:00",
+      "photo_file_id": "AgACAgUAAxUHayeGHtn2_1w215UyFvaFbSSIlXMAAosVaxtUmkBVHYosczShcuMBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02465": {
       "audio_file_id": "CQACAgUAAxUHaumjnjFmf8tuZCxeyttQbeqckHoAAnwkAAItf0lXBxNiLCslEs49BA",
       "cached_at": "2026-11-03T09:04:31.647883+00:00",
@@ -33645,6 +34019,12 @@
       "last_message_id": 265,
       "published_at": "2026-11-02T08:56:11.505324+00:00"
     },
+    "v-00251": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 500,
+      "published_at": "2026-12-20T07:39:07.197304+00:00"
+    },
     "v-00264": {
       "count": 1,
       "last_cycle": 1,
@@ -34098,6 +34478,12 @@
       "last_message_id": 86,
       "published_at": "2026-09-27T00:50:45.095788+00:00"
     },
+    "v-00842": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 498,
+      "published_at": "2026-12-20T07:39:02.535042+00:00"
+    },
     "v-00846": {
       "count": 1,
       "last_cycle": 1,
@@ -34285,6 +34671,12 @@
       "last_message_id": 138,
       "published_at": "2026-10-07T08:12:51.264156+00:00"
     },
+    "v-01040": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 501,
+      "published_at": "2026-12-20T07:39:09.166817+00:00"
+    },
     "v-01042": {
       "count": 1,
       "last_cycle": 1,
@@ -34448,6 +34840,12 @@
       "last_cycle": 1,
       "last_message_id": 383,
       "published_at": "2026-11-26T10:30:10.025593+00:00"
+    },
+    "v-01212": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 499,
+      "published_at": "2026-12-20T07:39:04.911660+00:00"
     },
     "v-01216": {
       "count": 1,
@@ -35518,6 +35916,12 @@
       "last_message_id": 327,
       "published_at": "2026-11-14T08:39:52.398302+00:00"
     },
+    "v-02455": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 502,
+      "published_at": "2026-12-20T07:39:11.299286+00:00"
+    },
     "v-02465": {
       "count": 1,
       "last_cycle": 1,
@@ -36283,11 +36687,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-00842",
-    "v-01212",
-    "v-00251",
-    "v-01040",
-    "v-02455",
     "v-00853",
     "v-01259",
     "v-01474",
@@ -39318,41 +39717,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261119T095609Z-188aa5af": {
-      "completed_at": "2026-11-19T09:56:26.405146+00:00",
-      "created_at": "2026-11-19T09:56:09.212452+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-00208"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01775"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02039"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01025"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01095"
-        }
-      ],
-      "published_ids": [
-        "v-00208",
-        "v-01775",
-        "v-02039",
-        "v-01025",
-        "v-01095"
-      ],
-      "status": "completed"
-    },
     "20261120T094409Z-35455bd4": {
       "completed_at": "2026-11-20T09:44:27.660807+00:00",
       "created_at": "2026-11-20T09:44:09.365326+00:00",
@@ -40365,6 +40729,41 @@
         "v-01159",
         "v-02205",
         "v-02051"
+      ],
+      "status": "completed"
+    },
+    "20261220T073857Z-94cf46b7": {
+      "completed_at": "2026-12-20T07:39:11.347356+00:00",
+      "created_at": "2026-12-20T07:38:57.926805+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-00842"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01212"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00251"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01040"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02455"
+        }
+      ],
+      "published_ids": [
+        "v-00842",
+        "v-01212",
+        "v-00251",
+        "v-01040",
+        "v-02455"
       ],
       "status": "completed"
     }
@@ -43953,6 +44352,43 @@
         "v-02051"
       ],
       "run_id": "20261219T073020Z-4ab80b78",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-20T07:39:11.347356+00:00",
+      "created_at": "2026-12-20T07:38:57.926805+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-00842"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01212"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00251"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01040"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02455"
+        }
+      ],
+      "published_ids": [
+        "v-00842",
+        "v-01212",
+        "v-00251",
+        "v-01040",
+        "v-02455"
+      ],
+      "run_id": "20261220T073857Z-94cf46b7",
       "status": "completed",
       "unknown_ids": []
     }
