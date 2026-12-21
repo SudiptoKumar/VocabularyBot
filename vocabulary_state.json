@@ -6604,6 +6604,68 @@
         }
       ]
     },
+    "v-00853": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "128361a13cffb01e43beff659209eaa21d9b4a6f29159a15d6a0ad4384284041",
+      "antonyms": [
+        {
+          "meaning": "to refrain from eating",
+          "word": "fast"
+        }
+      ],
+      "cefr": "A1",
+      "collocations": [
+        "eat breakfast",
+        "eat out",
+        "eat healthily",
+        "eat a lot",
+        "eat slowly"
+      ],
+      "common_mistake_correct": "ate",
+      "common_mistake_wrong": "eated",
+      "definition_en": "To take food into the mouth and swallow it.",
+      "example_bn": "তিনি প্রতিদিন সকালে তাজা ফল খেতে পছন্দ করেন।",
+      "example_en": "She likes to eat fresh fruit every morning.",
+      "memory_hook": "Think of \"eat\" as the sound a stomach makes: \"eet!\"",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "eats",
+        "eated",
+        "ate",
+        "eating"
+      ],
+      "quiz_question": "Which word correctly completes: \"We ___ dinner at 7 p.m.\"?",
+      "short_meaning_en": "consume food",
+      "synonyms": [
+        {
+          "meaning": "to use up food",
+          "word": "consume"
+        },
+        {
+          "meaning": "to eat quickly",
+          "word": "devour"
+        },
+        {
+          "meaning": "to take in food",
+          "word": "ingest"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "eater"
+        },
+        {
+          "type": "noun",
+          "word": "eating"
+        },
+        {
+          "type": "adjective",
+          "word": "edible"
+        }
+      ]
+    },
     "v-00873": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "7e46a8055f728df3ddef943b10829853d1ab7cfa1aaa23dedd1544b801ed8bd9",
@@ -10437,6 +10499,59 @@
         }
       ]
     },
+    "v-01259": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "442854b7cabad85b135b6e3d63f8d4f8c9653a24c47798ecb9e2a312ffa98d59",
+      "antonyms": [],
+      "cefr": "A2",
+      "collocations": [
+        "helicopter ride",
+        "helicopter crash",
+        "helicopter pilot",
+        "helicopter landing",
+        "helicopter rescue"
+      ],
+      "common_mistake_correct": "",
+      "common_mistake_wrong": "",
+      "definition_en": "A powered aircraft that lifts off and lands vertically using rotating blades.",
+      "example_bn": "রেসকিউ দলটি পাহাড়ের ওপর হেলিকপ্টার দিয়ে পৌঁছেছে।",
+      "example_en": "The rescue team arrived in a helicopter over the mountain.",
+      "memory_hook": "Heli‑ like “helium” (light) +‑copter (cutter) = light cutter that flies.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "submarine",
+        "helicopter",
+        "bicycle",
+        "train"
+      ],
+      "quiz_question": "Which of these is a type of aircraft?",
+      "short_meaning_en": "aircraft",
+      "synonyms": [
+        {
+          "meaning": "informal term for helicopter",
+          "word": "chopper"
+        },
+        {
+          "meaning": "flying machine",
+          "word": "aircraft"
+        },
+        {
+          "meaning": "aircraft with rotating blades",
+          "word": "rotorcraft"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "helicopteric"
+        },
+        {
+          "type": "verb",
+          "word": "helicoptering"
+        }
+      ]
+    },
     "v-01267": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "5893d91102bce7a746273fbf8b4a302d1630a634c8b59c9b61ea327bddf73a71",
@@ -12383,6 +12498,68 @@
         {
           "type": "verb",
           "word": "killed"
+        }
+      ]
+    },
+    "v-01474": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "2a11d498744145a302a01c7a3c75b1c2a371e6b3d277e0289d345b24bf12fbba",
+      "antonyms": [
+        {
+          "meaning": "unfeeling",
+          "word": "cruel"
+        },
+        {
+          "meaning": "not kind",
+          "word": "unkind"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "kind heart",
+        "kind gesture",
+        "kind words",
+        "kind manner",
+        "kind soul"
+      ],
+      "common_mistake_correct": "kind",
+      "common_mistake_wrong": "kinde",
+      "definition_en": "Showing a desire to help others and being gentle in behavior.",
+      "example_bn": "তিনি দয়ালু ব্যক্তি, সবসময় সাহায্য অফার করেন।",
+      "example_en": "She is a kind person who always offers help.",
+      "memory_hook": "Kind sounds like \"kindle\" – you light a gentle fire.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "harsh",
+        "kind",
+        "rude",
+        "cold"
+      ],
+      "quiz_question": "Choose the word that means \"gentle and helpful\".",
+      "short_meaning_en": "gentle",
+      "synonyms": [
+        {
+          "meaning": "soft and caring",
+          "word": "gentle"
+        },
+        {
+          "meaning": "concerned for others",
+          "word": "caring"
+        },
+        {
+          "meaning": "well‑meaning",
+          "word": "benevolent"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "kindness"
+        },
+        {
+          "type": "adverb",
+          "word": "kindly"
         }
       ]
     },
@@ -15506,6 +15683,68 @@
         {
           "type": "adverb",
           "word": "optionally"
+        }
+      ]
+    },
+    "v-01845": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "a4272e4ca45d08f27ff3191fc4696df054b1b909d9157882461b03a07f7d2234",
+      "antonyms": [
+        {
+          "meaning": "man‑made",
+          "word": "synthetic"
+        },
+        {
+          "meaning": "not natural",
+          "word": "artificial"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "organic farming",
+        "organic produce",
+        "organic label",
+        "organic market",
+        "organic diet"
+      ],
+      "common_mistake_correct": "",
+      "common_mistake_wrong": "",
+      "definition_en": "Relating to or produced by living organisms without synthetic chemicals.",
+      "example_bn": "জৈব খাবার কীটনাশক ছাড়া চাষ করা হয়।",
+      "example_en": "Organic food is grown without pesticides.",
+      "memory_hook": "Organic starts with \"org\" like \"organization\" – a group of living things.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "organic",
+        "processed",
+        "synthetic",
+        "artificial"
+      ],
+      "quiz_question": "Which term describes food grown without chemicals?",
+      "short_meaning_en": "natural",
+      "synonyms": [
+        {
+          "meaning": "from nature",
+          "word": "natural"
+        },
+        {
+          "meaning": "biological",
+          "word": "bio"
+        },
+        {
+          "meaning": "environmentally friendly",
+          "word": "ecological"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adverb",
+          "word": "organically"
+        },
+        {
+          "type": "noun",
+          "word": "organism"
         }
       ]
     },
@@ -19416,6 +19655,59 @@
         {
           "type": "adverb",
           "word": "secondly"
+        }
+      ]
+    },
+    "v-02340": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "5fab22d937c4b33e9715b75b6cbb6f0940dbe1729caa1c5ed9143cafc707f7d8",
+      "antonyms": [],
+      "cefr": "B1",
+      "collocations": [
+        "secretary desk",
+        "secretary position",
+        "secretary duties",
+        "executive secretary",
+        "office secretary"
+      ],
+      "common_mistake_correct": "secretary",
+      "common_mistake_wrong": "secretery",
+      "definition_en": "A person who handles correspondence, keeps records, and assists with administrative tasks.",
+      "example_bn": "সচিব আগামী মঙ্গলবারের জন্য সভা নির্ধারণ করেছেন।",
+      "example_en": "The secretary scheduled the meeting for next Tuesday.",
+      "memory_hook": "Secretary = \"secret\" + \"ary\" (person who keeps secrets).",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "manager",
+        "secretary",
+        "intern",
+        "client"
+      ],
+      "quiz_question": "Who typically arranges appointments in an office?",
+      "short_meaning_en": "admin staff",
+      "synonyms": [
+        {
+          "meaning": "helper",
+          "word": "assistant"
+        },
+        {
+          "meaning": "office worker",
+          "word": "clerk"
+        },
+        {
+          "meaning": "support staff",
+          "word": "administrative aide"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "secretarial"
+        },
+        {
+          "type": "noun",
+          "word": "secretaryship"
         }
       ]
     },
@@ -28259,6 +28551,14 @@
       "source_fingerprint": "6cab9ed7b9e69e022962b1ad99976e03b2afecb02280d426749e5e5319a9d271",
       "status": "valid"
     },
+    "v-00853": {
+      "audited_at": "2026-12-21T08:27:52.337748+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "খাওয়া, আহার করা, খেতে",
+      "reason": "The supplied Bangla meaning accurately reflects the verb 'eat' and matches the source context.",
+      "source_fingerprint": "128361a13cffb01e43beff659209eaa21d9b4a6f29159a15d6a0ad4384284041",
+      "status": "valid"
+    },
     "v-00873": {
       "audited_at": "2026-10-07T08:12:46.951649+00:00",
       "confidence": 0.99,
@@ -28755,6 +29055,14 @@
       "source_fingerprint": "80ca414ccf126e220d09840ef0e2b693919597e3ccd382eb93be17078e1bf8f5",
       "status": "valid"
     },
+    "v-01259": {
+      "audited_at": "2026-12-21T08:27:52.337798+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "হেলিকপ্টার",
+      "reason": "The meaning correctly corresponds to the noun 'helicopter' as given in the source.",
+      "source_fingerprint": "442854b7cabad85b135b6e3d63f8d4f8c9653a24c47798ecb9e2a312ffa98d59",
+      "status": "valid"
+    },
     "v-01267": {
       "audited_at": "2026-10-10T08:09:16.772443+00:00",
       "confidence": 0.99,
@@ -29009,6 +29317,14 @@
       "meaning_bn": "প্রাণনাশ, হত্যা, নাশ",
       "reason": "The Bangla meanings correctly represent the noun 'killing'.",
       "source_fingerprint": "39a5218f45acba9e62f63f167777483303a50bf89963e935d7d2be2caed0595d",
+      "status": "valid"
+    },
+    "v-01474": {
+      "audited_at": "2026-12-21T08:27:52.337821+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "দয়ালু, পরোপকারী",
+      "reason": "The Bangla meaning accurately captures the adjective 'kind'.",
+      "source_fingerprint": "2a11d498744145a302a01c7a3c75b1c2a371e6b3d277e0289d345b24bf12fbba",
       "status": "valid"
     },
     "v-01477": {
@@ -29394,6 +29710,14 @@
       "reason": "The Bangla meaning accurately captures the meanings of 'option' (choice, freedom to decide).",
       "source_fingerprint": "4e76fde22c55c0d4d1842ccc32eaa910fd371d851fbeac818989188f456aa991",
       "status": "valid"
+    },
+    "v-01845": {
+      "audited_at": "2026-12-21T08:27:52.337847+00:00",
+      "confidence": 0.97,
+      "meaning_bn": "জৈব, প্রাকৃতিক",
+      "reason": "The second sense 'ইন্দ্রিয় সম্বন্ধীয়' does not correspond to any meaning of 'organic'; the correct senses are 'জৈব' and 'প্রাকৃতিক' (relating to natural/organic products).",
+      "source_fingerprint": "d81d2693b280f2657a2b90ff267ec7dfc07ec2d57527331721a2c6c6c0a6efe3",
+      "status": "corrected"
     },
     "v-01850": {
       "audited_at": "2026-11-13T09:08:59.532712+00:00",
@@ -29914,6 +30238,14 @@
       "reason": "Semantic verification unavailable; original source meaning retained",
       "source_fingerprint": "3421e61e8b82c2b580e63e300c03dbc1218807fd427c1c74b9364d021ad497b2",
       "status": "uncertain"
+    },
+    "v-02340": {
+      "audited_at": "2026-12-21T08:27:52.337874+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "সচিব, কর্মনির্বাহক, সম্পাদক",
+      "reason": "The Bangla meaning accurately reflects the noun 'secretary'.",
+      "source_fingerprint": "5fab22d937c4b33e9715b75b6cbb6f0940dbe1729caa1c5ed9143cafc707f7d8",
+      "status": "valid"
     },
     "v-02350": {
       "audited_at": "2026-12-09T14:20:10.099058+00:00",
@@ -31649,6 +31981,12 @@
       "version": "1.0.6",
       "voice_file_id": "AwACAgUAAxUHaraMC6ChBkKONcRNacmi1oeqW7YAAv4eAALpIblVioynB0BYZbk9BA"
     },
+    "v-00853": {
+      "audio_file_id": "CQACAgUAAxUHayjjC9FYDND1iSlvENM1ZncDvN0AApUnAAJsjElVrZau92fdRgM9BA",
+      "cached_at": "2026-12-21T08:27:56.467423+00:00",
+      "photo_file_id": "AgACAgUAAxUHayjjCxzEyMG5CgLk4OX-2RWVBTYAAs0VaxtsjElVnPKpkhvz3QwBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-00873": {
       "audio_file_id": "CQACAgUAAxUHasX_Cm2RCHVF_k0AAd0uElOWsmcdAAJ1KwACiLsxVmzHZYabFFQjPQQ",
       "cached_at": "2026-10-07T08:12:58.828950+00:00",
@@ -32032,6 +32370,12 @@
       "photo_file_id": "AgACAgUAAxUHaxIrg2SOn8Xd6aj1ZftseFBI-_0AAvgTaxvsI5BUJWM0mxYAAQgyAQADAgADcwADPQQ",
       "version": "1.2.5"
     },
+    "v-01259": {
+      "audio_file_id": "CQACAgUAAxUHayjjDswHdq4AATEBaDIRVArJMAdSAAKWJwACbIxJVU3K5RpMX6TFPQQ",
+      "cached_at": "2026-12-21T08:27:59.516206+00:00",
+      "photo_file_id": "AgACAgUAAxUHayjjD5z5QTkrxVihcHmfsiJ6p_wAAs4VaxtsjElVD4d7HsGFpA8BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-01267": {
       "audio_file_id": "CQACAgUAAxUHasnytXRBdGddmgQUqXgn_kJACZ0AAp0nAALvcVFW0Tk9UMK3Ifs9BA",
       "cached_at": "2026-10-10T08:09:26.624833+00:00",
@@ -32234,6 +32578,12 @@
       "audio_file_id": "CQACAgUAAxUHasimpoLZBUKXbQYcoNxU3pPWtKkAApYmAALvcUlWKxomzCv-ais9BA",
       "cached_at": "2026-10-09T08:32:39.639310+00:00",
       "photo_file_id": "AgACAgUAAxUHasimp-qzLL1L2_Tf7EoTnsrHXjcAApYYaxvvcUlWcBRSoc1KacUBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01474": {
+      "audio_file_id": "CQACAgUAAxUHayjjEQNt2paL0BN_r14hPDduAVcAApcnAAJsjElVtep5ZjjblZM9BA",
+      "cached_at": "2026-12-21T08:28:02.129836+00:00",
+      "photo_file_id": "AgACAgUAAxUHayjjEb1cNw2gZ83Q8_3lPUpvBj4AAs8VaxtsjElVG1kMTEi6pJABAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01477": {
@@ -32549,6 +32899,12 @@
       "audio_file_id": "CQACAgUAAxUHawlcs7hNMJ-VZwT9sR0tU2U6gCEAAhonAAKwrUlU07u16CP4Sk09BA",
       "cached_at": "2026-11-27T10:34:28.206832+00:00",
       "photo_file_id": "AgACAgUAAxUHawlcs9DGA2wUk8C2Hy1WwL-zDG4AAnEXaxuwrUlU3OvvjtDPzCsBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01845": {
+      "audio_file_id": "CQACAgUAAxUHayjjFCZkYLXUyHkK3fPrgzJ5zykAApgnAAJsjElVjhIaMjc7-XQ9BA",
+      "cached_at": "2026-12-21T08:28:04.681572+00:00",
+      "photo_file_id": "AgACAgUAAxUHayjjFAz4KoEG1-H1PYBTU-LRDUgAAtAVaxtsjElV699qf4mukZ8BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01850": {
@@ -32957,6 +33313,12 @@
       "audio_file_id": "CQACAgUAAxUHaroim_CYUjq2LzfhKJgsURUW4mEAAhQfAAJT7NFV4IjTgP-mx2I9BA",
       "cached_at": "2026-09-28T08:17:32.575841+00:00",
       "photo_file_id": "AgACAgUAAxUHaroinMRrPkqQ4a9XF__mWHGtCVQAAsMSaxtT7NFV17Ocb5hA3l4BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-02340": {
+      "audio_file_id": "CQACAgUAAxUHayjjFgTzMs8vCbkgt3QdswwtxHsAApknAAJsjElVAAG505be8p7_PQQ",
+      "cached_at": "2026-12-21T08:28:07.329475+00:00",
+      "photo_file_id": "AgACAgUAAxUHayjjFhIt2185o9DhahqbFmThX4UAAtEVaxtsjElVIP_BCnX8G44BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-02350": {
@@ -34503,6 +34865,12 @@
       "published_at": "2026-09-25T14:58:20.276706+00:00",
       "quiz_message_id": 42
     },
+    "v-00853": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 503,
+      "published_at": "2026-12-21T08:27:56.467450+00:00"
+    },
     "v-00873": {
       "count": 1,
       "last_cycle": 1,
@@ -34889,6 +35257,12 @@
       "last_message_id": 421,
       "published_at": "2026-12-04T02:54:59.665540+00:00"
     },
+    "v-01259": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 504,
+      "published_at": "2026-12-21T08:27:59.516233+00:00"
+    },
     "v-01267": {
       "count": 1,
       "last_cycle": 1,
@@ -35094,6 +35468,12 @@
       "last_cycle": 1,
       "last_message_id": 151,
       "published_at": "2026-10-09T08:32:39.639346+00:00"
+    },
+    "v-01474": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 505,
+      "published_at": "2026-12-21T08:28:02.129859+00:00"
     },
     "v-01477": {
       "count": 1,
@@ -35416,6 +35796,12 @@
       "last_cycle": 1,
       "last_message_id": 390,
       "published_at": "2026-11-27T10:34:28.206855+00:00"
+    },
+    "v-01845": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 506,
+      "published_at": "2026-12-21T08:28:04.681596+00:00"
     },
     "v-01850": {
       "count": 1,
@@ -35825,6 +36211,12 @@
       "last_cycle": 1,
       "last_message_id": 95,
       "published_at": "2026-09-28T08:17:32.575862+00:00"
+    },
+    "v-02340": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 507,
+      "published_at": "2026-12-21T08:28:07.329499+00:00"
     },
     "v-02350": {
       "count": 1,
@@ -36687,11 +37079,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-00853",
-    "v-01259",
-    "v-01474",
-    "v-01845",
-    "v-02340",
     "v-03994",
     "v-01357",
     "v-01330",
@@ -39717,41 +40104,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261120T094409Z-35455bd4": {
-      "completed_at": "2026-11-20T09:44:27.660807+00:00",
-      "created_at": "2026-11-20T09:44:09.365326+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-00025"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02958"
-        },
-        {
-          "cycle": 1,
-          "id": "v-03873"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00538"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01293"
-        }
-      ],
-      "published_ids": [
-        "v-00025",
-        "v-02958",
-        "v-03873",
-        "v-00538",
-        "v-01293"
-      ],
-      "status": "completed"
-    },
     "20261121T091634Z-8e515054": {
       "completed_at": "2026-11-21T09:16:52.030165+00:00",
       "created_at": "2026-11-21T09:16:34.649462+00:00",
@@ -40764,6 +41116,41 @@
         "v-00251",
         "v-01040",
         "v-02455"
+      ],
+      "status": "completed"
+    },
+    "20261221T082751Z-9c0deaf5": {
+      "completed_at": "2026-12-21T08:28:07.377011+00:00",
+      "created_at": "2026-12-21T08:27:51.162167+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-00853"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01259"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01474"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01845"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02340"
+        }
+      ],
+      "published_ids": [
+        "v-00853",
+        "v-01259",
+        "v-01474",
+        "v-01845",
+        "v-02340"
       ],
       "status": "completed"
     }
@@ -44389,6 +44776,43 @@
         "v-02455"
       ],
       "run_id": "20261220T073857Z-94cf46b7",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-21T08:28:07.377011+00:00",
+      "created_at": "2026-12-21T08:27:51.162167+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-00853"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01259"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01474"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01845"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02340"
+        }
+      ],
+      "published_ids": [
+        "v-00853",
+        "v-01259",
+        "v-01474",
+        "v-01845",
+        "v-02340"
+      ],
+      "run_id": "20261221T082751Z-9c0deaf5",
       "status": "completed",
       "unknown_ids": []
     }
