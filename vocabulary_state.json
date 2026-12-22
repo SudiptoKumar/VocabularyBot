@@ -11125,6 +11125,59 @@
         }
       ]
     },
+    "v-01330": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "7dab21d5e7de5042a2c33c193aa674921509aeb9cd043964e45551e36a1fe882",
+      "antonyms": [
+        {
+          "meaning": "state of being well",
+          "word": "health"
+        },
+        {
+          "meaning": "good health",
+          "word": "wellness"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "serious illness",
+        "chronic illness",
+        "sudden illness",
+        "illness symptoms",
+        "illness outbreak"
+      ],
+      "common_mistake_correct": "She has a cold, that's an illness (correct usage).",
+      "common_mistake_wrong": "She has a cold, that's an illness.",
+      "definition_en": "A state of being unwell or having a disease.",
+      "example_bn": "গুরুতর অসুস্থতার কারণে তিনি স্কুলে না গিয়েছিলেন।",
+      "example_en": "He missed school because of a serious illness.",
+      "memory_hook": "‘Ill‑ness’ sounds like ‘ill‑ness’, a condition of being ill.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "health",
+        "illness",
+        "fitness",
+        "strength"
+      ],
+      "quiz_question": "Which word means a disease or condition of being unwell?",
+      "short_meaning_en": "sickness",
+      "synonyms": [
+        {
+          "meaning": "a disorder of the body",
+          "word": "disease"
+        },
+        {
+          "meaning": "a minor illness",
+          "word": "ailment"
+        },
+        {
+          "meaning": "the condition of being ill",
+          "word": "sickness"
+        }
+      ],
+      "word_family": []
+    },
     "v-01345": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "70cb1e8053fd7d33143cf0c7bdeaf7ab3fea51c671b99444844cfb0b7710355c",
@@ -11186,6 +11239,59 @@
           "word": "imposing"
         }
       ]
+    },
+    "v-01357": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "e377e2d0502c2097783724d533779bcd3cc35b9783e7434292e78264351a5ede",
+      "antonyms": [
+        {
+          "meaning": "money spent",
+          "word": "expense"
+        },
+        {
+          "meaning": "negative financial result",
+          "word": "loss"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "annual income",
+        "household income",
+        "net income",
+        "income tax",
+        "steady income"
+      ],
+      "common_mistake_correct": "She earned a lot last year.",
+      "common_mistake_wrong": "She income a lot last year.",
+      "definition_en": "Money that a person or organization receives, especially from work or investments.",
+      "example_bn": "তার মাসিক আয় সব খরচ মেটাতে যথেষ্ট।",
+      "example_en": "His monthly income is enough to cover all expenses.",
+      "memory_hook": "Think of “in‑come” as money that comes in.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "debt",
+        "income",
+        "loan",
+        "gift"
+      ],
+      "quiz_question": "What term refers to money received from work or investments?",
+      "short_meaning_en": "earnings",
+      "synonyms": [
+        {
+          "meaning": "money received for work",
+          "word": "earnings"
+        },
+        {
+          "meaning": "income from business",
+          "word": "revenue"
+        },
+        {
+          "meaning": "regular payment for work",
+          "word": "salary"
+        }
+      ],
+      "word_family": []
     },
     "v-01359": {
       "_content_version": "1.2.4",
@@ -12611,6 +12717,46 @@
           "word": "kitchenware"
         }
       ]
+    },
+    "v-01483": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "693180632628e1a3a78aecfe1b2dff5d554545d8c8c2b0cf546b3522db18d286",
+      "antonyms": [],
+      "cefr": "A2",
+      "collocations": [
+        "chemistry lab",
+        "computer lab",
+        "lab coat",
+        "lab results",
+        "lab work"
+      ],
+      "common_mistake_correct": "I will be in the lab tomorrow.",
+      "common_mistake_wrong": "I will lab tomorrow.",
+      "definition_en": "A room or building equipped for scientific experiments or research.",
+      "example_bn": "ছাত্রছাত্রীরা রসায়ন পরীক্ষা করার জন্য ল্যাবে জমায়েত হল।",
+      "example_en": "Students gathered in the lab to conduct the chemistry experiment.",
+      "memory_hook": "‘Lab’ is short for ‘laboratory’, where scientists work.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "office",
+        "lab",
+        "studio",
+        "gym"
+      ],
+      "quiz_question": "What is the short term for a place where scientific experiments are done?",
+      "short_meaning_en": "research room",
+      "synonyms": [
+        {
+          "meaning": "a place for scientific work",
+          "word": "laboratory"
+        },
+        {
+          "meaning": "a lab for research",
+          "word": "research lab"
+        }
+      ],
+      "word_family": []
     },
     "v-01486": {
       "_content_version": "1.2.4",
@@ -16219,6 +16365,68 @@
       "short_meaning_en": "",
       "synonyms": [],
       "word_family": []
+    },
+    "v-01934": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "69a07e4674d6dd386403b13cf831b3aec488de872bb71dc639a7288efcd4e2df",
+      "antonyms": [
+        {
+          "meaning": "a non‑plant organism",
+          "word": "animal"
+        },
+        {
+          "meaning": "animal life",
+          "word": "fauna"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "houseplant",
+        "power plant",
+        "plant species",
+        "plant growth",
+        "plant a tree"
+      ],
+      "common_mistake_correct": "We need to plant more trees.",
+      "common_mistake_wrong": "We need to plant more cars.",
+      "definition_en": "A living organism that grows in soil, typically having leaves, stems, and roots.",
+      "example_bn": "বাগানটি রঙিন গাছপালায় ভরপুর।",
+      "example_en": "The garden is full of colorful plants.",
+      "memory_hook": "Think of a ‘plant’ as something you plant in the ground.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "animal",
+        "plant",
+        "rock",
+        "cloud"
+      ],
+      "quiz_question": "Which word refers to a living organism that grows in soil?",
+      "short_meaning_en": "vegetation",
+      "synonyms": [
+        {
+          "meaning": "plant life",
+          "word": "flora"
+        },
+        {
+          "meaning": "plant life in an area",
+          "word": "vegetation"
+        },
+        {
+          "meaning": "a woody plant",
+          "word": "shrub"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "planting"
+        },
+        {
+          "type": "adjective",
+          "word": "planted"
+        }
+      ]
     },
     "v-01935": {
       "_content_version": "1.2.4",
@@ -26897,6 +27105,51 @@
         }
       ]
     },
+    "v-03994": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "7c637f0a03516d2bc948b28b9000245b68caf78f6c893052b6c27931e6a153a1",
+      "antonyms": [],
+      "cefr": "B1",
+      "collocations": [
+        "mustard sauce",
+        "mustard seed",
+        "mustard plant",
+        "mustard gas",
+        "whole‑grain mustard"
+      ],
+      "common_mistake_correct": "",
+      "common_mistake_wrong": "",
+      "definition_en": "A yellow condiment made from ground mustard seeds.",
+      "example_bn": "সে স্যান্ডউইচে এক চামচ সরিষা যোগ করেছে।",
+      "example_en": "She added a spoonful of mustard to the sandwich.",
+      "memory_hook": "Picture a bright yellow bottle labeled ‘mustard’ on a sandwich.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "ketchup",
+        "mustard",
+        "mayonnaise",
+        "soy sauce"
+      ],
+      "quiz_question": "Which word describes a yellow condiment made from ground seeds?",
+      "short_meaning_en": "condiment",
+      "synonyms": [
+        {
+          "meaning": "a flavoring substance",
+          "word": "spice"
+        },
+        {
+          "meaning": "a seasoning added to food",
+          "word": "condiment"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "mustardy"
+        }
+      ]
+    },
     "v-04009": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "cf4bc5b41ca26cca420580a6f7b861ec38e23e26bcddeacf94d660a68a2c20c7",
@@ -29143,6 +29396,14 @@
       "source_fingerprint": "36cb84f489c797580d9333d6d7f832b5900f5190373b5dadc7198e65ff73e040",
       "status": "valid"
     },
+    "v-01330": {
+      "audited_at": "2026-12-22T08:31:28.701296+00:00",
+      "confidence": 0.98,
+      "meaning_bn": "পীড়া, অসুস্থতা",
+      "reason": "Both 'pain' and 'illness' are valid senses of the English word 'illness'.",
+      "source_fingerprint": "7dab21d5e7de5042a2c33c193aa674921509aeb9cd043964e45551e36a1fe882",
+      "status": "valid"
+    },
     "v-01345": {
       "audited_at": "2026-11-17T10:15:46.019892+00:00",
       "confidence": 0.9,
@@ -29150,6 +29411,14 @@
       "reason": "The source meaning 'স্থাপন করা' does not reflect the common senses of the verb 'impose', which are to force something upon someone, e.g., 'থাপনা দেওয়া' or 'আরোপ করা'.",
       "source_fingerprint": "354a2740755a2025452ccb23e8a3f4fe5445fa9e647d4a019c41df58979faade",
       "status": "corrected"
+    },
+    "v-01357": {
+      "audited_at": "2026-12-22T08:31:28.701260+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "আয়, লাভ",
+      "reason": "The provided Bangla meaning correctly corresponds to the English noun 'income'.",
+      "source_fingerprint": "e377e2d0502c2097783724d533779bcd3cc35b9783e7434292e78264351a5ede",
+      "status": "valid"
     },
     "v-01359": {
       "audited_at": "2026-11-26T10:30:06.457575+00:00",
@@ -29333,6 +29602,14 @@
       "meaning_bn": "রান্নাঘর",
       "reason": "The Bangla meaning correctly matches the English word 'kitchen' as the place where food is prepared.",
       "source_fingerprint": "75a0c7a597ea5fbdb2b96817c414d54ebbaf48d2a8a9b42865006b92399d0e66",
+      "status": "valid"
+    },
+    "v-01483": {
+      "audited_at": "2026-12-22T08:31:28.701331+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "গবেষণাগার, পরীক্ষাগার",
+      "reason": "The Bangla meanings accurately reflect the English noun 'lab' (laboratory).",
+      "source_fingerprint": "693180632628e1a3a78aecfe1b2dff5d554545d8c8c2b0cf546b3522db18d286",
       "status": "valid"
     },
     "v-01486": {
@@ -29773,6 +30050,14 @@
       "meaning_bn": "পিয়ানো, বাদ্য যন্ত্রবিশেষ",
       "reason": "The provided Bengali meaning accurately reflects the English word 'piano' as a musical instrument.",
       "source_fingerprint": "4e169599fc2764ede7959ba1115ba7cd60cb0644e83f1d3fa856ec5c138b46d4",
+      "status": "valid"
+    },
+    "v-01934": {
+      "audited_at": "2026-12-22T08:31:28.701363+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "চারাগাছ, উদ্ভিদ",
+      "reason": "Both terms correctly represent the English noun 'plant' referring to vegetation.",
+      "source_fingerprint": "69a07e4674d6dd386403b13cf831b3aec488de872bb71dc639a7288efcd4e2df",
       "status": "valid"
     },
     "v-01935": {
@@ -31159,6 +31444,14 @@
       "source_fingerprint": "20d93186962f8b377b9a2d4d5c238170bb2b4c2c9d980376d0cbd06add99a118",
       "status": "valid"
     },
+    "v-03994": {
+      "audited_at": "2026-12-22T08:31:28.701197+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "সরিষা",
+      "reason": "The Bangla meaning accurately matches the English headword 'Mustard' as the seed/spice.",
+      "source_fingerprint": "7c637f0a03516d2bc948b28b9000245b68caf78f6c893052b6c27931e6a153a1",
+      "status": "valid"
+    },
     "v-04009": {
       "audited_at": "2026-12-08T12:51:59.720404+00:00",
       "confidence": 0.99,
@@ -32436,10 +32729,22 @@
       "photo_file_id": "AgACAgUAAxUHatcUoktygBKrwL8kLu0fTGkVIAcAAg4TaxtmmLlWPum9-PPzrGwBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-01330": {
+      "audio_file_id": "CQACAgUAAxUHayo1avgeb4azDAwP7_xvBB3HzJwAAuIlAALfClBVR-4tt1j_BMc9BA",
+      "cached_at": "2026-12-22T08:31:39.311946+00:00",
+      "photo_file_id": "AgACAgUAAxUHayo1avso9r1Bz8XeXLmQw3-7jPAAAsYbaxvfClBVKjGjis1QVZ8BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-01345": {
       "audio_file_id": "CQACAgUAAxUHavwpXH1dEeJKflwvgYjdkigu_vcAAh8kAAKkzOBX6IRatOWeXoU9BA",
       "cached_at": "2026-11-17T10:15:57.827233+00:00",
       "photo_file_id": "AgACAgUAAxUHavwpXRRPTPkWxtheR5QUkuLWyQEAAq4YaxukzOBX33o3dJlv9ukBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01357": {
+      "audio_file_id": "CQACAgUAAxUHayo1aAvFQLRje77OXs1Ee5g_M30AAuElAALfClBVK1sYPGowMaw9BA",
+      "cached_at": "2026-12-22T08:31:36.628664+00:00",
+      "photo_file_id": "AgACAgUAAxUHayo1aJVjeoZo7E3ESqr8QYoePekAAsUbaxvfClBVUNPM75L6RFkBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01359": {
@@ -32590,6 +32895,12 @@
       "audio_file_id": "CQACAgUAAxUHayYykGBjt5fnnqbDSod9dKhCnf0AAisoAAJUmjhV2ihmw2OWdKc9BA",
       "cached_at": "2026-12-19T07:30:24.922936+00:00",
       "photo_file_id": "AgACAgUAAxUHayYykOLx83_26NU3r9xRa_BaPhEAAl0VaxtUmjhVtM2Dpk_K8VMBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01483": {
+      "audio_file_id": "CQACAgUAAxUHayo1bTMLXw4hDCx2ijEnhMp0TxYAAuMlAALfClBVvZPGVw7-Huo9BA",
+      "cached_at": "2026-12-22T08:31:42.018174+00:00",
+      "photo_file_id": "AgACAgUAAxUHayo1bR8PzKJG9jMTXeBJNRdDq9UAAscbaxvfClBVaJldcdF77hIBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01486": {
@@ -32960,6 +33271,12 @@
       "photo_file_id": "AgACAgUAAxUHarZ_PHEAAa_tv6Y8gRSUvrIjn3m7AAIlEWsb6SG5VYcm9HI-ZIKlAQADAgADcwADPQQ",
       "version": "1.0.4",
       "voice_file_id": "AwACAgUAAxUHarZ_PNAH31lX692h0FlVinDwhF8AAtIeAALpIblVgi7t3bJUBek9BA"
+    },
+    "v-01934": {
+      "audio_file_id": "CQACAgUAAxUHayo1bxj_UX3Qq1akq93jk168zpkAAuQlAALfClBVvIhIdujZs9o9BA",
+      "cached_at": "2026-12-22T08:31:44.714902+00:00",
+      "photo_file_id": "AgACAgUAAxUHayo1cPp_t4z_UqcBs9E342vQtesAAskbaxvfClBVZem6kEPKZnwBAAMCAANzAAM9BA",
+      "version": "1.2.5"
     },
     "v-01935": {
       "audio_file_id": "CQACAgUAAxUHatxWJshrDZ2_jf41P7ves6YkDfoAAjwhAAL30eBWWSqnT2Y9-3Q9BA",
@@ -34062,6 +34379,12 @@
       "audio_file_id": "CQACAgUAAxUHasdUO82MuhOSsuYyA0BLNNft2fMAAkImAAKIuzlWLmbw1wskPs49BA",
       "cached_at": "2026-10-08T08:28:44.010850+00:00",
       "photo_file_id": "AgACAgUAAxUHasdUO0F9qV_SNhhK90T4nWogzUUAAqsTaxuIuzlWPPBeT70FoEABAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-03994": {
+      "audio_file_id": "CQACAgUAAxUHayo1Zfc0sExxf7ucj952Z2qeOMkAAuAlAALfClBV4z3yiH5c0Ss9BA",
+      "cached_at": "2026-12-22T08:31:34.292333+00:00",
+      "photo_file_id": "AgACAgUAAxUHayo1ZaPgxnoOCVtwTtcHgqrYyfwAAsQbaxvfClBVwHsLWpKMhegBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-04009": {
@@ -35323,11 +35646,23 @@
       "last_message_id": 199,
       "published_at": "2026-10-20T07:13:38.554497+00:00"
     },
+    "v-01330": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 510,
+      "published_at": "2026-12-22T08:31:39.311970+00:00"
+    },
     "v-01345": {
       "count": 1,
       "last_cycle": 1,
       "last_message_id": 341,
       "published_at": "2026-11-17T10:15:57.827258+00:00"
+    },
+    "v-01357": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 509,
+      "published_at": "2026-12-22T08:31:36.628692+00:00"
     },
     "v-01359": {
       "count": 1,
@@ -35480,6 +35815,12 @@
       "last_cycle": 1,
       "last_message_id": 493,
       "published_at": "2026-12-19T07:30:24.922968+00:00"
+    },
+    "v-01483": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 511,
+      "published_at": "2026-12-22T08:31:42.018203+00:00"
     },
     "v-01486": {
       "count": 1,
@@ -35857,6 +36198,12 @@
       "last_cycle": 1,
       "last_message_id": 30,
       "published_at": "2026-09-25T14:03:41.448689+00:00"
+    },
+    "v-01934": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 512,
+      "published_at": "2026-12-22T08:31:44.714927+00:00"
     },
     "v-01935": {
       "count": 1,
@@ -36968,6 +37315,12 @@
       "last_message_id": 145,
       "published_at": "2026-10-08T08:28:44.010874+00:00"
     },
+    "v-03994": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 508,
+      "published_at": "2026-12-22T08:31:34.292363+00:00"
+    },
     "v-04009": {
       "count": 1,
       "last_cycle": 1,
@@ -37079,11 +37432,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-03994",
-    "v-01357",
-    "v-01330",
-    "v-01483",
-    "v-01934",
     "v-00800",
     "v-02899",
     "v-01014",
@@ -40104,41 +40452,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261121T091634Z-8e515054": {
-      "completed_at": "2026-11-21T09:16:52.030165+00:00",
-      "created_at": "2026-11-21T09:16:34.649462+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-01018"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00879"
-        },
-        {
-          "cycle": 1,
-          "id": "v-04177"
-        },
-        {
-          "cycle": 1,
-          "id": "v-04226"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00223"
-        }
-      ],
-      "published_ids": [
-        "v-01018",
-        "v-00879",
-        "v-04177",
-        "v-04226",
-        "v-00223"
-      ],
-      "status": "completed"
-    },
     "20261122T092524Z-a0f5da53": {
       "completed_at": "2026-11-22T09:25:37.795041+00:00",
       "created_at": "2026-11-22T09:25:24.099294+00:00",
@@ -41151,6 +41464,41 @@
         "v-01474",
         "v-01845",
         "v-02340"
+      ],
+      "status": "completed"
+    },
+    "20261222T083128Z-87d59178": {
+      "completed_at": "2026-12-22T08:31:44.776774+00:00",
+      "created_at": "2026-12-22T08:31:28.258106+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-03994"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01357"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01330"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01483"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01934"
+        }
+      ],
+      "published_ids": [
+        "v-03994",
+        "v-01357",
+        "v-01330",
+        "v-01483",
+        "v-01934"
       ],
       "status": "completed"
     }
@@ -44813,6 +45161,43 @@
         "v-02340"
       ],
       "run_id": "20261221T082751Z-9c0deaf5",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-22T08:31:44.776774+00:00",
+      "created_at": "2026-12-22T08:31:28.258106+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-03994"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01357"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01330"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01483"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01934"
+        }
+      ],
+      "published_ids": [
+        "v-03994",
+        "v-01357",
+        "v-01330",
+        "v-01483",
+        "v-01934"
+      ],
+      "run_id": "20261222T083128Z-87d59178",
       "status": "completed",
       "unknown_ids": []
     }
