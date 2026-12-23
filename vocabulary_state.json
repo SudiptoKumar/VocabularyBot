@@ -6066,6 +6066,68 @@
         }
       ]
     },
+    "v-00800": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "071da4ddb186c5c8ee86c94b15184996f431a44bc7434f85d30f06275c31996e",
+      "antonyms": [
+        {
+          "meaning": "gather together",
+          "word": "collect"
+        },
+        {
+          "meaning": "keep for oneself",
+          "word": "hoard"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "distribute food",
+        "distribute flyers",
+        "distribute funds",
+        "distribute evenly",
+        "distribute to students"
+      ],
+      "common_mistake_correct": "distribute among",
+      "common_mistake_wrong": "distribute to",
+      "definition_en": "To give out something to people or places in shares or portions.",
+      "example_bn": "শিক্ষক প্রতিটি শিক্ষার্থীর কাছে ওয়ার্কশিট বিতরণ করবেন।",
+      "example_en": "The teacher will distribute the worksheets to each student.",
+      "memory_hook": "Think of a 'distribution' of cards dealt to many players.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "collect",
+        "distribute",
+        "store",
+        "ignore"
+      ],
+      "quiz_question": "Which word best fits: \"The charity will ___ blankets to families in need.\"",
+      "short_meaning_en": "give out",
+      "synonyms": [
+        {
+          "meaning": "give to each person",
+          "word": "hand out"
+        },
+        {
+          "meaning": "assign portions",
+          "word": "allocate"
+        },
+        {
+          "meaning": "give out",
+          "word": "dispense"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "distribution"
+        },
+        {
+          "type": "adjective",
+          "word": "distributive"
+        }
+      ]
+    },
     "v-00817": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "f35efa17f267ea6c78a965481e14f4deb1a4782a7ef6072c594f49e0c02089e6",
@@ -7943,6 +8005,68 @@
         {
           "type": "adjective",
           "word": "factory‑made"
+        }
+      ]
+    },
+    "v-01014": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "41dd6fc2f0e262e5cf7e2226431781e30325cd038f2e800449ad7bc6ebb4a467",
+      "antonyms": [
+        {
+          "meaning": "become brighter",
+          "word": "brighten"
+        },
+        {
+          "meaning": "increase intensity",
+          "word": "intensify"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "fade away",
+        "fade out",
+        "fade quickly",
+        "fade gradually",
+        "fade to black"
+      ],
+      "common_mistake_correct": "",
+      "common_mistake_wrong": "",
+      "definition_en": "To become less visible or to lose intensity, especially of colour.",
+      "example_bn": "পুরনো বেড়ার রঙ সূর্যের আলোতে বছর পর ফেইড হতে শুরু করে।",
+      "example_en": "The paint on the old fence began to fade after years of sun.",
+      "memory_hook": "Think of a photograph that \"fades\" with time.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "became brighter",
+        "became duller",
+        "stayed the same",
+        "changed shape"
+      ],
+      "quiz_question": "What does \"fade\" mean in \"The colors faded\"?",
+      "short_meaning_en": "lose colour",
+      "synonyms": [
+        {
+          "meaning": "become less",
+          "word": "diminish"
+        },
+        {
+          "meaning": "lose brightness",
+          "word": "pale"
+        },
+        {
+          "meaning": "grow faint",
+          "word": "wan"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "fading"
+        },
+        {
+          "type": "noun",
+          "word": "fader"
         }
       ]
     },
@@ -11237,6 +11361,68 @@
         {
           "type": "adjective",
           "word": "imposing"
+        }
+      ]
+    },
+    "v-01347": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "c179b4ca73fec5eeea358b5c0a3630fadf6c470d4fc56da25bea17a7f1c99fb8",
+      "antonyms": [
+        {
+          "meaning": "fail to impress",
+          "word": "underwhelm"
+        },
+        {
+          "meaning": "let down",
+          "word": "disappoint"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "impress greatly",
+        "impress upon",
+        "impress with",
+        "impress someone",
+        "impress deeply"
+      ],
+      "common_mistake_correct": "impress",
+      "common_mistake_wrong": "impress to",
+      "definition_en": "To make a strong impression on someone’s mind or feelings.",
+      "example_bn": "তার বক্তৃতা স্পষ্টতার মাধ্যমে দর্শকদের প্রভাবিত করেছে।",
+      "example_en": "Her speech impressed the audience with its clarity.",
+      "memory_hook": "Think of \"impress\" as \"press\"ing a mark into memory.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "The painting will impress the wall.",
+        "The teacher impressed the students with a story.",
+        "She impressed the book.",
+        "They impressed the car."
+      ],
+      "quiz_question": "Which sentence uses \"impress\" correctly?",
+      "short_meaning_en": "affect",
+      "synonyms": [
+        {
+          "meaning": "influence",
+          "word": "affect"
+        },
+        {
+          "meaning": "have an effect",
+          "word": "influence"
+        },
+        {
+          "meaning": "amaze",
+          "word": "wow"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "impression"
+        },
+        {
+          "type": "adjective",
+          "word": "impressive"
         }
       ]
     },
@@ -19228,6 +19414,68 @@
       ],
       "word_family": []
     },
+    "v-02264": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "d70306c166362568412feef21a662a03c14e1c7782ce311ec652d9f7ac02cdf0",
+      "antonyms": [
+        {
+          "meaning": "retain",
+          "word": "keep"
+        },
+        {
+          "meaning": "hold onto",
+          "word": "retain"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "rid of",
+        "rid yourself",
+        "rid the area",
+        "rid the problem",
+        "rid completely"
+      ],
+      "common_mistake_correct": "rid of",
+      "common_mistake_wrong": "rid from",
+      "definition_en": "To free someone or something from an unwanted condition or influence.",
+      "example_bn": "নতুন আইন শহরকে ট্রাফিক জ্যাম থেকে মুক্ত করবে।",
+      "example_en": "The new law will rid the city of traffic jams.",
+      "memory_hook": "\"Rid\" sounds like \"rid\" of something unwanted.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "add",
+        "rid",
+        "keep",
+        "plant"
+      ],
+      "quiz_question": "Complete the sentence: \"We need to ___ the garden of weeds.\"",
+      "short_meaning_en": "free",
+      "synonyms": [
+        {
+          "meaning": "take away",
+          "word": "remove"
+        },
+        {
+          "meaning": "get rid of",
+          "word": "eliminate"
+        },
+        {
+          "meaning": "free from",
+          "word": "clear"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "ridding"
+        },
+        {
+          "type": "noun",
+          "word": "ridder"
+        }
+      ]
+    },
     "v-02267": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "2da949955ece24ec599a882a50a8f0d50c28ea2fb36abcea019f3985f7f4cf45",
@@ -24266,6 +24514,68 @@
         }
       ]
     },
+    "v-02899": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "591726a455c3afc14fc172cdb28cd937ad20a02d2c7d4057ca3932ee32b387f0",
+      "antonyms": [
+        {
+          "meaning": "decline",
+          "word": "refuse"
+        },
+        {
+          "meaning": "turn down",
+          "word": "reject"
+        }
+      ],
+      "cefr": "A1",
+      "collocations": [
+        "want more",
+        "want to go",
+        "want something",
+        "want for nothing",
+        "want badly"
+      ],
+      "common_mistake_correct": "want",
+      "common_mistake_wrong": "want for",
+      "definition_en": "To have a desire for something or to wish for it.",
+      "example_bn": "কাজের পরে আমি এক কাপ চা চাই।",
+      "example_en": "I want a cup of tea after work.",
+      "memory_hook": "You \"want\" something, you \"won\" it in your mind.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "She want a new bike.",
+        "She wants a new bike.",
+        "She wanted a new bike.",
+        "She wanting a new bike."
+      ],
+      "quiz_question": "Choose the correct sentence:",
+      "short_meaning_en": "desire",
+      "synonyms": [
+        {
+          "meaning": "wish for",
+          "word": "desire"
+        },
+        {
+          "meaning": "hope for",
+          "word": "wish"
+        },
+        {
+          "meaning": "long for",
+          "word": "crave"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "wanting"
+        },
+        {
+          "type": "adjective",
+          "word": "wanted"
+        }
+      ]
+    },
     "v-02905": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "4c299fb6701149fc944e57eac47f8a5dd90f3f84c4a7263705562be82991e364",
@@ -28740,6 +29050,14 @@
       "source_fingerprint": "b2570b4ae0905285a09b620eaeeee7861b388c1c305a1cf555d0edf16d8eeba3",
       "status": "valid"
     },
+    "v-00800": {
+      "audited_at": "2026-12-23T08:23:08.042135+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "বিতরণ করা, বিতরণ করতে",
+      "reason": "The supplied Bangla meaning accurately reflects the verb 'distribute' and matches the source context.",
+      "source_fingerprint": "071da4ddb186c5c8ee86c94b15184996f431a44bc7434f85d30f06275c31996e",
+      "status": "valid"
+    },
     "v-00817": {
       "audited_at": "2026-10-01T08:22:36.860536+00:00",
       "confidence": 0.99,
@@ -28978,6 +29296,14 @@
       "meaning_bn": "বড় কারখানা",
       "reason": "The meaning conveys the primary sense of 'factory' as a large manufacturing place, which is acceptable.",
       "source_fingerprint": "11d2025206586a199ed7b8126593758754ddf816173da67950da4554ecf0ed18",
+      "status": "valid"
+    },
+    "v-01014": {
+      "audited_at": "2026-12-23T08:23:08.042220+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "রঙ উঠে যাওয়া, অদৃশ্য হওয়া",
+      "reason": "The Bangla meaning correctly captures the sense of 'fade' as losing color or becoming invisible.",
+      "source_fingerprint": "41dd6fc2f0e262e5cf7e2226431781e30325cd038f2e800449ad7bc6ebb4a467",
       "status": "valid"
     },
     "v-01018": {
@@ -29411,6 +29737,14 @@
       "reason": "The source meaning 'স্থাপন করা' does not reflect the common senses of the verb 'impose', which are to force something upon someone, e.g., 'থাপনা দেওয়া' or 'আরোপ করা'.",
       "source_fingerprint": "354a2740755a2025452ccb23e8a3f4fe5445fa9e647d4a019c41df58979faade",
       "status": "corrected"
+    },
+    "v-01347": {
+      "audited_at": "2026-12-23T08:23:08.042271+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "চাপ দিয়ে চিহ্নিত করা, প্রভাবিত করতে",
+      "reason": "The supplied meaning accurately reflects the verb 'impress' including both literal and figurative senses.",
+      "source_fingerprint": "c179b4ca73fec5eeea358b5c0a3630fadf6c470d4fc56da25bea17a7f1c99fb8",
+      "status": "valid"
     },
     "v-01357": {
       "audited_at": "2026-12-22T08:31:28.701260+00:00",
@@ -30436,6 +30770,14 @@
       "source_fingerprint": "eccd90f0dc85dc30183b21f9bf81c629d457a7e50270f4e96f11a1c784ad0639",
       "status": "corrected"
     },
+    "v-02264": {
+      "audited_at": "2026-12-23T08:23:08.042245+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "মুক্ত করা, পরিব্রাণ করা, মুক্ত করতে",
+      "reason": "The meaning aligns with the verb 'rid' meaning to free or remove.",
+      "source_fingerprint": "d70306c166362568412feef21a662a03c14e1c7782ce311ec652d9f7ac02cdf0",
+      "status": "valid"
+    },
     "v-02267": {
       "audited_at": "2026-12-11T17:42:37.715807+00:00",
       "confidence": 0.99,
@@ -31074,6 +31416,14 @@
       "meaning_bn": "অপেক্ষা করা, বিলম্ব করা, অপেক্ষা করতে",
       "reason": "The Bangla meanings correspond to the verb 'wait' and match the source contexts.",
       "source_fingerprint": "05906792900f6e9bcfce4a6d6a06bf7f9d9f13ac938e590ca468069330290c29",
+      "status": "valid"
+    },
+    "v-02899": {
+      "audited_at": "2026-12-23T08:23:08.042191+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "অভাব, ঘাটতি, চাহিদা, চাইতে",
+      "reason": "The meaning includes both noun and verb senses of 'want', which are valid for the given source.",
+      "source_fingerprint": "591726a455c3afc14fc172cdb28cd937ad20a02d2c7d4057ca3932ee32b387f0",
       "status": "valid"
     },
     "v-02905": {
@@ -32220,6 +32570,12 @@
       "photo_file_id": "AgACAgUAAxUHartvGcuHNqaIGIPDElpZrKf0wKkAAsgTaxtT7NlVFuWsswM3fxIBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-00800": {
+      "audio_file_id": "CQACAgUAAxUHayuE755QwsHjvqeAvqkq4AK6v3IAAqYpAALfCmBV5e4_k6IbItA9BA",
+      "cached_at": "2026-12-23T08:23:11.967560+00:00",
+      "photo_file_id": "AgACAgUAAxUHayuE7zRxiI2_aPE-WIOMhwJJhe0AAk8XaxvfCmBVhnJgEB4_cBABAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-00817": {
       "audio_file_id": "CQACAgUAAxUHar4YUjJ5sTLCcZc2gfahzO2TsZ0AAqAhAAKXRvBVMHNBXerN9Yw9BA",
       "cached_at": "2026-10-01T08:22:42.965141+00:00",
@@ -32404,6 +32760,12 @@
       "audio_file_id": "CQACAgUAAxUHaumjp470lLdlJyoF0ZxETS59m20AAn8kAAItf0lX0NltGBBN5SE9BA",
       "cached_at": "2026-11-03T09:04:40.136750+00:00",
       "photo_file_id": "AgACAgUAAxUHaumjp8q6odYyD_kZWkzTvxlAmpIAAn8caxstf0lXZnM4sTf-AAHnAQADAgADcwADPQQ",
+      "version": "1.2.5"
+    },
+    "v-01014": {
+      "audio_file_id": "CQACAgUAAxUHayuE9NCZVveSbpiEHV7D022LHxcAAqgpAALfCmBV2LL81jXx2ZY9BA",
+      "cached_at": "2026-12-23T08:23:17.349048+00:00",
+      "photo_file_id": "AgACAgUAAxUHayuE9HEp7Zff7crARtPGvwneFLMAAlEXaxvfCmBVojcPsVPjscMBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01018": {
@@ -32739,6 +33101,12 @@
       "audio_file_id": "CQACAgUAAxUHavwpXH1dEeJKflwvgYjdkigu_vcAAh8kAAKkzOBX6IRatOWeXoU9BA",
       "cached_at": "2026-11-17T10:15:57.827233+00:00",
       "photo_file_id": "AgACAgUAAxUHavwpXRRPTPkWxtheR5QUkuLWyQEAAq4YaxukzOBX33o3dJlv9ukBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01347": {
+      "audio_file_id": "CQACAgUAAxUHayuE-SI26RdCxCRcw6Ap71CJA8QAAqopAALfCmBVFTk8lvhNegk9BA",
+      "cached_at": "2026-12-23T08:23:22.192918+00:00",
+      "photo_file_id": "AgACAgUAAxUHayuE-eycF2fVwXgUj5AwKiIhN1YAAlMXaxvfCmBVWbnzgLDDbk0BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01357": {
@@ -33566,6 +33934,12 @@
       "photo_file_id": "AgACAgUAAxUHaxrSlDE55-2KgZXbGlC5VpHOfUoAAmIXaxthgthUdOHr1n6zansBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02264": {
+      "audio_file_id": "CQACAgUAAxUHayuE92DuIpvXUQZEqtBmdcclKhAAAqkpAALfCmBV9iyDelgt95g9BA",
+      "cached_at": "2026-12-23T08:23:19.784051+00:00",
+      "photo_file_id": "AgACAgUAAxUHayuE9-CK2AABGVx50pY2f10PX3oYAAJSF2sb3wpgVcm-RObj3mgHAQADAgADcwADPQQ",
+      "version": "1.2.5"
+    },
     "v-02267": {
       "audio_file_id": "CQACAgUAAxUHaxw2Hc6sFVHXst6P6gV-tEi7S1gAAlEnAAITVOBUaJb6gM0PWcI9BA",
       "cached_at": "2026-12-11T17:42:54.227768+00:00",
@@ -34074,6 +34448,12 @@
       "photo_file_id": "AgACAgUAAxUHaraMBUueXe9_8cjDBZ6TBJ4im4gAAj4RaxvpIblVWQyMTvmtxfYBAAMCAANzAAM9BA",
       "version": "1.0.6",
       "voice_file_id": "AwACAgUAAxUHaraMBQh-fSE7zkhjFV3XAAE7AAE1JgAC_B4AAukhuVUoG5TzI6YeLz0E"
+    },
+    "v-02899": {
+      "audio_file_id": "CQACAgUAAxUHayuE8aEFYaf0NkLC0PwC3WGnbegAAqcpAALfCmBVl7WzIkgGo9A9BA",
+      "cached_at": "2026-12-23T08:23:14.776284+00:00",
+      "photo_file_id": "AgACAgUAAxUHayuE8nK0QMbkIqEx1XKfjwdzq8kAAlAXaxvfCmBVVRW4KjwmadkBAAMCAANzAAM9BA",
+      "version": "1.2.5"
     },
     "v-02905": {
       "audio_file_id": "CQACAgUAAxUHastG9H47GkvAQOMkEI537R-r3rEAAhQkAALl0VlWXrEnrscDd0I9BA",
@@ -35133,6 +35513,12 @@
       "last_message_id": 99,
       "published_at": "2026-09-29T07:56:09.424355+00:00"
     },
+    "v-00800": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 513,
+      "published_at": "2026-12-23T08:23:11.967589+00:00"
+    },
     "v-00817": {
       "count": 1,
       "last_cycle": 1,
@@ -35319,6 +35705,12 @@
       "last_cycle": 1,
       "last_message_id": 271,
       "published_at": "2026-11-03T09:04:40.136776+00:00"
+    },
+    "v-01014": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 515,
+      "published_at": "2026-12-23T08:23:17.349073+00:00"
     },
     "v-01018": {
       "count": 1,
@@ -35657,6 +36049,12 @@
       "last_cycle": 1,
       "last_message_id": 341,
       "published_at": "2026-11-17T10:15:57.827258+00:00"
+    },
+    "v-01347": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 517,
+      "published_at": "2026-12-23T08:23:22.192943+00:00"
     },
     "v-01357": {
       "count": 1,
@@ -36493,6 +36891,12 @@
       "last_message_id": 448,
       "published_at": "2026-12-10T16:25:57.393649+00:00"
     },
+    "v-02264": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 516,
+      "published_at": "2026-12-23T08:23:19.784075+00:00"
+    },
     "v-02267": {
       "count": 1,
       "last_cycle": 1,
@@ -37006,6 +37410,12 @@
       "published_at": "2026-09-25T14:58:13.930872+00:00",
       "quiz_message_id": 38
     },
+    "v-02899": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 514,
+      "published_at": "2026-12-23T08:23:14.776311+00:00"
+    },
     "v-02905": {
       "count": 1,
       "last_cycle": 1,
@@ -37432,11 +37842,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-00800",
-    "v-02899",
-    "v-01014",
-    "v-02264",
-    "v-01347",
     "v-02199",
     "v-00166",
     "v-02128",
@@ -40452,41 +40857,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261122T092524Z-a0f5da53": {
-      "completed_at": "2026-11-22T09:25:37.795041+00:00",
-      "created_at": "2026-11-22T09:25:24.099294+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-00584"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00369"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01959"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01003"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00279"
-        }
-      ],
-      "published_ids": [
-        "v-00584",
-        "v-00369",
-        "v-01959",
-        "v-01003",
-        "v-00279"
-      ],
-      "status": "completed"
-    },
     "20261123T102140Z-3a88257f": {
       "completed_at": "2026-11-23T10:21:54.024841+00:00",
       "created_at": "2026-11-23T10:21:40.241704+00:00",
@@ -41501,45 +41871,44 @@
         "v-01934"
       ],
       "status": "completed"
-    }
-  },
-  "runs": [
-    {
-      "completed_at": "2026-09-25T11:21:31.298437+00:00",
-      "created_at": "2026-09-25T11:21:12.253565+00:00",
+    },
+    "20261223T082307Z-e25f140e": {
+      "completed_at": "2026-12-23T08:23:22.242290+00:00",
+      "created_at": "2026-12-23T08:23:07.529337+00:00",
       "failed_ids": [],
       "items": [
         {
           "cycle": 1,
-          "id": "v-01599"
+          "id": "v-00800"
         },
         {
           "cycle": 1,
-          "id": "v-01678"
+          "id": "v-02899"
         },
         {
           "cycle": 1,
-          "id": "v-02843"
+          "id": "v-01014"
         },
         {
           "cycle": 1,
-          "id": "v-01076"
+          "id": "v-02264"
         },
         {
           "cycle": 1,
-          "id": "v-01640"
+          "id": "v-01347"
         }
       ],
       "published_ids": [
-        "v-01599",
-        "v-01678",
-        "v-02843",
-        "v-01076",
-        "v-01640"
+        "v-00800",
+        "v-02899",
+        "v-01014",
+        "v-02264",
+        "v-01347"
       ],
-      "run_id": "20260925T112112Z-2ad9f76a",
       "status": "completed"
-    },
+    }
+  },
+  "runs": [
     {
       "completed_at": "2026-09-25T12:21:36.228867+00:00",
       "created_at": "2026-09-25T12:21:17.953194+00:00",
@@ -45198,6 +45567,43 @@
         "v-01934"
       ],
       "run_id": "20261222T083128Z-87d59178",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-23T08:23:22.242290+00:00",
+      "created_at": "2026-12-23T08:23:07.529337+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-00800"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02899"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01014"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02264"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01347"
+        }
+      ],
+      "published_ids": [
+        "v-00800",
+        "v-02899",
+        "v-01014",
+        "v-02264",
+        "v-01347"
+      ],
+      "run_id": "20261223T082307Z-e25f140e",
       "status": "completed",
       "unknown_ids": []
     }
