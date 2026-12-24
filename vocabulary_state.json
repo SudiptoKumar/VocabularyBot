@@ -1240,6 +1240,59 @@
         }
       ]
     },
+    "v-00166": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "0570549c60216357db51c3e0fc2bf75525b897b928669f27e291f9208972546e",
+      "antonyms": [
+        {
+          "meaning": "not near",
+          "word": "away"
+        },
+        {
+          "meaning": "far",
+          "word": "distant"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "around the corner",
+        "around the world",
+        "look around",
+        "around here",
+        "around the clock"
+      ],
+      "common_mistake_correct": "",
+      "common_mistake_wrong": "",
+      "definition_en": "In the surrounding area or in all directions.",
+      "example_bn": "আমরা পার্কের চারপাশে এক ঘন্টা হাঁটলাম।",
+      "example_en": "We walked around the park for an hour.",
+      "memory_hook": "\"Around\" sounds like \"a round\" – think of a circle surrounding something.",
+      "part_of_speech": "adverb",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "around the world",
+        "under the table",
+        "inside out",
+        "on top"
+      ],
+      "quiz_question": "Which phrase means \"in all directions\"?",
+      "short_meaning_en": "surrounding",
+      "synonyms": [
+        {
+          "meaning": "approximately",
+          "word": "about"
+        },
+        {
+          "meaning": "around",
+          "word": "surrounding"
+        },
+        {
+          "meaning": "close to",
+          "word": "near"
+        }
+      ],
+      "word_family": []
+    },
     "v-00169": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "3b9475a2149ebaec64d2656ccdfaaac0a1fc6516355f2f4dbee9b295af23740f",
@@ -2473,6 +2526,68 @@
         {
           "type": "adjective",
           "word": "boneful"
+        }
+      ]
+    },
+    "v-00317": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "1daf84980eb04c785a9c77c6a2ccb0ff194d5367bcda00eea718d7ded044a55f",
+      "antonyms": [
+        {
+          "meaning": "give for use",
+          "word": "lend"
+        },
+        {
+          "meaning": "give back",
+          "word": "return"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "borrow money",
+        "borrow a book",
+        "borrow from",
+        "borrow against",
+        "borrow heavily"
+      ],
+      "common_mistake_correct": "lend",
+      "common_mistake_wrong": "borrow",
+      "definition_en": "To take and use something belonging to someone else with the intention of returning it.",
+      "example_bn": "আমি কি আপনার কলমটি এক মুহূর্তের জন্য ধার নিতে পারি?",
+      "example_en": "Can I borrow your pen for a moment?",
+      "memory_hook": "Borrow starts with \"B\" like \"Borrow\" – you \"B\"ring something back later.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "borrowing",
+        "lending",
+        "selling",
+        "stealing"
+      ],
+      "quiz_question": "If you take a friend's bike and plan to give it back, you are?",
+      "short_meaning_en": "take temporarily",
+      "synonyms": [
+        {
+          "meaning": "lend temporarily",
+          "word": "loan"
+        },
+        {
+          "meaning": "get",
+          "word": "obtain"
+        },
+        {
+          "meaning": "receive",
+          "word": "take"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "borrower"
+        },
+        {
+          "type": "noun",
+          "word": "borrowing"
         }
       ]
     },
@@ -18286,6 +18401,63 @@
         }
       ]
     },
+    "v-02128": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "9d7a5aea4014e35d8f8e600aad7c333730826fbbd55ccc0b381ac6f566bbb26e",
+      "antonyms": [
+        {
+          "meaning": "hardly",
+          "word": "barely"
+        },
+        {
+          "meaning": "scarcely",
+          "word": "hardly"
+        },
+        {
+          "meaning": "a little",
+          "word": "slightly"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "quite sure",
+        "quite a lot",
+        "quite enough",
+        "quite simple",
+        "quite right"
+      ],
+      "common_mistake_correct": "quite",
+      "common_mistake_wrong": "quiet",
+      "definition_en": "To a considerable extent; fairly or completely.",
+      "example_bn": "পরীক্ষাটি সবাইয়ের জন্য বেশ কঠিন ছিল।",
+      "example_en": "The exam was quite difficult for everyone.",
+      "memory_hook": "\"Quite\" rhymes with \"right\" – think of \"right amount\".",
+      "part_of_speech": "adverb",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "quite",
+        "quiet",
+        "quick",
+        "quilt"
+      ],
+      "quiz_question": "Which word fits: \"She was ___ happy with the result\"?",
+      "short_meaning_en": "fairly",
+      "synonyms": [
+        {
+          "meaning": "to a reasonable degree",
+          "word": "fairly"
+        },
+        {
+          "meaning": "somewhat",
+          "word": "rather"
+        },
+        {
+          "meaning": "entirely",
+          "word": "completely"
+        }
+      ],
+      "word_family": []
+    },
     "v-02129": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "297ae02f3099259068bf3f082e0f8b16a53b9c9093b50386faeb02d15192b93b",
@@ -18756,6 +18928,68 @@
         {
           "type": "adverb",
           "word": "regionally"
+        }
+      ]
+    },
+    "v-02199": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "c7b0c675aa45994fe3066d8d80ddaebe546e98b98304965c6327442114359185",
+      "antonyms": [
+        {
+          "meaning": "state of being apart",
+          "word": "estrangement"
+        },
+        {
+          "meaning": "division",
+          "word": "separation"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "family relation",
+        "close relation",
+        "diplomatic relation",
+        "blood relation",
+        "relation to"
+      ],
+      "common_mistake_correct": "relationship",
+      "common_mistake_wrong": "relation",
+      "definition_en": "A connection by blood or nationality between people.",
+      "example_bn": "তিনি রাজপরিবারের সঙ্গে ঘনিষ্ঠ আত্মীয়তা আবিষ্কার করেছেন।",
+      "example_en": "She discovered a close relation to the royal family.",
+      "memory_hook": "Think of \"relate\" + \"-ion\" to remember it means a link.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "relation",
+        "location",
+        "emotion",
+        "quantity"
+      ],
+      "quiz_question": "Which word means a family link?",
+      "short_meaning_en": "kinship",
+      "synonyms": [
+        {
+          "meaning": "family member",
+          "word": "kin"
+        },
+        {
+          "meaning": "association",
+          "word": "affiliation"
+        },
+        {
+          "meaning": "link",
+          "word": "connection"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "relate"
+        },
+        {
+          "type": "adjective",
+          "word": "relational"
         }
       ]
     },
@@ -21440,6 +21674,55 @@
         }
       ],
       "word_family": []
+    },
+    "v-02489": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "3b1b8bd7d68dc55ada7a7d14424b5ccf61646e29f7657ed4ae82c382a64945dc",
+      "antonyms": [],
+      "cefr": "A2",
+      "collocations": [
+        "sort of",
+        "sort out",
+        "sort through",
+        "sort list",
+        "sort order"
+      ],
+      "common_mistake_correct": "",
+      "common_mistake_wrong": "",
+      "definition_en": "A category or type of something.",
+      "example_bn": "বাজারে বিভিন্ন ধরনের ফল আছে।",
+      "example_en": "There are many different sorts of fruit in the market.",
+      "memory_hook": "\"Sort\" sounds like \"sport\" – think of sorting items like a sport of organization.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "sort",
+        "speed",
+        "height",
+        "weight"
+      ],
+      "quiz_question": "Which word means \"category\"?",
+      "short_meaning_en": "type",
+      "synonyms": [
+        {
+          "meaning": "type",
+          "word": "kind"
+        },
+        {
+          "meaning": "category",
+          "word": "type"
+        },
+        {
+          "meaning": "class",
+          "word": "category"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "sorting"
+        }
+      ]
     },
     "v-02506": {
       "_content_version": "1.2.4",
@@ -28450,6 +28733,14 @@
       "source_fingerprint": "19d6260ec061334da7f2969b003bdfeb821670f7a285fd46eae854afb1a9d7f9",
       "status": "corrected"
     },
+    "v-00166": {
+      "audited_at": "2026-12-24T08:21:29.001039+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "চতুর্দিকে",
+      "reason": "The meaning accurately reflects the sense of 'around' as 'all around' or 'in all directions'.",
+      "source_fingerprint": "0570549c60216357db51c3e0fc2bf75525b897b928669f27e291f9208972546e",
+      "status": "valid"
+    },
     "v-00169": {
       "audited_at": "2026-11-09T09:13:44.452141+00:00",
       "confidence": 0.95,
@@ -28600,6 +28891,14 @@
       "meaning_bn": "হাড়",
       "reason": "The meaning accurately reflects the noun 'bone'.",
       "source_fingerprint": "58291eb452dd97f7a9d787d45e13a29a9593554d048774f7f603bcbd69529d65",
+      "status": "valid"
+    },
+    "v-00317": {
+      "audited_at": "2026-12-24T08:21:29.001114+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "ধার করা, ধার নিতে",
+      "reason": "The meaning correctly matches the verb 'borrow' meaning to take something on loan.",
+      "source_fingerprint": "1daf84980eb04c785a9c77c6a2ccb0ff194d5367bcda00eea718d7ded044a55f",
       "status": "valid"
     },
     "v-00337": {
@@ -30618,6 +30917,14 @@
       "source_fingerprint": "106598c1be43dced249265899e3ebf1a3d7810c86ea34835dfb6438efb1718de",
       "status": "valid"
     },
+    "v-02128": {
+      "audited_at": "2026-12-24T08:21:29.001069+00:00",
+      "confidence": 0.98,
+      "meaning_bn": "অনেক • যথেষ্ট • সম্পূর্ণভাবে",
+      "reason": "The supplied meaning 'ছেড়ে যাওয়া, ত্যাগ করা' does not correspond to any sense of the English word 'quite', which means 'fairly', 'rather', or 'completely'. The corrected meaning provides appropriate Bangla equivalents.",
+      "source_fingerprint": "88a31adbeea522db006c548a85efe9e079dee4052bcc68c8f75ade6ca9814e88",
+      "status": "corrected"
+    },
     "v-02129": {
       "audited_at": "2026-11-25T10:54:53.335270+00:00",
       "confidence": 0.98,
@@ -30681,6 +30988,14 @@
       "reason": "The supplied Bangla meaning 'অমনোযোগী, অগ্রাহ্য করে।' corresponds to 'neglect' or 'ignore', which does not match the English headword 'region'.",
       "source_fingerprint": "8cf97c680ccd81c4d0fe2c6c69875b361bf3f51ad2825a451cfef053276c8f91",
       "status": "corrected"
+    },
+    "v-02199": {
+      "audited_at": "2026-12-24T08:21:29.000995+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "আত্মীয়তা, জাতিত্ব",
+      "reason": "The supplied Bangla meaning correctly captures a common sense of the English word 'relation' (kinship, nationality).",
+      "source_fingerprint": "c7b0c675aa45994fe3066d8d80ddaebe546e98b98304965c6327442114359185",
+      "status": "valid"
     },
     "v-02205": {
       "audited_at": "2026-12-19T07:30:21.260179+00:00",
@@ -31040,6 +31355,14 @@
       "meaning_bn": "শীঘ্র, অবিলম্বে",
       "reason": "The Bangla meaning correctly reflects the adverb 'soon'.",
       "source_fingerprint": "22c7c0fc6c76c7e0e96f286d9a68ff982a63beb22ac1fd56f711bc72571ecbd4",
+      "status": "valid"
+    },
+    "v-02489": {
+      "audited_at": "2026-12-24T08:21:29.001094+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "রকম, প্রকার, শ্রেণী",
+      "reason": "The Bangla meaning accurately reflects the noun sense of 'sort' as 'type' or 'category'.",
+      "source_fingerprint": "3b1b8bd7d68dc55ada7a7d14424b5ccf61646e29f7657ed4ae82c382a64945dc",
       "status": "valid"
     },
     "v-02506": {
@@ -32072,6 +32395,12 @@
       "photo_file_id": "AgACAgUAAxUHavwpVUtEX5Wauik8hStqLD2C6nYAAqsYaxukzOBXAlPC5fG7YDwBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-00166": {
+      "audio_file_id": "CQACAgUAAxUHayzWDzFAQ4-DKEWJsAiL-wABN3LZAAJTLwACPEFoVTzVW0eelsoYPQQ",
+      "cached_at": "2026-12-24T08:21:36.254014+00:00",
+      "photo_file_id": "AgACAgUAAxUHayzWD00QdD-XFvg0LDZ4eBxO0b8AAssYaxs8QWhVrSfYJVTKb2cBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-00169": {
       "audio_file_id": "CQACAgUAAxUHavGOzGUEUioT4C5opGo3WRovxOEAAgwjAAIIwJFXEihPujainf49BA",
       "cached_at": "2026-11-09T09:13:48.898598+00:00",
@@ -32202,6 +32531,12 @@
       "audio_file_id": "CQACAgUAAxUHauxFv_Iebod5rJAM95CgnqPw4lsAArEgAALghWBX6-iQe1wbFZo9BA",
       "cached_at": "2026-11-05T09:00:48.066627+00:00",
       "photo_file_id": "AgACAgUAAxUHauxFvxkUQgAB658Fzjb-gHM3j2UEAAKRE2sb4IVgVy0ny3JI3ka-AQADAgADcwADPQQ",
+      "version": "1.2.5"
+    },
+    "v-00317": {
+      "audio_file_id": "CQACAgUAAxUHayzWGOYHQJ2O3X1SKAr3_blfQfgAAlYvAAI8QWhVe1XOfqlDw589BA",
+      "cached_at": "2026-12-24T08:21:44.807624+00:00",
+      "photo_file_id": "AgACAgUAAxUHayzWGHc_FYywz7qW1fqVxBk9dHkAAs4Yaxs8QWhVUMTk23A7t9QBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-00337": {
@@ -33820,6 +34155,12 @@
       "photo_file_id": "AgACAgUAAxUHaxIrgF2MiGJxDUzZDBPHHsNn2wIAAvcTaxvsI5BUnR7CPWyOylQBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02128": {
+      "audio_file_id": "CQACAgUAAxUHayzWEspNJFwUxhGBh_DMCzP7aA0AAlQvAAI8QWhVdcDVPIwlNwg9BA",
+      "cached_at": "2026-12-24T08:21:39.171792+00:00",
+      "photo_file_id": "AgACAgUAAxUHayzWEpNM4hb4UM3X7JVSsldpfwgAAswYaxs8QWhV16q4KPkhRv8BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02129": {
       "audio_file_id": "CQACAgUAAxUHawa-g9XoIOrBJJG1JYBEtV7v2G4AApIkAALZ-zlU5BkWFbRQJSY9BA",
       "cached_at": "2026-11-25T10:54:59.965410+00:00",
@@ -33866,6 +34207,12 @@
       "audio_file_id": "CQACAgUAAxUHaxf9c899fTr6n5zsnTZC0QJgzqAAAk0pAAKfOcFUZOh8nYNDszA9BA",
       "cached_at": "2026-12-08T12:52:04.533084+00:00",
       "photo_file_id": "AgACAgUAAxUHaxf9dOm8hUKasHsydoA-seGEP4wAAtkUaxufOcFU0BYRe48Kj_ABAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-02199": {
+      "audio_file_id": "CQACAgUAAxUHayzWDC9QpdVOovRtfeoDFFzoE4UAAlIvAAI8QWhV4PGlmDsa2r89BA",
+      "cached_at": "2026-12-24T08:21:33.606226+00:00",
+      "photo_file_id": "AgACAgUAAxUHayzWDa9OkICv5ZAqKj552hl_FDcAAsoYaxs8QWhVpP2ChQOT3r4BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-02205": {
@@ -34136,6 +34483,12 @@
       "audio_file_id": "CQACAgUAAxUHatXFQfQRrEr2kXGumEAIApgZVwwAApQhAAKNqLFWMV4Qv0_wYR49BA",
       "cached_at": "2026-10-19T07:22:42.241740+00:00",
       "photo_file_id": "AgACAgUAAxUHatXFQc2qomCdCUPxHN35j4E-yC8AArUVaxuNqLFW6nuOblfJbjQBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-02489": {
+      "audio_file_id": "CQACAgUAAxUHayzWFSxELae2YQti0d9MUCm-CBoAAlUvAAI8QWhVHaZg-Jts1HU9BA",
+      "cached_at": "2026-12-24T08:21:42.023756+00:00",
+      "photo_file_id": "AgACAgUAAxUHayzWFTbVmftmX_xtl0wKCZ2ZPawAAs0Yaxs8QWhVXhmoFtznvEgBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-02506": {
@@ -35012,6 +35365,12 @@
       "last_message_id": 338,
       "published_at": "2026-11-17T10:15:50.220730+00:00"
     },
+    "v-00166": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 519,
+      "published_at": "2026-12-24T08:21:36.254042+00:00"
+    },
     "v-00169": {
       "count": 1,
       "last_cycle": 1,
@@ -35143,6 +35502,12 @@
       "last_cycle": 1,
       "last_message_id": 279,
       "published_at": "2026-11-05T09:00:48.066656+00:00"
+    },
+    "v-00317": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 522,
+      "published_at": "2026-12-24T08:21:44.807650+00:00"
     },
     "v-00337": {
       "count": 1,
@@ -36777,6 +37142,12 @@
       "last_message_id": 420,
       "published_at": "2026-12-04T02:54:57.207022+00:00"
     },
+    "v-02128": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 520,
+      "published_at": "2026-12-24T08:21:39.171817+00:00"
+    },
     "v-02129": {
       "count": 1,
       "last_cycle": 1,
@@ -36824,6 +37195,12 @@
       "last_cycle": 1,
       "last_message_id": 438,
       "published_at": "2026-12-08T12:52:04.533114+00:00"
+    },
+    "v-02199": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 518,
+      "published_at": "2026-12-24T08:21:33.606256+00:00"
     },
     "v-02205": {
       "count": 1,
@@ -37094,6 +37471,12 @@
       "last_cycle": 1,
       "last_message_id": 195,
       "published_at": "2026-10-19T07:22:42.241767+00:00"
+    },
+    "v-02489": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 521,
+      "published_at": "2026-12-24T08:21:42.023783+00:00"
     },
     "v-02506": {
       "count": 1,
@@ -37842,11 +38225,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-02199",
-    "v-00166",
-    "v-02128",
-    "v-02489",
-    "v-00317",
     "v-01090",
     "v-01919",
     "v-01032",
@@ -40857,41 +41235,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261123T102140Z-3a88257f": {
-      "completed_at": "2026-11-23T10:21:54.024841+00:00",
-      "created_at": "2026-11-23T10:21:40.241704+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-00726"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00099"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02581"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01716"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00076"
-        }
-      ],
-      "published_ids": [
-        "v-00726",
-        "v-00099",
-        "v-02581",
-        "v-01716",
-        "v-00076"
-      ],
-      "status": "completed"
-    },
     "20261124T120303Z-7a22490f": {
       "completed_at": "2026-11-24T12:03:18.077808+00:00",
       "created_at": "2026-11-24T12:03:03.734125+00:00",
@@ -41906,45 +42249,44 @@
         "v-01347"
       ],
       "status": "completed"
-    }
-  },
-  "runs": [
-    {
-      "completed_at": "2026-09-25T12:21:36.228867+00:00",
-      "created_at": "2026-09-25T12:21:17.953194+00:00",
+    },
+    "20261224T082128Z-a12079a6": {
+      "completed_at": "2026-12-24T08:21:44.847657+00:00",
+      "created_at": "2026-12-24T08:21:28.479927+00:00",
       "failed_ids": [],
       "items": [
         {
           "cycle": 1,
-          "id": "v-03712"
+          "id": "v-02199"
         },
         {
           "cycle": 1,
-          "id": "v-00756"
+          "id": "v-00166"
         },
         {
           "cycle": 1,
-          "id": "v-01859"
+          "id": "v-02128"
         },
         {
           "cycle": 1,
-          "id": "v-03479"
+          "id": "v-02489"
         },
         {
           "cycle": 1,
-          "id": "v-01144"
+          "id": "v-00317"
         }
       ],
       "published_ids": [
-        "v-03712",
-        "v-00756",
-        "v-01859",
-        "v-03479",
-        "v-01144"
+        "v-02199",
+        "v-00166",
+        "v-02128",
+        "v-02489",
+        "v-00317"
       ],
-      "run_id": "20260925T122117Z-cb7681f4",
       "status": "completed"
-    },
+    }
+  },
+  "runs": [
     {
       "completed_at": "2026-09-25T14:03:46.284668+00:00",
       "created_at": "2026-09-25T14:03:30.994382+00:00",
@@ -45604,6 +45946,43 @@
         "v-01347"
       ],
       "run_id": "20261223T082307Z-e25f140e",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-24T08:21:44.847657+00:00",
+      "created_at": "2026-12-24T08:21:28.479927+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-02199"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00166"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02128"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02489"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00317"
+        }
+      ],
+      "published_ids": [
+        "v-02199",
+        "v-00166",
+        "v-02128",
+        "v-02489",
+        "v-00317"
+      ],
+      "run_id": "20261224T082128Z-a12079a6",
       "status": "completed",
       "unknown_ids": []
     }
