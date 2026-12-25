@@ -447,6 +447,68 @@
         }
       ]
     },
+    "v-00046": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "0e307b0636500f2c737e6a2b5134fd845d5ce9e7ddf807ab735f8e4efe7b4056",
+      "antonyms": [
+        {
+          "meaning": "not enough",
+          "word": "insufficient"
+        },
+        {
+          "meaning": "deficient",
+          "word": "lacking"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "adequate amount",
+        "adequate care",
+        "adequate evidence",
+        "adequate resources",
+        "adequate support"
+      ],
+      "common_mistake_correct": "adequate means sufficient, not outstanding",
+      "common_mistake_wrong": "adequate means excellent",
+      "definition_en": "Enough in quantity or quality to meet the need.",
+      "example_bn": "সকল অতিথির জন্য সরবরাহ করা খাবার পর্যাপ্ত ছিল।",
+      "example_en": "The food provided was adequate for all the guests.",
+      "memory_hook": "Think of \"a deck\" – if the deck is adequate, it’s just enough.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "The shelter provided adequate protection from the storm.",
+        "She gave an adequate performance at the concert.",
+        "His adequate was impressive.",
+        "We need an adequate of the product."
+      ],
+      "quiz_question": "Which sentence uses \"adequate\" correctly?",
+      "short_meaning_en": "sufficient",
+      "synonyms": [
+        {
+          "meaning": "enough",
+          "word": "sufficient"
+        },
+        {
+          "meaning": "adequate",
+          "word": "enough"
+        },
+        {
+          "meaning": "more than enough",
+          "word": "ample"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adverb",
+          "word": "adequately"
+        },
+        {
+          "type": "noun",
+          "word": "adequacy"
+        }
+      ]
+    },
     "v-00054": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "b09d481943c97103ab8e396670fabdc81e5ea88d0a68d59b4a9da5fe13790ff2",
@@ -8437,6 +8499,68 @@
         }
       ]
     },
+    "v-01032": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "7360e11086bea934e35581545db296990a7e0dab6c8c9dc973909fcfb76c0ac6",
+      "antonyms": [
+        {
+          "meaning": "lack of fat",
+          "word": "leanness"
+        },
+        {
+          "meaning": "very thin",
+          "word": "skinny"
+        }
+      ],
+      "cefr": "A1",
+      "collocations": [
+        "fat content",
+        "fat loss",
+        "animal fat",
+        "fat tissue",
+        "fat intake"
+      ],
+      "common_mistake_correct": "fat refers to body tissue, not a fact",
+      "common_mistake_wrong": "fat (adjective) vs fact",
+      "definition_en": "A type of tissue that stores energy and insulates the body, or the quality of being overweight.",
+      "example_bn": "ডাক্তার বললেন তাকে শরীরের চর্বি কমাতে হবে।",
+      "example_en": "The doctor said he needs to reduce his body fat.",
+      "memory_hook": "Picture a \"fat cat\" to remember the word.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "The cake has a lot of fat in it.",
+        "She felt fat when she ran the marathon.",
+        "He is a fat of the story.",
+        "The fat was shining in the sun."
+      ],
+      "quiz_question": "Which sentence uses \"fat\" correctly?",
+      "short_meaning_en": "body fat",
+      "synonyms": [
+        {
+          "meaning": "fat tissue",
+          "word": "adipose"
+        },
+        {
+          "meaning": "animal fat",
+          "word": "lard"
+        },
+        {
+          "meaning": "thick fat",
+          "word": "blubber"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "fatty"
+        },
+        {
+          "type": "adjective",
+          "word": "fatter"
+        }
+      ]
+    },
     "v-01037": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "093c4a6ae9739b8ca6f6eb5dbdeba2abee4ff6780f556d54854656c2d6e38891",
@@ -8998,6 +9122,68 @@
         {
           "type": "adjective",
           "word": "flameless"
+        }
+      ]
+    },
+    "v-01090": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "9f9de8ddb2723b43734ab187b515d680fef4dbf93c6518efb8b3071c3b844443",
+      "antonyms": [
+        {
+          "meaning": "to cease moving",
+          "word": "stop"
+        },
+        {
+          "meaning": "to become still",
+          "word": "stagnate"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "flow smoothly",
+        "flow freely",
+        "cash flow",
+        "flow of water",
+        "flow into"
+      ],
+      "common_mistake_correct": "flow means to move, not a mistake",
+      "common_mistake_wrong": "flow (noun) vs flaw",
+      "definition_en": "To move or spread continuously in a smooth, uninterrupted way.",
+      "example_bn": "নদীটি উপত্যকার মধ্য দিয়ে ধীরে ধীরে প্রবাহিত হয়।",
+      "example_en": "The river flows gently through the valley.",
+      "memory_hook": "Imagine a river's flow to remember the word.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "The paint will flow quickly on the canvas.",
+        "She had a flow of the meeting.",
+        "We need to flow the report tomorrow.",
+        "His flow was very loud."
+      ],
+      "quiz_question": "Which sentence uses \"flow\" correctly?",
+      "short_meaning_en": "move smoothly",
+      "synonyms": [
+        {
+          "meaning": "to flow like a stream",
+          "word": "stream"
+        },
+        {
+          "meaning": "to move continuously",
+          "word": "run"
+        },
+        {
+          "meaning": "to move around",
+          "word": "circulate"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "flowing"
+        },
+        {
+          "type": "verb",
+          "word": "flowed"
         }
       ]
     },
@@ -12081,6 +12267,68 @@
         {
           "type": "noun",
           "word": "introduction"
+        },
+        {
+          "type": "adjective",
+          "word": "introductory"
+        }
+      ]
+    },
+    "v-01420": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "3daae970fd03eb4a7049c577d2b1e3a83f15e2cc936c9aa664ce108b6d5150aa",
+      "antonyms": [
+        {
+          "meaning": "ending",
+          "word": "conclusion"
+        },
+        {
+          "meaning": "final part",
+          "word": "ending"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "introduction speech",
+        "introduction paragraph",
+        "brief introduction",
+        "introduction to",
+        "course introduction"
+      ],
+      "common_mistake_correct": "introduction is the full word, intro is informal short form",
+      "common_mistake_wrong": "introduction vs intro",
+      "definition_en": "The first part of something that presents background or an overview.",
+      "example_bn": "বইয়ের ভূমিকা প্রধান ধারণাগুলি ব্যাখ্যা করে।",
+      "example_en": "The introduction of the book explains the main ideas.",
+      "memory_hook": "Remember that \"intro\" is short for \"introduction\".",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "The introduction of the meeting was very short.",
+        "She wrote an introduction about her cat.",
+        "His introduction was the final chapter.",
+        "We need an introduction for the dessert."
+      ],
+      "quiz_question": "Which sentence uses \"introduction\" correctly?",
+      "short_meaning_en": "beginning",
+      "synonyms": [
+        {
+          "meaning": "introductory part",
+          "word": "preface"
+        },
+        {
+          "meaning": "introductory note",
+          "word": "foreword"
+        },
+        {
+          "meaning": "beginning",
+          "word": "opening"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "introduce"
         },
         {
           "type": "adjective",
@@ -16646,6 +16894,68 @@
         {
           "type": "adjective",
           "word": "pianistic"
+        }
+      ]
+    },
+    "v-01919": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "6c09a0bb1dfe3dc4c7b5b1367dee6e97e435cd8c939d2333141a93ca9ac87221",
+      "antonyms": [
+        {
+          "meaning": "to refuse",
+          "word": "reject"
+        },
+        {
+          "meaning": "to disregard",
+          "word": "ignore"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "pick up",
+        "pick out",
+        "pick a date",
+        "pick a lock",
+        "pick a team"
+      ],
+      "common_mistake_correct": "pick is a verb meaning to choose",
+      "common_mistake_wrong": "pick (noun) vs pic (photo)",
+      "definition_en": "To choose or select from a group of options.",
+      "example_bn": "দেয়ালের জন্য আপনি যেকোনো রঙ বেছে নিতে পারেন।",
+      "example_en": "You can pick any color you like for the walls.",
+      "memory_hook": "Think of picking fruit from a tree.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "She will pick the flowers for the vase.",
+        "He needs a new pick for his camera.",
+        "They will pick the car tomorrow.",
+        "I will pick the song on the radio."
+      ],
+      "quiz_question": "Which sentence uses \"pick\" correctly?",
+      "short_meaning_en": "choose",
+      "synonyms": [
+        {
+          "meaning": "to choose",
+          "word": "select"
+        },
+        {
+          "meaning": "to pick out",
+          "word": "choose"
+        },
+        {
+          "meaning": "to decide on",
+          "word": "opt"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "picker"
+        },
+        {
+          "type": "verb",
+          "word": "picking"
         }
       ]
     },
@@ -28629,6 +28939,14 @@
       "source_fingerprint": "f711a84bb97758395bce9f61de15375523af30eacbe17d73a2e2f7c6186e7e3b",
       "status": "valid"
     },
+    "v-00046": {
+      "audited_at": "2026-12-25T08:38:24.031333+00:00",
+      "confidence": 0.95,
+      "meaning_bn": "পর্যাপ্ত",
+      "reason": "‘Adequate’ means sufficient or enough; ‘প্রচুর’ (abundant) overstates the sense, so the corrected meaning should be only ‘পর্যাপ্ত’.",
+      "source_fingerprint": "95112526780432b994383b3f8212ef78131266b8532b95e9c21096ac5e025e43",
+      "status": "corrected"
+    },
     "v-00054": {
       "audited_at": "2026-11-24T12:03:04.834400+00:00",
       "confidence": 1.0,
@@ -29637,6 +29955,14 @@
       "source_fingerprint": "56492093a5a4956dd44b1587b273edc1a02ed521c675a3b53eb38afd348ddc85",
       "status": "valid"
     },
+    "v-01032": {
+      "audited_at": "2026-12-25T08:38:24.031300+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "মোটা, স্থূলকার, চর্বি",
+      "reason": "The Bangla meanings correspond to both adjective and noun senses of ‘fat’.",
+      "source_fingerprint": "7360e11086bea934e35581545db296990a7e0dab6c8c9dc973909fcfb76c0ac6",
+      "status": "valid"
+    },
     "v-01037": {
       "audited_at": "2026-11-30T11:09:00.481804+00:00",
       "confidence": 0.99,
@@ -29707,6 +30033,14 @@
       "meaning_bn": "আগুনের শিখা",
       "reason": "The Bangla meaning accurately corresponds to the English word 'flame'.",
       "source_fingerprint": "cda02e21675006b98d1ed959ca1204380750fa486ca156274cb404ac6e5719b9",
+      "status": "valid"
+    },
+    "v-01090": {
+      "audited_at": "2026-12-25T08:38:24.031236+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "প্রবাহিত হওয়া",
+      "reason": "The supplied Bangla meaning accurately captures the verb sense of ‘flow’ as to move in a stream.",
+      "source_fingerprint": "9f9de8ddb2723b43734ab187b515d680fef4dbf93c6518efb8b3071c3b844443",
       "status": "valid"
     },
     "v-01095": {
@@ -30107,6 +30441,14 @@
       "meaning_bn": "মধ্যস্থতা, হস্তক্ষেপ",
       "reason": "The Bangla meanings accurately reflect the English noun 'intervention'.",
       "source_fingerprint": "a20411668bf03eca7a7dd1c607193fdff4c9b80649506925df9217b15e293cca",
+      "status": "valid"
+    },
+    "v-01420": {
+      "audited_at": "2026-12-25T08:38:24.031317+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "ভূমিকা, সূচনা, প্রবর্তন",
+      "reason": "The meanings accurately reflect the noun ‘introduction’.",
+      "source_fingerprint": "3daae970fd03eb4a7049c577d2b1e3a83f15e2cc936c9aa664ce108b6d5150aa",
       "status": "valid"
     },
     "v-01422": {
@@ -30683,6 +31025,14 @@
       "meaning_bn": "পিয়ানো, বাদ্য যন্ত্রবিশেষ",
       "reason": "The provided Bengali meaning accurately reflects the English word 'piano' as a musical instrument.",
       "source_fingerprint": "4e169599fc2764ede7959ba1115ba7cd60cb0644e83f1d3fa856ec5c138b46d4",
+      "status": "valid"
+    },
+    "v-01919": {
+      "audited_at": "2026-12-25T08:38:24.031280+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "বাছা, নির্বাচন করা, তুলতে",
+      "reason": "The meaning correctly lists the common senses of ‘pick’ (to choose/select and to lift).",
+      "source_fingerprint": "6c09a0bb1dfe3dc4c7b5b1367dee6e97e435cd8c939d2333141a93ca9ac87221",
       "status": "valid"
     },
     "v-01934": {
@@ -32311,6 +32661,12 @@
       "photo_file_id": "AgACAgUAAxUHawlcuNJFLgNUrwUqCsE3JQTVv4UAAnMXaxuwrUlUROo5nwdZsxIBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-00046": {
+      "audio_file_id": "CQACAgUAAxUHay4rjMqpleymX4zsl5bwEW5vlUsAAtQoAAJ2knFVqKvGdr662l49BA",
+      "cached_at": "2026-12-25T08:38:37.589067+00:00",
+      "photo_file_id": "AgACAgUAAxUHay4rjRcyAYwQGauwAAFtAAGuemK3YQACohdrG3aScVWMm-CH0jOBYQEAAwIAA3MAAz0E",
+      "version": "1.2.5"
+    },
     "v-00054": {
       "audio_file_id": "CQACAgUAAxUHawV9A2mvNmU8rXKx0DEIn7odczAAAiQlAAJagChUIUkimmvHqB09BA",
       "cached_at": "2026-11-24T12:03:15.940987+00:00",
@@ -33127,6 +33483,12 @@
       "photo_file_id": "AgACAgUAAxUHayTlOndqN5cquZrcpWpVFm8m_h4AArAXaxu79CFVd6Qi25HNq0gBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-01032": {
+      "audio_file_id": "CQACAgUAAxUHay4rh3k2N5QxX_-I3AdUtmGPEU0AAtIoAAJ2knFVFIsUQ3k59dw9BA",
+      "cached_at": "2026-12-25T08:38:32.712427+00:00",
+      "photo_file_id": "AgACAgUAAxUHay4riFdOoN0sE7JXuIppNg2Ya8wAAqAXaxt2knFVtLg94v7KN48BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-01037": {
       "audio_file_id": "CQACAgUAAxUHaw1ZWyAxw4GDK0xApHBK2grwWKMAAoQmAALYemhUXdQy3xng17Y9BA",
       "cached_at": "2026-11-30T11:09:16.342692+00:00",
@@ -33184,6 +33546,12 @@
       "audio_file_id": "CQACAgUAAxUHatxWKFKgZDctGzTBu8oSJ0OHoZ8AAj0hAAL30eBWX0bGbjyvE5g9BA",
       "cached_at": "2026-10-24T06:54:33.669173+00:00",
       "photo_file_id": "AgACAgUAAxUHatxWKTcDS2BsGp9YATxTZ27aERwAAqARaxv30eBWy_u_Tuhi5z8BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01090": {
+      "audio_file_id": "CQACAgUAAxUHay4rg4KmdZilesOV_TqNSk8Zlc8AAtAoAAJ2knFV5Du9jp_Qirk9BA",
+      "cached_at": "2026-12-25T08:38:27.851968+00:00",
+      "photo_file_id": "AgACAgUAAxUHay4rg_OoHnAueQMsnFGp7_1rsdoAAp4Xaxt2knFVbabMo9sAAcXQAQADAgADcwADPQQ",
       "version": "1.2.5"
     },
     "v-01095": {
@@ -33497,6 +33865,12 @@
       "photo_file_id": "AgACAgUAAxUHaraMCORs9UOAlIE9C-f3huFIKCQAAj8RaxvpIblVv0FI1b75k2UBAAMCAANzAAM9BA",
       "version": "1.0.6",
       "voice_file_id": "AwACAgUAAxUHaraMCEBuyP3oE_oWHswRyKtf4xgAAv0eAALpIblV21MbUwZUw7w9BA"
+    },
+    "v-01420": {
+      "audio_file_id": "CQACAgUAAxUHay4rit10niBw1pZVId5zoc2ZPpgAAtMoAAJ2knFVhvKEZce_Rcs9BA",
+      "cached_at": "2026-12-25T08:38:35.196424+00:00",
+      "photo_file_id": "AgACAgUAAxUHay4rineoCmx-3kuGuqNvoRoNWQADoRdrG3aScVU-mbUJ3vTmDQEAAwIAA3MAAz0E",
+      "version": "1.2.5"
     },
     "v-01422": {
       "audio_file_id": "CQACAgUAAxUHaxUxeXXteKP9NBO3J937r5AGYYMAAmkkAAIOTrFUlbKKjEaUKBE9BA",
@@ -33967,6 +34341,12 @@
       "audio_file_id": "CQACAgUAAxUHasSzP4oDCuAgGiviRUkk-X9TNS0AAsQhAAL07iFWbyjNv7ZZcL49BA",
       "cached_at": "2026-10-06T08:37:20.222517+00:00",
       "photo_file_id": "AgACAgUAAxUHasSzP86OnOBjzoLi57hJBYZMy7IAAlcTaxv07iFWIZiu1VO5R_wBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01919": {
+      "audio_file_id": "CQACAgUAAxUHay4rheyOR4aYgBuMT_G_AAH2Cxv4AALRKAACdpJxVVx3I3R_Ha08PQQ",
+      "cached_at": "2026-12-25T08:38:30.310454+00:00",
+      "photo_file_id": "AgACAgUAAxUHay4rhcjLX4aC7Q8inUUPircE4Q4AAp8Xaxt2knFVv5XYBIpSXjEBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01924": {
@@ -35281,6 +35661,12 @@
       "last_message_id": 392,
       "published_at": "2026-11-27T10:34:32.906534+00:00"
     },
+    "v-00046": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 527,
+      "published_at": "2026-12-25T08:38:37.589089+00:00"
+    },
     "v-00054": {
       "count": 1,
       "last_cycle": 1,
@@ -36101,6 +36487,12 @@
       "last_message_id": 488,
       "published_at": "2026-12-18T07:48:10.595911+00:00"
     },
+    "v-01032": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 525,
+      "published_at": "2026-12-25T08:38:32.712454+00:00"
+    },
     "v-01037": {
       "count": 1,
       "last_cycle": 1,
@@ -36161,6 +36553,12 @@
       "last_cycle": 1,
       "last_message_id": 220,
       "published_at": "2026-10-24T06:54:33.669199+00:00"
+    },
+    "v-01090": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 523,
+      "published_at": "2026-12-25T08:38:27.851998+00:00"
     },
     "v-01095": {
       "count": 1,
@@ -36475,6 +36873,12 @@
       "last_message_id": 39,
       "published_at": "2026-09-25T14:58:17.082587+00:00",
       "quiz_message_id": 40
+    },
+    "v-01420": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 526,
+      "published_at": "2026-12-25T08:38:35.196447+00:00"
     },
     "v-01422": {
       "count": 1,
@@ -36955,6 +37359,12 @@
       "last_cycle": 1,
       "last_message_id": 134,
       "published_at": "2026-10-06T08:37:20.222539+00:00"
+    },
+    "v-01919": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 524,
+      "published_at": "2026-12-25T08:38:30.310477+00:00"
     },
     "v-01924": {
       "count": 1,
@@ -38225,11 +38635,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-01090",
-    "v-01919",
-    "v-01032",
-    "v-01420",
-    "v-00046",
     "v-00617",
     "v-01826",
     "v-04182",
@@ -41235,41 +41640,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261124T120303Z-7a22490f": {
-      "completed_at": "2026-11-24T12:03:18.077808+00:00",
-      "created_at": "2026-11-24T12:03:03.734125+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-02421"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01744"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02409"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00054"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01554"
-        }
-      ],
-      "published_ids": [
-        "v-02421",
-        "v-01744",
-        "v-02409",
-        "v-00054",
-        "v-01554"
-      ],
-      "status": "completed"
-    },
     "20261125T105452Z-ba90d42b": {
       "completed_at": "2026-11-25T10:55:07.239969+00:00",
       "created_at": "2026-11-25T10:54:52.736037+00:00",
@@ -42284,45 +42654,44 @@
         "v-00317"
       ],
       "status": "completed"
-    }
-  },
-  "runs": [
-    {
-      "completed_at": "2026-09-25T14:03:46.284668+00:00",
-      "created_at": "2026-09-25T14:03:30.994382+00:00",
+    },
+    "20261225T083823Z-d44803d1": {
+      "completed_at": "2026-12-25T08:38:37.626344+00:00",
+      "created_at": "2026-12-25T08:38:23.624376+00:00",
       "failed_ids": [],
       "items": [
         {
           "cycle": 1,
-          "id": "v-00596"
+          "id": "v-01090"
         },
         {
           "cycle": 1,
-          "id": "v-01972"
+          "id": "v-01919"
         },
         {
           "cycle": 1,
-          "id": "v-01924"
+          "id": "v-01032"
         },
         {
           "cycle": 1,
-          "id": "v-00028"
+          "id": "v-01420"
         },
         {
           "cycle": 1,
-          "id": "v-00277"
+          "id": "v-00046"
         }
       ],
       "published_ids": [
-        "v-00596",
-        "v-01972",
-        "v-01924",
-        "v-00028",
-        "v-00277"
+        "v-01090",
+        "v-01919",
+        "v-01032",
+        "v-01420",
+        "v-00046"
       ],
-      "run_id": "20260925T140330Z-9f67a345",
       "status": "completed"
-    },
+    }
+  },
+  "runs": [
     {
       "completed_at": "2026-09-25T14:58:20.990420+00:00",
       "created_at": "2026-09-25T14:58:02.711847+00:00",
@@ -45983,6 +46352,43 @@
         "v-00317"
       ],
       "run_id": "20261224T082128Z-a12079a6",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-25T08:38:37.626344+00:00",
+      "created_at": "2026-12-25T08:38:23.624376+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-01090"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01919"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01032"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01420"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00046"
+        }
+      ],
+      "published_ids": [
+        "v-01090",
+        "v-01919",
+        "v-01032",
+        "v-01420",
+        "v-00046"
+      ],
+      "run_id": "20261225T083823Z-d44803d1",
       "status": "completed",
       "unknown_ids": []
     }
