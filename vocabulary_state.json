@@ -1018,6 +1018,59 @@
       ],
       "word_family": []
     },
+    "v-00109": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "7717f5c2edb428b00a6fa26b5f4a2f535035a383d798c6348a9895436713c97e",
+      "antonyms": [
+        {
+          "meaning": "reason",
+          "word": "because"
+        },
+        {
+          "meaning": "reason",
+          "word": "since"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "although it",
+        "although she",
+        "although they",
+        "although we",
+        "although the"
+      ],
+      "common_mistake_correct": "Place \"although\" at the start of a clause, not at the end",
+      "common_mistake_wrong": "using \"although\" at the end of a sentence",
+      "definition_en": "Introduces a contrast, meaning ‘in spite of that’.",
+      "example_bn": "বৃষ্টি সত্ত্বেও, আমরা হাঁটতে গিয়েছিলাম।",
+      "example_en": "Although it rained, we went for a walk.",
+      "memory_hook": "Although = al-though (all though)",
+      "part_of_speech": "conjunction",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "We went out, although it was raining.",
+        "It was raining, we went out although.",
+        "Although it was raining, we went out.",
+        "We went out because it was raining."
+      ],
+      "quiz_question": "Which sentence uses \"although\" correctly?",
+      "short_meaning_en": "though",
+      "synonyms": [
+        {
+          "meaning": "although",
+          "word": "though"
+        },
+        {
+          "meaning": "although",
+          "word": "even though"
+        },
+        {
+          "meaning": "although",
+          "word": "albeit"
+        }
+      ],
+      "word_family": []
+    },
     "v-00115": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "5e4361362facef2145199790fe58261e7ee443259569317f9d55b2ace8bdefe3",
@@ -4792,6 +4845,64 @@
         {
           "type": "adjective",
           "word": "convinceable"
+        }
+      ]
+    },
+    "v-00617": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "59d00cc48b29776add62d57c12d0215f002c364a4d3cf5ab61ca1d4dcdc48003",
+      "antonyms": [
+        {
+          "meaning": "the first version",
+          "word": "original"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "copy text",
+        "copy file",
+        "copy and paste",
+        "copy cat",
+        "copy of"
+      ],
+      "common_mistake_correct": "copy makes a duplicate; paste inserts it",
+      "common_mistake_wrong": "copy and paste are the same action",
+      "definition_en": "To make a duplicate of something.",
+      "example_bn": "আপনি সম্পাদনা করার আগে দয়া করে নথিটি কপি করুন।",
+      "example_en": "Please copy the document before you edit it.",
+      "memory_hook": "Copy = copycat copies",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "to delete",
+        "to duplicate",
+        "to translate",
+        "to hide"
+      ],
+      "quiz_question": "What does the verb \"copy\" mean?",
+      "short_meaning_en": "duplicate",
+      "synonyms": [
+        {
+          "meaning": "make a copy of",
+          "word": "duplicate"
+        },
+        {
+          "meaning": "make again",
+          "word": "reproduce"
+        },
+        {
+          "meaning": "make an exact copy",
+          "word": "clone"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "copier"
+        },
+        {
+          "type": "verb",
+          "word": "copying"
         }
       ]
     },
@@ -16143,6 +16254,68 @@
         }
       ]
     },
+    "v-01807": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "a90c036a5ef542829378322f07b78272228c600e4daebf1287aa8a82bb579ae8",
+      "antonyms": [
+        {
+          "meaning": "lack of guilt",
+          "word": "innocence"
+        },
+        {
+          "meaning": "obeying rules",
+          "word": "compliance"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "commit an offense",
+        "minor offense",
+        "criminal offense",
+        "offense rate",
+        "offense against"
+      ],
+      "common_mistake_correct": "In British English it is \"offence\"; in American English it is \"offense\"",
+      "common_mistake_wrong": "offense and offense are the same spelling",
+      "definition_en": "A breach of a law, rule, or moral code.",
+      "example_bn": "গুরুতর অপরাধের জন্য তাকে গ্রেফতার করা হয়েছিল।",
+      "example_en": "He was arrested for a serious offense.",
+      "memory_hook": "Offense = off + sense (bad sense)",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "compliance",
+        "innocence",
+        "violation",
+        "agreement"
+      ],
+      "quiz_question": "Which of the following is a synonym of \"offense\"?",
+      "short_meaning_en": "violation",
+      "synonyms": [
+        {
+          "meaning": "illegal act",
+          "word": "crime"
+        },
+        {
+          "meaning": "breach",
+          "word": "violation"
+        },
+        {
+          "meaning": "illegal act",
+          "word": "wrongdoing"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "offensive"
+        },
+        {
+          "type": "verb",
+          "word": "offend"
+        }
+      ]
+    },
     "v-01812": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "10c2c2d55d9621ccbdc2c01cfeeea5669157051e298095e1a972177780d47d53",
@@ -16250,6 +16423,59 @@
         {
           "meaning": "again and again",
           "word": "repeatedly"
+        }
+      ],
+      "word_family": []
+    },
+    "v-01826": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "dc9931fbf31942e2de7ac3d35788dde8fcabace239901a0c3531caaed28b051a",
+      "antonyms": [
+        {
+          "meaning": "not limited",
+          "word": "all"
+        },
+        {
+          "meaning": "more than one",
+          "word": "many"
+        }
+      ],
+      "cefr": "A1",
+      "collocations": [
+        "only child",
+        "only one",
+        "only if",
+        "only just",
+        "only thing"
+      ],
+      "common_mistake_correct": "only is an adverb or adjective, not a noun",
+      "common_mistake_wrong": "only used as a noun",
+      "definition_en": "Used to indicate that something is limited to one thing or person.",
+      "example_bn": "তিনি একমাত্র ব্যক্তি ছিলেন যিনি কলের উত্তর দিয়েছিলেন।",
+      "example_en": "She was the only person who answered the call.",
+      "memory_hook": "Only = one and only",
+      "part_of_speech": "adverb",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "many",
+        "all",
+        "solely",
+        "none"
+      ],
+      "quiz_question": "Which word best matches the meaning of \"only\"?",
+      "short_meaning_en": "solely",
+      "synonyms": [
+        {
+          "meaning": "only",
+          "word": "just"
+        },
+        {
+          "meaning": "only",
+          "word": "merely"
+        },
+        {
+          "meaning": "only",
+          "word": "solely"
         }
       ],
       "word_family": []
@@ -28245,6 +28471,60 @@
         }
       ]
     },
+    "v-04182": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "264acce341d91bef29c8cf6f62392436f4443a10fcd2d614c1d2c21d4e71ab02",
+      "antonyms": [
+        {
+          "meaning": "a cultivated plant",
+          "word": "crop"
+        },
+        {
+          "meaning": "a plant intentionally grown",
+          "word": "garden plant"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "pull weeds",
+        "weed killer",
+        "garden weed",
+        "weed infestation",
+        "weed control"
+      ],
+      "common_mistake_correct": "weed can refer to any unwanted plant, not just cannabis",
+      "common_mistake_wrong": "weed always means marijuana",
+      "definition_en": "A plant that grows where it is not wanted, often in gardens or fields.",
+      "example_bn": "আমরা বিকালটি বাগান থেকে আগাছা তোলার কাজে কাটিয়েছি।",
+      "example_en": "We spent the afternoon pulling weeds from the garden.",
+      "memory_hook": "Weed = unwanted plant in a garden",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "a type of fruit",
+        "an unwanted plant",
+        "a kitchen utensil",
+        "a musical instrument"
+      ],
+      "quiz_question": "What does \"weed\" refer to in most contexts?",
+      "short_meaning_en": "unwanted plant",
+      "synonyms": [
+        {
+          "meaning": "a plant that is not wanted",
+          "word": "unwanted plant"
+        },
+        {
+          "meaning": "a plant that spreads quickly",
+          "word": "invasive plant"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "weedy"
+        }
+      ]
+    },
     "v-04190": {
       "_content_version": "1.1.0",
       "antonyms": [
@@ -29011,6 +29291,14 @@
       "source_fingerprint": "b5c569e80de4aa03be7f972a9642b08f24396e971f8250628790568d03e60451",
       "status": "valid"
     },
+    "v-00109": {
+      "audited_at": "2026-12-26T08:13:45.474007+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "সত্ত্বেও, যদিও",
+      "reason": "The Bangla meaning correctly captures the concessive sense of 'although'.",
+      "source_fingerprint": "7717f5c2edb428b00a6fa26b5f4a2f535035a383d798c6348a9895436713c97e",
+      "status": "valid"
+    },
     "v-00115": {
       "audited_at": "2026-10-27T07:22:16.063344+00:00",
       "confidence": 0.99,
@@ -29498,6 +29786,14 @@
       "reason": "The given Bangla meaning 'উপলব্ধি করানো, উপলব্ধি করাতে' translates to 'to make perceive' which does not match the verb 'convince' that means to cause someone to believe or persuade them.",
       "source_fingerprint": "19d12189fbe441d9ecff514f7dc70fd9a307a32b56093175d2f9e55b37919b0e",
       "status": "corrected"
+    },
+    "v-00617": {
+      "audited_at": "2026-12-26T08:13:45.473887+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "প্রতিলিপি, নকল, নকল করতে",
+      "reason": "The Bangla meaning accurately reflects the noun and verb senses of 'copy' as provided in the source.",
+      "source_fingerprint": "59d00cc48b29776add62d57c12d0215f002c364a4d3cf5ab61ca1d4dcdc48003",
+      "status": "valid"
     },
     "v-00623": {
       "audited_at": "2026-10-22T07:14:30.163167+00:00",
@@ -30939,6 +31235,14 @@
       "source_fingerprint": "9c35e7523e92b0aed9cd32ba13833e121904552b4889bf733c0891f414aa9c49",
       "status": "valid"
     },
+    "v-01807": {
+      "audited_at": "2026-12-26T08:13:45.473986+00:00",
+      "confidence": 0.97,
+      "meaning_bn": "অপরাধ • আক্রমণ • আপত্তি",
+      "reason": "The supplied meaning 'বন্ধ, বিচ্ছিন্ন, দূরত্বে' does not correspond to the English word 'offense', which means 'অপরাধ', 'আক্রমণ', or 'আপত্তি'.",
+      "source_fingerprint": "4dbd19ce696beb522f88bd9b9dfc912b3f3103c5c3009bc25e5b05d7d891908e",
+      "status": "corrected"
+    },
     "v-01812": {
       "audited_at": "2026-10-08T08:28:35.596935+00:00",
       "confidence": 0.98,
@@ -30954,6 +31258,14 @@
       "reason": "The given meaning 'পদস্থ সরকারী কর্মচারী' is unrelated to the adverb 'often'; the correct Bangla translation is 'প্রায়ই'.",
       "source_fingerprint": "f6ae16708c5f6355b151d9f8dbe3363170e197f459b7c4fccaba4d37269dabc5",
       "status": "corrected"
+    },
+    "v-01826": {
+      "audited_at": "2026-12-26T08:13:45.473942+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "শুধুমাত্র, শুধুই কেবল",
+      "reason": "The meaning correctly matches the English word 'only'.",
+      "source_fingerprint": "dc9931fbf31942e2de7ac3d35788dde8fcabace239901a0c3531caaed28b051a",
+      "status": "valid"
     },
     "v-01840": {
       "audited_at": "2026-11-27T10:34:19.508249+00:00",
@@ -32507,6 +32819,14 @@
       "source_fingerprint": "e7fed3133ef18e9c9b6d4e33a93dca8554a8e27c422956dec25d58b8f92f34b4",
       "status": "valid"
     },
+    "v-04182": {
+      "audited_at": "2026-12-26T08:13:45.473961+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "আগাছা",
+      "reason": "The Bangla term accurately corresponds to the noun 'weed' in the agricultural context.",
+      "source_fingerprint": "264acce341d91bef29c8cf6f62392436f4443a10fcd2d614c1d2c21d4e71ab02",
+      "status": "valid"
+    },
     "v-04211": {
       "audited_at": "2026-12-05T10:16:41.273925+00:00",
       "confidence": 0.99,
@@ -32719,6 +33039,12 @@
       "audio_file_id": "CQACAgUAAxUHasIFAq4bTaTVTac56kD7qAABiYvdAAIJIAACQiUQVs-6x01QI3WCPQQ",
       "cached_at": "2026-10-04T07:49:22.771606+00:00",
       "photo_file_id": "AgACAgUAAxUHasIFAi6fRFV8axa3XxcebrSAjwADDBhrG0IlEFasS589s0bK3gEAAwIAA3MAAz0E",
+      "version": "1.2.5"
+    },
+    "v-00109": {
+      "audio_file_id": "CQACAgUAAxUHay93S3_S752mckFXnbHOVaHt60gAAgMnAAJ2koFVfHTkRfz5e989BA",
+      "cached_at": "2026-12-26T08:14:04.597011+00:00",
+      "photo_file_id": "AgACAgUAAxUHay93TE1DWX_G8kyVk5hx1y_wHOwAAocZaxt2koFVbLVloZtMcSsBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-00115": {
@@ -33115,6 +33441,12 @@
       "audio_file_id": "CQACAgUAAxUHayOX6aLrDTvlJBD6p9J2eSrpH_MAApYqAAKFPBlVgQZ3IGawLp49BA",
       "cached_at": "2026-12-17T08:06:02.678279+00:00",
       "photo_file_id": "AgACAgUAAxUHayOX6pdwsw8ZnvTMY-LEC1Xla_oAAgsTaxuFPBlVUUr42DPfwqwBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-00617": {
+      "audio_file_id": "CQACAgUAAxUHay93P5yyJ2AmyVjCw9DDvyCGzn4AAv8mAAJ2koFVusDTH_Md5Bk9BA",
+      "cached_at": "2026-12-26T08:13:52.254945+00:00",
+      "photo_file_id": "AgACAgUAAxUHay93PxjHQ0wKFvBQHEn9noI_nTkAAoMZaxt2koFV5R1eagbHBu0BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-00623": {
@@ -34265,6 +34597,12 @@
       "photo_file_id": "AgACAgUAAxUHaumjossFzwRBmq2CyFF2TUEKeBoAAn0caxstf0lXlkGixYt9FWIBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-01807": {
+      "audio_file_id": "CQACAgUAAxUHay93SBGQ7IwDsuJAb1euu59DeCYAAgInAAJ2koFV8B6AxepWF8s9BA",
+      "cached_at": "2026-12-26T08:14:01.623284+00:00",
+      "photo_file_id": "AgACAgUAAxUHay93Se8nza3DIXC-gPcCSJuNFCsAAoYZaxt2koFVyNRFCQGVzeoBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-01812": {
       "audio_file_id": "CQACAgUAAxUHasdUOeX86LlTN0YNMZD0-0XRT4sAAkEmAAKIuzlWqcWFrCHaUP89BA",
       "cached_at": "2026-10-08T08:28:41.819724+00:00",
@@ -34275,6 +34613,12 @@
       "audio_file_id": "CQACAgUAAxUHau2Wj8zpmsNa0oFioLIEUWKuisQAAv0jAALghWhX0P6cwisNJlo9BA",
       "cached_at": "2026-11-06T08:57:52.346868+00:00",
       "photo_file_id": "AgACAgUAAxUHau2Wj65rq8IVhZeE0ZNN1fnhE3cAAsgSaxvghWhXE82Uhb8RmOoBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01826": {
+      "audio_file_id": "CQACAgUAAxUHay93Qmb3bY29HSal5q2WWrxh5uAAAycAAnaSgVV34wMmtC5bhT0E",
+      "cached_at": "2026-12-26T08:13:55.323398+00:00",
+      "photo_file_id": "AgACAgUAAxUHay93QmV2dkW_6SNmcaBN3fCN7hEAAoQZaxt2koFV0-AAAV7K1T3dAQADAgADcwADPQQ",
       "version": "1.2.5"
     },
     "v-01828": {
@@ -35524,6 +35868,12 @@
       "photo_file_id": "AgACAgUAAxUHawFhfUdOJgLkC8ZpIxlCXqX94oYAAj0eaxvj4wlUebrmQ-HAnZkBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-04182": {
+      "audio_file_id": "CQACAgUAAxUHay93RYtJ9W4x72SOGBNbsrEDgmwAAgEnAAJ2koFVKGPfuCvE73o9BA",
+      "cached_at": "2026-12-26T08:13:58.437562+00:00",
+      "photo_file_id": "AgACAgUAAxUHay93RYj8r9fGINbvIAiYLQlMr5MAAoUZaxt2koFVOUAYrtBFB_8BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-04190": {
       "cached_at": "2026-09-25T16:45:11.040062+00:00",
       "photo_file_id": "AgACAgUAAxUHaralFpFNvQHv2lVANrXxR3ePKOMAAoIRaxvpIblV4ZD9H-0W9WkBAAMCAANzAAM9BA",
@@ -35720,6 +36070,12 @@
       "last_cycle": 1,
       "last_message_id": 125,
       "published_at": "2026-10-04T07:49:22.771631+00:00"
+    },
+    "v-00109": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 532,
+      "published_at": "2026-12-26T08:14:04.597038+00:00"
     },
     "v-00115": {
       "count": 1,
@@ -36117,6 +36473,12 @@
       "last_cycle": 1,
       "last_message_id": 483,
       "published_at": "2026-12-17T08:06:02.678311+00:00"
+    },
+    "v-00617": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 528,
+      "published_at": "2026-12-26T08:13:52.254977+00:00"
     },
     "v-00623": {
       "count": 1,
@@ -37281,6 +37643,12 @@
       "last_message_id": 269,
       "published_at": "2026-11-03T09:04:34.783952+00:00"
     },
+    "v-01807": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 531,
+      "published_at": "2026-12-26T08:14:01.623312+00:00"
+    },
     "v-01812": {
       "count": 1,
       "last_cycle": 1,
@@ -37292,6 +37660,12 @@
       "last_cycle": 1,
       "last_message_id": 284,
       "published_at": "2026-11-06T08:57:52.346895+00:00"
+    },
+    "v-01826": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 529,
+      "published_at": "2026-12-26T08:13:55.323431+00:00"
     },
     "v-01828": {
       "count": 1,
@@ -38548,6 +38922,12 @@
       "last_message_id": 360,
       "published_at": "2026-11-21T09:16:46.240761+00:00"
     },
+    "v-04182": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 530,
+      "published_at": "2026-12-26T08:13:58.437591+00:00"
+    },
     "v-04190": {
       "count": 1,
       "last_cycle": 1,
@@ -38635,11 +39015,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-00617",
-    "v-01826",
-    "v-04182",
-    "v-01807",
-    "v-00109",
     "v-02803",
     "v-01727",
     "v-02344",
@@ -41640,41 +42015,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261125T105452Z-ba90d42b": {
-      "completed_at": "2026-11-25T10:55:07.239969+00:00",
-      "created_at": "2026-11-25T10:54:52.736037+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-00018"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02129"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02585"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01603"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02792"
-        }
-      ],
-      "published_ids": [
-        "v-00018",
-        "v-02129",
-        "v-02585",
-        "v-01603",
-        "v-02792"
-      ],
-      "status": "completed"
-    },
     "20261126T103005Z-393a2401": {
       "completed_at": "2026-11-26T10:30:19.984923+00:00",
       "created_at": "2026-11-26T10:30:05.977089+00:00",
@@ -42689,46 +43029,44 @@
         "v-00046"
       ],
       "status": "completed"
-    }
-  },
-  "runs": [
-    {
-      "completed_at": "2026-09-25T14:58:20.990420+00:00",
-      "created_at": "2026-09-25T14:58:02.711847+00:00",
+    },
+    "20261226T081345Z-445d43e2": {
+      "completed_at": "2026-12-26T08:14:04.638591+00:00",
+      "created_at": "2026-12-26T08:13:45.030587+00:00",
       "failed_ids": [],
       "items": [
         {
           "cycle": 1,
-          "id": "v-00685"
+          "id": "v-00617"
         },
         {
           "cycle": 1,
-          "id": "v-02881"
+          "id": "v-01826"
         },
         {
           "cycle": 1,
-          "id": "v-02894"
+          "id": "v-04182"
         },
         {
           "cycle": 1,
-          "id": "v-01419"
+          "id": "v-01807"
         },
         {
           "cycle": 1,
-          "id": "v-00849"
+          "id": "v-00109"
         }
       ],
       "published_ids": [
-        "v-00685",
-        "v-02881",
-        "v-02894",
-        "v-01419",
-        "v-00849"
+        "v-00617",
+        "v-01826",
+        "v-04182",
+        "v-01807",
+        "v-00109"
       ],
-      "run_id": "20260925T145802Z-d8aae199",
-      "status": "completed",
-      "unknown_ids": []
-    },
+      "status": "completed"
+    }
+  },
+  "runs": [
     {
       "completed_at": "2026-09-25T16:13:16.643916+00:00",
       "created_at": "2026-09-25T16:13:01.176396+00:00",
@@ -46389,6 +46727,43 @@
         "v-00046"
       ],
       "run_id": "20261225T083823Z-d44803d1",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-26T08:14:04.638591+00:00",
+      "created_at": "2026-12-26T08:13:45.030587+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-00617"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01826"
+        },
+        {
+          "cycle": 1,
+          "id": "v-04182"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01807"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00109"
+        }
+      ],
+      "published_ids": [
+        "v-00617",
+        "v-01826",
+        "v-04182",
+        "v-01807",
+        "v-00109"
+      ],
+      "run_id": "20261226T081345Z-445d43e2",
       "status": "completed",
       "unknown_ids": []
     }
