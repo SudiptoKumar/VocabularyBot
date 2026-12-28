@@ -2418,6 +2418,55 @@
         }
       ]
     },
+    "v-00282": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "3ea4797d02862fd60e06c01db97f5e9386b045adb6931f8b66cbed7138b21983",
+      "antonyms": [
+        {
+          "meaning": "not within",
+          "word": "outside"
+        },
+        {
+          "meaning": "farther than",
+          "word": "beyond"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "between two",
+        "between us",
+        "between the lines",
+        "between jobs",
+        "between parties"
+      ],
+      "common_mistake_correct": "Use *among* when referring to three or more items.",
+      "common_mistake_wrong": "Using *between* for more than two items.",
+      "definition_en": "In the space separating two things or people.",
+      "example_bn": "স্কুল এবং লাইব্রেরির মধ্যে পার্কটি অবস্থিত।",
+      "example_en": "The park lies between the school and the library.",
+      "memory_hook": "Think of a *bet* placed *in the middle* – the bet is between the players.",
+      "part_of_speech": "preposition",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "She chose between apples, oranges, and bananas.",
+        "The secret is between you and me.",
+        "There is a bridge between the mountains and the river and the valley.",
+        "He sat between the chairs."
+      ],
+      "quiz_question": "Choose the correct use of \"between\":",
+      "short_meaning_en": "in the middle",
+      "synonyms": [
+        {
+          "meaning": "in the midst of",
+          "word": "among"
+        },
+        {
+          "meaning": "in the middle of",
+          "word": "amid"
+        }
+      ],
+      "word_family": []
+    },
     "v-00283": {
       "_content_version": "1.1.0",
       "antonyms": [
@@ -7194,6 +7243,68 @@
         {
           "type": "adjective",
           "word": "eliminative"
+        }
+      ]
+    },
+    "v-00894": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "8800483b0afeddb67ca1ac05747a7425ef418c3e9e1b78fa2292cfdc744c7373",
+      "antonyms": [
+        {
+          "meaning": "make less important",
+          "word": "downplay"
+        },
+        {
+          "meaning": "reduce significance",
+          "word": "minimize"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "emphasize that",
+        "emphasize the importance",
+        "emphasize on",
+        "emphasize strongly",
+        "emphasize the need"
+      ],
+      "common_mistake_correct": "Correct form is \"emphasize\" followed directly by the object, e.g., \"emphasize the point.\"",
+      "common_mistake_wrong": "Using \"emphasize\" with the preposition \"on\" (\"emphasize on\").",
+      "definition_en": "To give special importance or stress to something.",
+      "example_bn": "শিক্ষক দৈনিক অনুশীলনের প্রয়োজনীয়তা জোর দিয়ে বলেছিলেন।",
+      "example_en": "The teacher emphasized the need to practice daily.",
+      "memory_hook": "Think of \"em‑PHASE\": put the idea in a strong phase (stage).",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "She will emphasize on the results.",
+        "We need to emphasize the deadline.",
+        "He emphasized the on the project.",
+        "They emphasized on the meeting."
+      ],
+      "quiz_question": "Which sentence uses \"emphasize\" correctly?",
+      "short_meaning_en": "stress",
+      "synonyms": [
+        {
+          "meaning": "give emphasis",
+          "word": "stress"
+        },
+        {
+          "meaning": "highlight",
+          "word": "underline"
+        },
+        {
+          "meaning": "draw attention to",
+          "word": "highlight"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "emphasis"
+        },
+        {
+          "type": "verb",
+          "word": "emphasizing"
         }
       ]
     },
@@ -19760,6 +19871,68 @@
         }
       ]
     },
+    "v-02214": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "8d5fcfbc49e07ad0239383771a3e5c2d2d0c45ad27df988c23e20a46bd20d1b5",
+      "antonyms": [
+        {
+          "meaning": "fail to remember",
+          "word": "forget"
+        },
+        {
+          "meaning": "pay no attention to",
+          "word": "ignore"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "remind someone of",
+        "remind me to",
+        "remind you that",
+        "remind yourself",
+        "remind them about"
+      ],
+      "common_mistake_correct": "*Remind* means to cause someone else to remember; *remember* means to recall yourself.",
+      "common_mistake_wrong": "*Remind* is often confused with *remember*.",
+      "definition_en": "To cause someone to remember something.",
+      "example_bn": "আপনি কি আমাকে আগামীকাল ডাক্তারকে কল করতে স্মরণ করিয়ে দিতে পারবেন?",
+      "example_en": "Can you remind me to call the doctor tomorrow?",
+      "memory_hook": "Think of *re‑MIND*: give your mind a second chance to recall.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "I remind my birthday yesterday.",
+        "She will remind us to bring the tickets.",
+        "He reminded the book on the shelf.",
+        "They remind the meeting at 5pm."
+      ],
+      "quiz_question": "Which sentence uses \"remind\" correctly?",
+      "short_meaning_en": "prompt",
+      "synonyms": [
+        {
+          "meaning": "cause to act",
+          "word": "prompt"
+        },
+        {
+          "meaning": "signal to remember",
+          "word": "cue"
+        },
+        {
+          "meaning": "bring to mind",
+          "word": "jog"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "reminder"
+        },
+        {
+          "type": "verb",
+          "word": "reminding"
+        }
+      ]
+    },
     "v-02222": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "b3ea9c795d80dc27a2cedbd2f3040e0c7734c373d80e7539090c96612dd6fa29",
@@ -25939,6 +26112,60 @@
         }
       ]
     },
+    "v-02936": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "72598a03cfd50ac0e97c52835038528a99a74c008838cd64b04622b91530e842",
+      "antonyms": [
+        {
+          "meaning": "in this place",
+          "word": "here"
+        },
+        {
+          "meaning": "no place",
+          "word": "nowhere"
+        }
+      ],
+      "cefr": "A1",
+      "collocations": [
+        "where is",
+        "where are",
+        "where did",
+        "where to",
+        "where from"
+      ],
+      "common_mistake_correct": "Use \"which\" when selecting among options, not \"where\" which asks about place.",
+      "common_mistake_wrong": "Using \"where\" for \"which\" (choice).",
+      "definition_en": "In or at what place.",
+      "example_bn": "আপনি আমার চাবি কোথায় রাখলেন?",
+      "example_en": "Where did you put my keys?",
+      "memory_hook": "\"Where\" sounds like \"wear\" – think of \"where do you wear it?\" (place).",
+      "part_of_speech": "adverb",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "Where is the time?",
+        "I don't know where to go.",
+        "Where did you buy that?",
+        "Where are you thinking?"
+      ],
+      "quiz_question": "Select the sentence that correctly uses \"where\":",
+      "short_meaning_en": "place",
+      "synonyms": [
+        {
+          "meaning": "place",
+          "word": "location"
+        },
+        {
+          "meaning": "particular place",
+          "word": "spot"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "whereabouts"
+        }
+      ]
+    },
     "v-02946": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "30b9f00e9339e8811c487c180585854934b3732be210d00acbd838b922b0717e",
@@ -28518,6 +28745,68 @@
         }
       ]
     },
+    "v-04003": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "35a03c128b6b026dc4c17e76d5ca81146a67862eb0160d05f92806ff07986092",
+      "antonyms": [
+        {
+          "meaning": "uncover",
+          "word": "expose"
+        },
+        {
+          "meaning": "make visible",
+          "word": "reveal"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "veil of",
+        "wedding veil",
+        "thin veil",
+        "veil over",
+        "veil of secrecy"
+      ],
+      "common_mistake_correct": "\"Veil\" is primarily a noun; the verb form is \"to veil\".",
+      "common_mistake_wrong": "Treating \"veil\" as a verb meaning \"to hide\".",
+      "definition_en": "A piece of cloth that covers the face or head, often used to hide something.",
+      "example_bn": "অনুষ্ঠানের সময় তিনি তার মুখের ওপর ঘোমটা পরেছিলেন।",
+      "example_en": "She wore a veil over her face during the ceremony.",
+      "memory_hook": "\"Veil\" sounds like \"vail\" – think of a knight taking a *vail* (cover) over his face.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "She lifted the veil of the painting.",
+        "The veil was a beautiful dress.",
+        "He wore a veil over his eyes.",
+        "The veil of the mountain was visible."
+      ],
+      "quiz_question": "Which phrase correctly uses \"veil\":",
+      "short_meaning_en": "cover",
+      "synonyms": [
+        {
+          "meaning": "covering",
+          "word": "shroud"
+        },
+        {
+          "meaning": "protective layer",
+          "word": "cover"
+        },
+        {
+          "meaning": "concealing covering",
+          "word": "mask"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "veiled"
+        },
+        {
+          "type": "verb",
+          "word": "unveiling"
+        }
+      ]
+    },
     "v-04009": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "cf4bc5b41ca26cca420580a6f7b861ec38e23e26bcddeacf94d660a68a2c20c7",
@@ -29759,6 +30048,14 @@
       "source_fingerprint": "3e1e2ac5ba6b98e20f94c4575cc8db50004cad3137980353dce1f25b59f6f3c6",
       "status": "valid"
     },
+    "v-00282": {
+      "audited_at": "2026-12-28T09:24:37.179373+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "দুয়ের মধ্যে",
+      "reason": "The meaning correctly corresponds to the preposition 'between'.",
+      "source_fingerprint": "3ea4797d02862fd60e06c01db97f5e9386b045adb6931f8b66cbed7138b21983",
+      "status": "valid"
+    },
     "v-00297": {
       "audited_at": "2026-10-22T07:14:30.163335+00:00",
       "confidence": 0.98,
@@ -30349,6 +30646,14 @@
       "meaning_bn": "বাদ দেওয়া, পরিহার করা",
       "reason": "The meaning accurately reflects the verb 'eliminate'.",
       "source_fingerprint": "2ae25367ee45e95d9dc5ac180ef63f5ec03a673e5d1fc315b9b5e76d7a77550f",
+      "status": "valid"
+    },
+    "v-00894": {
+      "audited_at": "2026-12-28T09:24:37.179430+00:00",
+      "confidence": 0.98,
+      "meaning_bn": "উচ্চারণে জোর দেওয়া, জোর দিতে (উচ্চারণে)",
+      "reason": "The provided meaning conveys the sense of 'emphasize', albeit with a focus on pronunciation, which is acceptable in context.",
+      "source_fingerprint": "8800483b0afeddb67ca1ac05747a7425ef418c3e9e1b78fa2292cfdc744c7373",
       "status": "valid"
     },
     "v-00897": {
@@ -31975,6 +32280,14 @@
       "source_fingerprint": "194106d3e45f6823c1cb2fd2eee183923f3ff7e3b76244d9a565f8227c88b9e5",
       "status": "valid"
     },
+    "v-02214": {
+      "audited_at": "2026-12-28T09:24:37.179327+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "স্মরণ করিয়ে দেওয়া, মনে করিয়ে দিতে",
+      "reason": "The Bangla meaning accurately reflects the verb 'remind'.",
+      "source_fingerprint": "8d5fcfbc49e07ad0239383771a3e5c2d2d0c45ad27df988c23e20a46bd20d1b5",
+      "status": "valid"
+    },
     "v-02222": {
       "audited_at": "2026-10-11T08:20:56.006824+00:00",
       "confidence": 0.99,
@@ -32767,6 +33080,14 @@
       "source_fingerprint": "5583cedfd66deefd845f258d888099ddc88b45980cb08ab439d96de0348fd814",
       "status": "uncertain"
     },
+    "v-02936": {
+      "audited_at": "2026-12-28T09:24:37.179406+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "কোথায়, যেথায়",
+      "reason": "The meaning accurately represents the interrogative adverb 'where'.",
+      "source_fingerprint": "72598a03cfd50ac0e97c52835038528a99a74c008838cd64b04622b91530e842",
+      "status": "valid"
+    },
     "v-02946": {
       "audited_at": "2026-10-12T08:42:06.679223+00:00",
       "confidence": 0.99,
@@ -33101,6 +33422,14 @@
       "meaning_bn": "সরিষা",
       "reason": "The Bangla meaning accurately matches the English headword 'Mustard' as the seed/spice.",
       "source_fingerprint": "7c637f0a03516d2bc948b28b9000245b68caf78f6c893052b6c27931e6a153a1",
+      "status": "valid"
+    },
+    "v-04003": {
+      "audited_at": "2026-12-28T09:24:37.179390+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "ঘোমটা",
+      "reason": "The Bangla term matches the noun 'Veil'.",
+      "source_fingerprint": "35a03c128b6b026dc4c17e76d5ca81146a67862eb0160d05f92806ff07986092",
       "status": "valid"
     },
     "v-04009": {
@@ -33513,6 +33842,12 @@
       "audio_file_id": "CQACAgUAAxUHawK1ENRAHHNQaXzNepOuaUhth60AAk8lAAIZDhlUdOZ09kl4vcs9BA",
       "cached_at": "2026-11-22T09:25:37.767150+00:00",
       "photo_file_id": "AgACAgUAAxUHawK1Ef30zpHMaNheu34s6rW8ifoAAhIYaxsZDhlU20AQy1gK2GwBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-00282": {
+      "audio_file_id": "CQACAgUAAxUHazIq2nUOPdZfnnD0PkfuwjQ50YEAAvUnAAIyqpFVGlhHMCCRdtg9BA",
+      "cached_at": "2026-12-28T09:24:43.616714+00:00",
+      "photo_file_id": "AgACAgUAAxUHazIq25EmZmgf_4EEnmfOnqPRDLUAAi0XaxsyqpFVDJNbqucHDWoBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-00283": {
@@ -33999,6 +34334,12 @@
       "audio_file_id": "CQACAgUAAxUHaxf9gFEswZT46p3WJ0Px00A_s34AAlEpAAKfOcFUARmM_PQAAdqDPQQ",
       "cached_at": "2026-12-08T12:52:16.832059+00:00",
       "photo_file_id": "AgACAgUAAxUHaxf9gCLc9uZKovdOXajqfUAQYYwAAt4UaxufOcFUO1LsL7G5Am4BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-00894": {
+      "audio_file_id": "CQACAgUAAxUHazIq4G_Stztj2WtM1SJgN9U-Rq8AAvgnAAIyqpFVMTpDJzrJLhI9BA",
+      "cached_at": "2026-12-28T09:24:49.597956+00:00",
+      "photo_file_id": "AgACAgUAAxUHazIq4WpMrYMH_mBpJDWcHBSDqbkAAjAXaxsyqpFVgcizr4_eYUMBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-00897": {
@@ -35287,6 +35628,12 @@
       "photo_file_id": "AgACAgUAAxUHaub8fPNzQcS46vIzD1Wiu4FeP0IAAuQSaxud3zlXHP42PUu0cE0BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02214": {
+      "audio_file_id": "CQACAgUAAxUHazIq2H_nzBqw92Y4KqegeGiRTXMAAvQnAAIyqpFVe2udn5Il01o9BA",
+      "cached_at": "2026-12-28T09:24:41.317286+00:00",
+      "photo_file_id": "AgACAgUAAxUHazIq2Jo7O6ggsAgxK0dZ5jEYMO4AAiwXaxsyqpFVLsi9eaBxEGoBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02222": {
       "audio_file_id": "CQACAgUAAxUHastG7zDUYvL9VC8qq2IqUvIfnEUAAhIkAALl0VlW74h_HS-beFY9BA",
       "cached_at": "2026-10-11T08:21:04.063625+00:00",
@@ -35910,6 +36257,12 @@
       "photo_file_id": "AgACAgUAAxUHaroioZP_OeW9-KnunYKiF00dYC8AAsYSaxtT7NFVMhiw9hpd25wBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02936": {
+      "audio_file_id": "CQACAgUAAxUHazIq3qBJNPkzCFTuP0nhXe4kIywAAvcnAAIyqpFVrpRvMNs7bG89BA",
+      "cached_at": "2026-12-28T09:24:47.701568+00:00",
+      "photo_file_id": "AgACAgUAAxUHazIq330ge43BxP03a1OW5oJCPhIAAi8XaxsyqpFVNUfgMa-03akBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02946": {
       "audio_file_id": "CQACAgUAAxUHasydZ-qArNOLdbAZsuJJOQtYCEAAAmAjAAI8CWFWScedVPCo7uI9BA",
       "cached_at": "2026-10-12T08:42:16.259617+00:00",
@@ -36190,6 +36543,12 @@
       "audio_file_id": "CQACAgUAAxUHayo1Zfc0sExxf7ucj952Z2qeOMkAAuAlAALfClBV4z3yiH5c0Ss9BA",
       "cached_at": "2026-12-22T08:31:34.292333+00:00",
       "photo_file_id": "AgACAgUAAxUHayo1ZaPgxnoOCVtwTtcHgqrYyfwAAsQbaxvfClBVwHsLWpKMhegBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-04003": {
+      "audio_file_id": "CQACAgUAAxUHazIq3EvJYJsFwcYHQlfULre_CXsAAvYnAAIyqpFVrSSmcrwoOqc9BA",
+      "cached_at": "2026-12-28T09:24:45.732229+00:00",
+      "photo_file_id": "AgACAgUAAxUHazIq3eV5BO5gWUcIWbcRnSH0wFIAAi4XaxsyqpFVWVqj2Lo7kOkBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-04009": {
@@ -36574,6 +36933,12 @@
       "last_cycle": 1,
       "last_message_id": 367,
       "published_at": "2026-11-22T09:25:37.767178+00:00"
+    },
+    "v-00282": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 539,
+      "published_at": "2026-12-28T09:24:43.616745+00:00"
     },
     "v-00283": {
       "count": 1,
@@ -37064,6 +37429,12 @@
       "last_cycle": 1,
       "last_message_id": 442,
       "published_at": "2026-12-08T12:52:16.832084+00:00"
+    },
+    "v-00894": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 542,
+      "published_at": "2026-12-28T09:24:49.597983+00:00"
     },
     "v-00897": {
       "count": 1,
@@ -38364,6 +38735,12 @@
       "last_message_id": 259,
       "published_at": "2026-11-01T08:46:53.387107+00:00"
     },
+    "v-02214": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 538,
+      "published_at": "2026-12-28T09:24:41.317316+00:00"
+    },
     "v-02222": {
       "count": 1,
       "last_cycle": 1,
@@ -38991,6 +39368,12 @@
       "last_message_id": 97,
       "published_at": "2026-09-28T08:17:37.896824+00:00"
     },
+    "v-02936": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 541,
+      "published_at": "2026-12-28T09:24:47.701598+00:00"
+    },
     "v-02946": {
       "count": 1,
       "last_cycle": 1,
@@ -39276,6 +39659,12 @@
       "last_message_id": 508,
       "published_at": "2026-12-22T08:31:34.292363+00:00"
     },
+    "v-04003": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 540,
+      "published_at": "2026-12-28T09:24:45.732255+00:00"
+    },
     "v-04009": {
       "count": 1,
       "last_cycle": 1,
@@ -39399,11 +39788,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-02214",
-    "v-00282",
-    "v-04003",
-    "v-02936",
-    "v-00894",
     "v-00316",
     "v-00549",
     "v-02619",
@@ -42394,41 +42778,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261127T103419Z-be780d13": {
-      "completed_at": "2026-11-27T10:34:32.954305+00:00",
-      "created_at": "2026-11-27T10:34:19.066774+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-00643"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01463"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01840"
-        },
-        {
-          "cycle": 1,
-          "id": "v-03951"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00042"
-        }
-      ],
-      "published_ids": [
-        "v-00643",
-        "v-01463",
-        "v-01840",
-        "v-03951",
-        "v-00042"
-      ],
-      "status": "completed"
-    },
     "20261128T095042Z-95455bb8": {
       "completed_at": "2026-11-28T09:51:18.452166+00:00",
       "created_at": "2026-11-28T09:50:42.181261+00:00",
@@ -43443,46 +43792,44 @@
         "v-00970"
       ],
       "status": "completed"
-    }
-  },
-  "runs": [
-    {
-      "completed_at": "2026-09-25T16:45:20.755568+00:00",
-      "created_at": "2026-09-25T16:45:06.162114+00:00",
+    },
+    "20261228T092436Z-4f70fa48": {
+      "completed_at": "2026-12-28T09:24:49.639831+00:00",
+      "created_at": "2026-12-28T09:24:36.768064+00:00",
       "failed_ids": [],
       "items": [
         {
           "cycle": 1,
-          "id": "v-04190"
+          "id": "v-02214"
         },
         {
           "cycle": 1,
-          "id": "v-00079"
+          "id": "v-00282"
         },
         {
           "cycle": 1,
-          "id": "v-00218"
+          "id": "v-04003"
         },
         {
           "cycle": 1,
-          "id": "v-00666"
+          "id": "v-02936"
         },
         {
           "cycle": 1,
-          "id": "v-03304"
+          "id": "v-00894"
         }
       ],
       "published_ids": [
-        "v-04190",
-        "v-00079",
-        "v-00218",
-        "v-00666",
-        "v-03304"
+        "v-02214",
+        "v-00282",
+        "v-04003",
+        "v-02936",
+        "v-00894"
       ],
-      "run_id": "20260925T164506Z-d8a20297",
-      "status": "completed",
-      "unknown_ids": []
-    },
+      "status": "completed"
+    }
+  },
+  "runs": [
     {
       "completed_at": "2026-09-26T07:07:21.947273+00:00",
       "created_at": "2026-09-26T07:07:08.316681+00:00",
@@ -47143,6 +47490,43 @@
         "v-00970"
       ],
       "run_id": "20261227T081629Z-f69d046d",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-28T09:24:49.639831+00:00",
+      "created_at": "2026-12-28T09:24:36.768064+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-02214"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00282"
+        },
+        {
+          "cycle": 1,
+          "id": "v-04003"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02936"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00894"
+        }
+      ],
+      "published_ids": [
+        "v-02214",
+        "v-00282",
+        "v-04003",
+        "v-02936",
+        "v-00894"
+      ],
+      "run_id": "20261228T092436Z-4f70fa48",
       "status": "completed",
       "unknown_ids": []
     }
