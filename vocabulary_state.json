@@ -2693,6 +2693,72 @@
         }
       ]
     },
+    "v-00316": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "0d069197dc8680c111c43fe1c9037df4584b5b151fb13ce9219aecbb8ccda913",
+      "antonyms": [
+        {
+          "meaning": "learned",
+          "word": "acquired"
+        },
+        {
+          "meaning": "gained through experience",
+          "word": "learned"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "born into",
+        "born with",
+        "born again",
+        "born yesterday",
+        "born leader"
+      ],
+      "common_mistake_correct": "Use \"birth\" for the noun form.",
+      "common_mistake_wrong": "Using \"born\" as a noun (e.g., \"the born of a child\").",
+      "definition_en": "Existing from birth; innate.",
+      "example_bn": "তিনি জন্মগত নেতা, আত্মবিশ্বাসী ও দৃঢ়সংকল্পবদ্ধ।",
+      "example_en": "She is a born leader, confident and decisive.",
+      "memory_hook": "Think of a baby \"born\" – it arrives already having its traits.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "a) learned",
+        "b) innate",
+        "c) temporary",
+        "d) optional"
+      ],
+      "quiz_question": "What does \"born\" mean in the sense of \"জন্মগত\"?",
+      "short_meaning_en": "innate",
+      "synonyms": [
+        {
+          "meaning": "existing naturally",
+          "word": "innate"
+        },
+        {
+          "meaning": "inherent",
+          "word": "natural"
+        },
+        {
+          "meaning": "built‑in",
+          "word": "inherent"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "birth"
+        },
+        {
+          "type": "noun",
+          "word": "newborn"
+        },
+        {
+          "type": "noun",
+          "word": "bornness"
+        }
+      ]
+    },
     "v-00317": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "1daf84980eb04c785a9c77c6a2ccb0ff194d5367bcda00eea718d7ded044a55f",
@@ -4377,6 +4443,68 @@
         {
           "type": "verb",
           "word": "concentrating"
+        }
+      ]
+    },
+    "v-00549": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "e464d863dedb84714116a1ca43f0ebf7478d9e8c3c118c25f78131732c48d553",
+      "antonyms": [
+        {
+          "meaning": "a reality",
+          "word": "fact"
+        },
+        {
+          "meaning": "the actual state",
+          "word": "reality"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "basic concept",
+        "abstract concept",
+        "central concept",
+        "concept of",
+        "concept map"
+      ],
+      "common_mistake_correct": "Use \"concept\" for the idea itself; \"conception\" for the process of forming it.",
+      "common_mistake_wrong": "Confusing \"concept\" with \"conception\" (the act of forming an idea).",
+      "definition_en": "An abstract idea or mental representation.",
+      "example_bn": "স্বাধীনতার ধারণা সংস্কৃতির ওপর নির্ভর করে ভিন্ন হয়।",
+      "example_en": "The concept of freedom varies across cultures.",
+      "memory_hook": "A \"concept\" is the mental \"con\" (container) of an idea.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "a) object",
+        "b) idea",
+        "c) event",
+        "d) feeling"
+      ],
+      "quiz_question": "Which word best matches the meaning of \"concept\" (ধারণা)?",
+      "short_meaning_en": "idea",
+      "synonyms": [
+        {
+          "meaning": "a thought",
+          "word": "idea"
+        },
+        {
+          "meaning": "a conception",
+          "word": "notion"
+        },
+        {
+          "meaning": "understanding",
+          "word": "perception"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "conceptual"
+        },
+        {
+          "type": "verb",
+          "word": "conceptualize"
         }
       ]
     },
@@ -21353,6 +21481,59 @@
         }
       ]
     },
+    "v-02356": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "d13a90546d8823c185ea6c6429f511d503ec37167edcf479d63ebcc65580db11",
+      "antonyms": [],
+      "cefr": "B2",
+      "collocations": [
+        "senior senator",
+        "elected senator",
+        "senator‑elect",
+        "senator's office",
+        "US senator"
+      ],
+      "common_mistake_correct": "\"Senator\" is only a noun; use \"senate\" for the body.",
+      "common_mistake_wrong": "Confusing \"senator\" with \"senator\" as a verb (there is none).",
+      "definition_en": "A member of a senate, a legislative body.",
+      "example_bn": "সেনেটর একটি নতুন শিক্ষা বিল প্রস্তাব করেছেন।",
+      "example_en": "The senator introduced a new education bill.",
+      "memory_hook": "A senator sits in the \"senate\" – remember the extra \"a\" in both words.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "a) a teacher",
+        "b) a legislator",
+        "c) a doctor",
+        "d) a chef"
+      ],
+      "quiz_question": "What is a \"senator\"?",
+      "short_meaning_en": "legislator",
+      "synonyms": [
+        {
+          "meaning": "someone who makes laws",
+          "word": "lawmaker"
+        },
+        {
+          "meaning": "member of a legislative body",
+          "word": "legislator"
+        },
+        {
+          "meaning": "member of parliament",
+          "word": "parliamentarian"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "senatorial"
+        },
+        {
+          "type": "noun",
+          "word": "senate"
+        }
+      ]
+    },
     "v-02370": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "6c0f8fed8314a563e8bb153625df9c270e5c84dddae343105c7aad46d70549bc",
@@ -23172,6 +23353,68 @@
         {
           "type": "noun",
           "word": "surety"
+        }
+      ]
+    },
+    "v-02619": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "18814bb8da11c22e95b4e6a246fbddeeb108b8842ed9094d58c7c170f02888d5",
+      "antonyms": [
+        {
+          "meaning": "the end of life",
+          "word": "death"
+        },
+        {
+          "meaning": "complete disappearance",
+          "word": "extinction"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "survival skills",
+        "survival rate",
+        "survival kit",
+        "survival mode",
+        "survival instinct"
+      ],
+      "common_mistake_correct": "Use the verb \"survive\" for actions; \"survival\" is a noun.",
+      "common_mistake_wrong": "Using \"survival\" as a verb (e.g., \"I survival\" ).",
+      "definition_en": "The act of staying alive or continuing to exist.",
+      "example_bn": "প্রজাতির বেঁচে থাকা বাসস্থান রক্ষার ওপর নির্ভরশীল।",
+      "example_en": "The survival of the species depends on habitat protection.",
+      "memory_hook": "Think of a \"survivor\" – they need \"survival\" to stay alive.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "a) a tool",
+        "b) staying alive",
+        "c) a celebration",
+        "d) a language"
+      ],
+      "quiz_question": "What does \"survival\" refer to?",
+      "short_meaning_en": "living",
+      "synonyms": [
+        {
+          "meaning": "state of being alive",
+          "word": "existence"
+        },
+        {
+          "meaning": "lasting over time",
+          "word": "endurance"
+        },
+        {
+          "meaning": "continuing existence",
+          "word": "persistence"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "survive"
+        },
+        {
+          "type": "adjective",
+          "word": "survivable"
         }
       ]
     },
@@ -28951,6 +29194,55 @@
         }
       ]
     },
+    "v-04171": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "32366de754cf4f230899b637c96abeb6ad1e4c1127105edf9a68b0f7fb850698",
+      "antonyms": [],
+      "cefr": "A2",
+      "collocations": [
+        "razor blade",
+        "razor sharp",
+        "razor edge",
+        "safety razor",
+        "straight razor"
+      ],
+      "common_mistake_correct": "Correct spelling is \"razor\".",
+      "common_mistake_wrong": "Spelling it as \"razer\".",
+      "definition_en": "A tool with a very sharp blade used for shaving.",
+      "example_bn": "তিনি সকালে শেভ করার জন্য নতুন একটি ক্ষুর কিনেছেন।",
+      "example_en": "He bought a new razor for his morning shave.",
+      "memory_hook": "A razor is as sharp as a \"ray\" of light cutting paper.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "a) spoon",
+        "b) knife",
+        "c) shaving tool",
+        "d) pen"
+      ],
+      "quiz_question": "Which item is described by \"razor\" (ক্ষুর)?",
+      "short_meaning_en": "blade",
+      "synonyms": [
+        {
+          "meaning": "sharp edge",
+          "word": "blade"
+        },
+        {
+          "meaning": "device for shaving",
+          "word": "shaver"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "razors"
+        },
+        {
+          "type": "verb",
+          "word": "razoring"
+        }
+      ]
+    },
     "v-04174": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "65a8546dffe0da60ab9b13d5253b761c11fbad7725dfc2a81a301258e0723dbf",
@@ -30080,6 +30372,14 @@
       "source_fingerprint": "58291eb452dd97f7a9d787d45e13a29a9593554d048774f7f603bcbd69529d65",
       "status": "valid"
     },
+    "v-00316": {
+      "audited_at": "2026-12-29T09:09:32.781044+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "জন্মগত",
+      "reason": "The Bangla meaning correctly matches the English word 'born' as an adjective meaning জন্মগত.",
+      "source_fingerprint": "0d069197dc8680c111c43fe1c9037df4584b5b151fb13ce9219aecbb8ccda913",
+      "status": "valid"
+    },
     "v-00317": {
       "audited_at": "2026-12-24T08:21:29.001114+00:00",
       "confidence": 0.99,
@@ -30302,6 +30602,14 @@
       "meaning_bn": "একাগ্রতা",
       "reason": "The Bangla meaning accurately matches the English word 'concentration' as a noun meaning focus or attention.",
       "source_fingerprint": "55d15c78ab45fd27c0e0fb4c5cee8039c1346c2b60e999a8cca75d42c0b14f8b",
+      "status": "valid"
+    },
+    "v-00549": {
+      "audited_at": "2026-12-29T09:09:32.781111+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "ধারণা, কল্পিত বিষয়",
+      "reason": "The provided Bangla meaning accurately reflects the senses of 'concept'.",
+      "source_fingerprint": "e464d863dedb84714116a1ca43f0ebf7478d9e8c3c118c25f78131732c48d553",
       "status": "valid"
     },
     "v-00555": {
@@ -32480,6 +32788,14 @@
       "source_fingerprint": "b5f7c4dca623c83ecac8e6ad1c90cba118a63e5f38d1297ffd23345a99add0a8",
       "status": "corrected"
     },
+    "v-02356": {
+      "audited_at": "2026-12-29T09:09:33.021589+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "সিনেটর",
+      "reason": "The Bangla meaning accurately matches the English word 'senator'.",
+      "source_fingerprint": "d13a90546d8823c185ea6c6429f511d503ec37167edcf479d63ebcc65580db11",
+      "status": "valid"
+    },
     "v-02370": {
       "audited_at": "2026-09-27T00:35:50.172577+00:00",
       "confidence": 0.97,
@@ -32719,6 +33035,14 @@
       "reason": "The Bangla meaning accurately captures the sense of the English adjective 'sure'.",
       "source_fingerprint": "83a3fd2adae75b6d1f69862ed38d51eb587fa33197a1f38832a93a95206d62f4",
       "status": "valid"
+    },
+    "v-02619": {
+      "audited_at": "2026-12-29T09:09:33.021505+00:00",
+      "confidence": 0.96,
+      "meaning_bn": "বেঁচে থাকা, টিকে থাকা",
+      "reason": "The provided Bangla meaning 'ভালো করে দেখা' translates to 'to look carefully' which does not match the English word 'survival'. The correct Bangla meanings for 'survival' are 'বেঁচে থাকা' or 'টিকে থাকা'.",
+      "source_fingerprint": "3e65397d2fbc95c332396a49232f37d34d7e5e88fae3d5a5f93f2baa020872bc",
+      "status": "corrected"
     },
     "v-02620": {
       "audited_at": "2026-09-27T07:39:03.577461+00:00",
@@ -33456,6 +33780,14 @@
       "source_fingerprint": "c5cc3176500b27d19d39fbd5ecbbcb9885164041859c40c33b60c0636411b2a3",
       "status": "valid"
     },
+    "v-04171": {
+      "audited_at": "2026-12-29T09:09:33.021566+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "ক্ষুর",
+      "reason": "The Bangla meaning correctly translates the noun 'Razor'.",
+      "source_fingerprint": "32366de754cf4f230899b637c96abeb6ad1e4c1127105edf9a68b0f7fb850698",
+      "status": "valid"
+    },
     "v-04174": {
       "audited_at": "2026-10-15T07:01:25.823918+00:00",
       "confidence": 0.97,
@@ -33874,6 +34206,12 @@
       "photo_file_id": "AgACAgUAAxUHauxFvxkUQgAB658Fzjb-gHM3j2UEAAKRE2sb4IVgVy0ny3JI3ka-AQADAgADcwADPQQ",
       "version": "1.2.5"
     },
+    "v-00316": {
+      "audio_file_id": "CQACAgUAAxUHazN40H5UQhFBHyo34z8fQxf3O2QAAkYlAAIyqplVd2-G8jYBaIs9BA",
+      "cached_at": "2026-12-29T09:09:37.129021+00:00",
+      "photo_file_id": "AgACAgUAAxUHazN40NkRq-1QoDoUD69wa1uEZN0AAkYYaxsyqplVB6_lVihO-X8BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-00317": {
       "audio_file_id": "CQACAgUAAxUHayzWGOYHQJ2O3X1SKAr3_blfQfgAAlYvAAI8QWhVe1XOfqlDw589BA",
       "cached_at": "2026-12-24T08:21:44.807624+00:00",
@@ -34046,6 +34384,12 @@
       "audio_file_id": "CQACAgUAAxUHasIE-BuPC8J7ssSzfXBGFodksegAAgcgAAJCJRBWBjSmtPiUNk49BA",
       "cached_at": "2026-10-04T07:49:12.793880+00:00",
       "photo_file_id": "AgACAgUAAxUHasIE-KqxNQ7W0i82IxlsG0IAASVkAAIKGGsbQiUQVivX6RCbYClNAQADAgADcwADPQQ",
+      "version": "1.2.5"
+    },
+    "v-00549": {
+      "audio_file_id": "CQACAgUAAxUHazN408GdNSJJwksUUTVZUJnvlU0AAkclAAIyqplVYLmTWKi3tSY9BA",
+      "cached_at": "2026-12-29T09:09:39.818108+00:00",
+      "photo_file_id": "AgACAgUAAxUHazN407zg4Hbxun9Kl1-Occ_A7_MAAkcYaxsyqplVy19bu_RY1cUBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-00555": {
@@ -35778,6 +36122,12 @@
       "photo_file_id": "AgACAgUAAxUHaxljoVOXwE4XCo3pw5wJHEXIwpsAAmAUaxufOclUm3O2pnj-CjYBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02356": {
+      "audio_file_id": "CQACAgUAAxUHazN42vmnkk6X_6GY6VlCO-B9W0wAAkolAAIyqplVi2zMjAoBB0I9BA",
+      "cached_at": "2026-12-29T09:09:47.223644+00:00",
+      "photo_file_id": "AgACAgUAAxUHazN42ms7zo18xhejJTF7fB7OvH8AAkoYaxsyqplVeSPQAvuYGXQBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02370": {
       "audio_file_id": "CQACAgUAAxUHarhk6xkfr-CmvLQkBOEkbqQrEMQAAm8hAAKcC8lVesu6rnxtd1U9BA",
       "cached_at": "2026-09-27T00:35:55.648403+00:00",
@@ -35956,6 +36306,12 @@
       "audio_file_id": "CQACAgUAAxUHav10HtzZff-8JIZL_NLiVQGgIGkAAugiAAKkzPBXyY9MOEdv2bs9BA",
       "cached_at": "2026-11-18T09:47:11.496033+00:00",
       "photo_file_id": "AgACAgUAAxUHav10HlmEEUm3a8w8OgKQw1Qx2_oAAvUWaxukzPBXpbRP_AABBFN_AQADAgADcwADPQQ",
+      "version": "1.2.5"
+    },
+    "v-02619": {
+      "audio_file_id": "CQACAgUAAxUHazN41eQuYs8KLLFxblB0hweLj-AAAkglAAIyqplVKILFylBg_h09BA",
+      "cached_at": "2026-12-29T09:09:42.521053+00:00",
+      "photo_file_id": "AgACAgUAAxUHazN41u1ZQm4R8UfrfC9SxincDoUAAkgYaxsyqplV8ZU9U8U2SJ0BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-02620": {
@@ -36569,6 +36925,12 @@
       "photo_file_id": "AgACAgUAAxUHazDJataAGTFn2mf4Avko4SbIQC4AAoMUaxvnh4lVMwU3y33XtCYBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-04171": {
+      "audio_file_id": "CQACAgUAAxUHazN42MtooVoW5CPjhhAN5AQ7P2AAAkklAAIyqplV0NiIU0EgvBY9BA",
+      "cached_at": "2026-12-29T09:09:44.936870+00:00",
+      "photo_file_id": "AgACAgUAAxUHazN42Jf1hyjlwwIkcMSwPZbuS1wAAkkYaxsyqplV3SlaTgg3-tgBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-04174": {
       "audio_file_id": "CQACAgUAAxUHatB6S3a8tkA3XftHPqmNaeJA_M0AAvQgAALrMoFW3AwnBGtDgE49BA",
       "cached_at": "2026-10-15T07:01:32.498899+00:00",
@@ -36964,6 +37326,12 @@
       "last_message_id": 279,
       "published_at": "2026-11-05T09:00:48.066656+00:00"
     },
+    "v-00316": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 543,
+      "published_at": "2026-12-29T09:09:37.129050+00:00"
+    },
     "v-00317": {
       "count": 1,
       "last_cycle": 1,
@@ -37138,6 +37506,12 @@
       "last_cycle": 1,
       "last_message_id": 123,
       "published_at": "2026-10-04T07:49:12.793905+00:00"
+    },
+    "v-00549": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 544,
+      "published_at": "2026-12-29T09:09:39.818137+00:00"
     },
     "v-00555": {
       "count": 1,
@@ -38885,6 +39259,12 @@
       "last_message_id": 445,
       "published_at": "2026-12-09T14:20:17.730097+00:00"
     },
+    "v-02356": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 547,
+      "published_at": "2026-12-29T09:09:47.223672+00:00"
+    },
     "v-02370": {
       "count": 1,
       "last_cycle": 1,
@@ -39064,6 +39444,12 @@
       "last_cycle": 1,
       "last_message_id": 346,
       "published_at": "2026-11-18T09:47:11.496057+00:00"
+    },
+    "v-02619": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 545,
+      "published_at": "2026-12-29T09:09:42.521080+00:00"
     },
     "v-02620": {
       "count": 1,
@@ -39683,6 +40069,12 @@
       "last_message_id": 536,
       "published_at": "2026-12-27T08:16:42.667576+00:00"
     },
+    "v-04171": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 546,
+      "published_at": "2026-12-29T09:09:44.936896+00:00"
+    },
     "v-04174": {
       "count": 1,
       "last_cycle": 1,
@@ -39788,11 +40180,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-00316",
-    "v-00549",
-    "v-02619",
-    "v-04171",
-    "v-02356",
     "v-02119",
     "v-00553",
     "v-01773",
@@ -42778,41 +43165,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261128T095042Z-95455bb8": {
-      "completed_at": "2026-11-28T09:51:18.452166+00:00",
-      "created_at": "2026-11-28T09:50:42.181261+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-03413"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02647"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02008"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00398"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01364"
-        }
-      ],
-      "published_ids": [
-        "v-03413",
-        "v-02647",
-        "v-02008",
-        "v-00398",
-        "v-01364"
-      ],
-      "status": "completed"
-    },
     "20261129T095400Z-73e3fd22": {
       "completed_at": "2026-11-29T09:54:34.469745+00:00",
       "created_at": "2026-11-29T09:54:00.804783+00:00",
@@ -43827,46 +44179,44 @@
         "v-00894"
       ],
       "status": "completed"
-    }
-  },
-  "runs": [
-    {
-      "completed_at": "2026-09-26T07:07:21.947273+00:00",
-      "created_at": "2026-09-26T07:07:08.316681+00:00",
+    },
+    "20261229T090932Z-52beaef5": {
+      "completed_at": "2026-12-29T09:09:47.281547+00:00",
+      "created_at": "2026-12-29T09:09:32.342797+00:00",
       "failed_ids": [],
       "items": [
         {
           "cycle": 1,
-          "id": "v-01828"
+          "id": "v-00316"
         },
         {
           "cycle": 1,
-          "id": "v-03526"
+          "id": "v-00549"
         },
         {
           "cycle": 1,
-          "id": "v-02641"
+          "id": "v-02619"
         },
         {
           "cycle": 1,
-          "id": "v-02776"
+          "id": "v-04171"
         },
         {
           "cycle": 1,
-          "id": "v-00283"
+          "id": "v-02356"
         }
       ],
       "published_ids": [
-        "v-01828",
-        "v-03526",
-        "v-02641",
-        "v-02776",
-        "v-00283"
+        "v-00316",
+        "v-00549",
+        "v-02619",
+        "v-04171",
+        "v-02356"
       ],
-      "run_id": "20260926T070708Z-5875af93",
-      "status": "completed",
-      "unknown_ids": []
-    },
+      "status": "completed"
+    }
+  },
+  "runs": [
     {
       "completed_at": "2026-09-26T12:25:25.700919+00:00",
       "created_at": "2026-09-26T12:25:25.305331+00:00",
@@ -47527,6 +47877,43 @@
         "v-00894"
       ],
       "run_id": "20261228T092436Z-4f70fa48",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-29T09:09:47.281547+00:00",
+      "created_at": "2026-12-29T09:09:32.342797+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-00316"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00549"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02619"
+        },
+        {
+          "cycle": 1,
+          "id": "v-04171"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02356"
+        }
+      ],
+      "published_ids": [
+        "v-00316",
+        "v-00549",
+        "v-02619",
+        "v-04171",
+        "v-02356"
+      ],
+      "run_id": "20261229T090932Z-52beaef5",
       "status": "completed",
       "unknown_ids": []
     }
