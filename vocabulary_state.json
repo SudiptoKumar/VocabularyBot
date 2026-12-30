@@ -4508,6 +4508,72 @@
         }
       ]
     },
+    "v-00553": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "c0f2a7f0876b3ac1212ab25b0c9f699006a9afbf332af8e3a269a91b91430fef",
+      "antonyms": [
+        {
+          "meaning": "start",
+          "word": "begin"
+        },
+        {
+          "meaning": "start",
+          "word": "open"
+        },
+        {
+          "meaning": "commence",
+          "word": "start"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "conclude that",
+        "conclude with",
+        "conclude a meeting",
+        "conclude negotiations",
+        "conclude a contract"
+      ],
+      "common_mistake_correct": "conclude",
+      "common_mistake_wrong": "conclue",
+      "definition_en": "To bring something to an end by forming a judgment or decision.",
+      "example_bn": "কমিটি সন্ধ্যা ৫টায় সভা শেষ করবে।",
+      "example_en": "The committee will conclude the meeting at 5 p.m.",
+      "memory_hook": "When you \"conclude\", you close the \"con\"versation.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "to start",
+        "to decide",
+        "to finish",
+        "to ignore"
+      ],
+      "quiz_question": "What does \"conclude\" mean?",
+      "short_meaning_en": "finish",
+      "synonyms": [
+        {
+          "meaning": "reach a conclusion",
+          "word": "deduce"
+        },
+        {
+          "meaning": "draw a conclusion",
+          "word": "infer"
+        },
+        {
+          "meaning": "bring to an end",
+          "word": "finish"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "conclusion"
+        },
+        {
+          "type": "adjective",
+          "word": "concluding"
+        }
+      ]
+    },
     "v-00555": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "50ac794e1791cfd92adbf5b4ec8db2493a2a47bac3a49ab487d0b2170e822800",
@@ -16311,6 +16377,64 @@
       "synonyms": [],
       "word_family": []
     },
+    "v-01773": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "e7c1dd868b4fb5ec37422bb6b2b836ac23633f61556307de5632435eec053b6a",
+      "antonyms": [
+        {
+          "meaning": "situated toward the south",
+          "word": "southern"
+        },
+        {
+          "meaning": "toward the south",
+          "word": "southerly"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "northern region",
+        "northern lights",
+        "northern hemisphere",
+        "northern border",
+        "northern climate"
+      ],
+      "common_mistake_correct": "northern",
+      "common_mistake_wrong": "northen",
+      "definition_en": "Located in the direction of the north.",
+      "example_bn": "শীতের জন্য তিনি উত্তরের কোনো শহরে চলে গেছেন।",
+      "example_en": "She moved to a northern town for the winter.",
+      "memory_hook": "Add \"-ern\" to \"north\" to get \"northern\".",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "southern",
+        "eastern",
+        "northern",
+        "western"
+      ],
+      "quiz_question": "Which phrase describes something in the direction of the north?",
+      "short_meaning_en": "north",
+      "synonyms": [
+        {
+          "meaning": "situated toward the north",
+          "word": "northerly"
+        },
+        {
+          "meaning": "in the northern area",
+          "word": "up north"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "north"
+        },
+        {
+          "type": "adverb",
+          "word": "northward"
+        }
+      ]
+    },
     "v-01774": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "adb21a52b9c6c54b4dd4cde28671bba65b7c714c7beb108c4d8bc95ad433fe23",
@@ -19119,6 +19243,64 @@
         {
           "type": "adjective",
           "word": "purchasable"
+        }
+      ]
+    },
+    "v-02119": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "39424bd4b6021cd04d97c976d0090091225a89bb72e25c916c5fcc6b1c2b090f",
+      "antonyms": [
+        {
+          "meaning": "lower quality",
+          "word": "inferiority"
+        },
+        {
+          "meaning": "average quality",
+          "word": "mediocrity"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "high quality",
+        "quality control",
+        "quality of life",
+        "quality standards",
+        "quality assurance"
+      ],
+      "common_mistake_correct": "quality",
+      "common_mistake_wrong": "quailty",
+      "definition_en": "The degree of excellence or standard of something.",
+      "example_bn": "ফ্যাব্রিকের গুণ সবাইকে মুগ্ধ করেছে।",
+      "example_en": "The quality of the fabric impressed everyone.",
+      "memory_hook": "Think of \"qualify\" – you need good quality to qualify.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "price",
+        "grade",
+        "size",
+        "color"
+      ],
+      "quiz_question": "Which word means the same as \"quality\"?",
+      "short_meaning_en": "grade",
+      "synonyms": [
+        {
+          "meaning": "level of excellence",
+          "word": "grade"
+        },
+        {
+          "meaning": "standard of quality",
+          "word": "caliber"
+        },
+        {
+          "meaning": "characteristic",
+          "word": "attribute"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "qualify"
         }
       ]
     },
@@ -24052,6 +24234,64 @@
         }
       ]
     },
+    "v-02692": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "a1d42eac47104cf857c5bd477c07be31105706970937260f2fdc9473eb228133",
+      "antonyms": [
+        {
+          "meaning": "belonging to him",
+          "word": "his"
+        },
+        {
+          "meaning": "belonging to her",
+          "word": "her"
+        },
+        {
+          "meaning": "belonging to it",
+          "word": "its"
+        }
+      ],
+      "cefr": "A1",
+      "collocations": [
+        "their house",
+        "their opinion",
+        "their children",
+        "their work",
+        "their team"
+      ],
+      "common_mistake_correct": "their",
+      "common_mistake_wrong": "there",
+      "definition_en": "Possessive pronoun referring to things belonging to them.",
+      "example_bn": "তাদের বাড়ি পার্কের কাছে।",
+      "example_en": "Their house is near the park.",
+      "memory_hook": "\"Their\" contains \"heir\" – heirs own things.",
+      "part_of_speech": "pronoun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "there",
+        "their",
+        "they're",
+        "here"
+      ],
+      "quiz_question": "Which word correctly shows possession for a group of people?",
+      "short_meaning_en": "belonging to them",
+      "synonyms": [
+        {
+          "meaning": "belonging to them",
+          "word": "theirs"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "pronoun",
+          "word": "they"
+        },
+        {
+          "type": "pronoun",
+          "word": "them"
+        }
+      ]
+    },
     "v-02696": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "26506e2291b4501430c021f0f12c3440b25d00a43d0bb7a9b2efa400ec49472c",
@@ -28504,6 +28744,51 @@
         }
       ]
     },
+    "v-03877": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "2a0ddb4ce09b01bf9d3f66a8862deebb9795f8542da7ef56d44cf552f80526a3",
+      "antonyms": [],
+      "cefr": "B1",
+      "collocations": [
+        "play table tennis",
+        "table tennis racket",
+        "table tennis tournament",
+        "table tennis match",
+        "table tennis table"
+      ],
+      "common_mistake_correct": "table tennis (correct)",
+      "common_mistake_wrong": "table tennis",
+      "definition_en": "A sport where two players hit a lightweight ball back and forth on a small table using paddles.",
+      "example_bn": "আমরা গতকাল স্কুলের পরে টেবিল টেনিস খেলেছি।",
+      "example_en": "We played table tennis after school yesterday.",
+      "memory_hook": "Imagine a tiny tennis game on a table – that’s table tennis.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "basketball",
+        "ping-pong",
+        "volleyball",
+        "badminton"
+      ],
+      "quiz_question": "What is another common name for \"table tennis\"?",
+      "short_meaning_en": "ping-pong",
+      "synonyms": [
+        {
+          "meaning": "another name for table tennis",
+          "word": "ping-pong"
+        },
+        {
+          "meaning": "tennis played on a table",
+          "word": "indoor tennis"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "table tennis player"
+        }
+      ]
+    },
     "v-03881": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "6e8465c62fa1f7407a62d7098d35448f44737fdba58c82605bb8fbb52a6dba67",
@@ -30612,6 +30897,14 @@
       "source_fingerprint": "e464d863dedb84714116a1ca43f0ebf7478d9e8c3c118c25f78131732c48d553",
       "status": "valid"
     },
+    "v-00553": {
+      "audited_at": "2026-12-30T09:00:50.213708+00:00",
+      "confidence": 0.98,
+      "meaning_bn": "উপসংহার করা",
+      "reason": "The meaning matches the verb 'conclude' as 'উপসংহার করা'.",
+      "source_fingerprint": "c0f2a7f0876b3ac1212ab25b0c9f699006a9afbf332af8e3a269a91b91430fef",
+      "status": "valid"
+    },
     "v-00555": {
       "audited_at": "2026-11-04T08:41:37.763229+00:00",
       "confidence": 0.99,
@@ -32108,6 +32401,14 @@
       "source_fingerprint": "f060fce0327f56bdbc591201bd3c51472b7c85caa216eba407cbbff31c72ee39",
       "status": "valid"
     },
+    "v-01773": {
+      "audited_at": "2026-12-30T09:00:50.213729+00:00",
+      "confidence": 0.97,
+      "meaning_bn": "উত্তর-দিকস্থ",
+      "reason": "The meaning correctly corresponds to the adjective 'northern'.",
+      "source_fingerprint": "e7c1dd868b4fb5ec37422bb6b2b836ac23633f61556307de5632435eec053b6a",
+      "status": "valid"
+    },
     "v-01774": {
       "audited_at": "2026-10-24T06:54:25.619070+00:00",
       "confidence": 1.0,
@@ -32466,6 +32767,14 @@
       "meaning_bn": "ক্রয়",
       "reason": "The source meaning mixes unrelated senses such as 'শাস্তি, সাজা, দণ্ড' which do not belong to the verb/noun 'purchase'. The appropriate Bangla translation for 'purchase' is 'ক্রয়'.",
       "source_fingerprint": "ffc4f0f3aa9005e579365db9d068574e65a62ba9ece5780ebd1244b2e055a042",
+      "status": "corrected"
+    },
+    "v-02119": {
+      "audited_at": "2026-12-30T09:00:50.213651+00:00",
+      "confidence": 0.95,
+      "meaning_bn": "গুণ • মান",
+      "reason": "The supplied meaning 'যোগ্য বা উপযুক্ত করা' describes a verb 'to qualify', not the noun 'quality'. The correct Bengali meanings for the noun are 'গুণ' and 'মান'.",
+      "source_fingerprint": "9c0cfb18fb8ba34ebfed93e32a3d7a3da13d3129534a92764ba7c204d711b6de",
       "status": "corrected"
     },
     "v-02121": {
@@ -33124,6 +33433,14 @@
       "source_fingerprint": "a5e0ee9a74af82c1bb21fbf6f393bb602b92fda3972a0072e7bde55817cbce06",
       "status": "corrected"
     },
+    "v-02692": {
+      "audited_at": "2026-12-30T09:00:50.447402+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "তাদের",
+      "reason": "The meaning accurately reflects the possessive pronoun 'their'.",
+      "source_fingerprint": "a1d42eac47104cf857c5bd477c07be31105706970937260f2fdc9473eb228133",
+      "status": "valid"
+    },
     "v-02696": {
       "audited_at": "2026-10-22T07:14:30.163278+00:00",
       "confidence": 0.99,
@@ -33675,6 +33992,14 @@
       "reason": "The meaning matches the noun 'Swimming'.",
       "source_fingerprint": "e1ee7c831a6d2cb723317e9f62dcdde13c508e85a803860a5afd1dc0e96cf0c4",
       "status": "valid"
+    },
+    "v-03877": {
+      "audited_at": "2026-12-30T09:00:50.447345+00:00",
+      "confidence": 0.95,
+      "meaning_bn": "টেবিল টেনিস",
+      "reason": "The provided Bangla entry is merely a transliteration and does not explain the meaning. The appropriate Bengali term for the sport is 'টেবিল টেনিস'.",
+      "source_fingerprint": "c8c0f68983aff75befd6ccc7ad3e3959958e2ca5fdf843807142d60e6e4189fd",
+      "status": "corrected"
     },
     "v-03881": {
       "audited_at": "2026-12-12T16:34:10.644476+00:00",
@@ -34390,6 +34715,12 @@
       "audio_file_id": "CQACAgUAAxUHazN408GdNSJJwksUUTVZUJnvlU0AAkclAAIyqplVYLmTWKi3tSY9BA",
       "cached_at": "2026-12-29T09:09:39.818108+00:00",
       "photo_file_id": "AgACAgUAAxUHazN407zg4Hbxun9Kl1-Occ_A7_MAAkcYaxsyqplVy19bu_RY1cUBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-00553": {
+      "audio_file_id": "CQACAgUAAxUHazTISBwGmxLIApL-lfdYQ8XK0QUAAoMoAAKhfqhV1PrBgihtpvU9BA",
+      "cached_at": "2026-12-30T09:00:57.882735+00:00",
+      "photo_file_id": "AgACAgUAAxUHazTISfLDlrXFBYMuS9xve5VJS_4AAu8TaxuhfqhVJKgEFYU-0LIBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-00555": {
@@ -35588,6 +35919,12 @@
       "version": "1.0.6",
       "voice_file_id": "AwACAgUAAxUHaradlBupFASnWeVyop7z_fCHvLIAAhofAALpIblVeR3lotUcfws9BA"
     },
+    "v-01773": {
+      "audio_file_id": "CQACAgUAAxUHazTISxrF2LbFx4nDrO6N70RwEYAAAoUoAAKhfqhVNt6E2PzOuQo9BA",
+      "cached_at": "2026-12-30T09:01:00.883705+00:00",
+      "photo_file_id": "AgACAgUAAxUHazTITKDjVPPeEOn7czShynhiBmcAAvITaxuhfqhVPqNJi9JIciwBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-01774": {
       "audio_file_id": "CQACAgUAAxUHatxWJPyKQdLRY0h4tpA-VPDlrpUAAjshAAL30eBWqi1X1XmTLUQ9BA",
       "cached_at": "2026-10-24T06:54:29.321397+00:00",
@@ -35880,6 +36217,12 @@
       "audio_file_id": "CQACAgUAAxUHau2WknxhfeVlFFgtXxJiB53jpOoAAv4jAALghWhXvDF7nSBGP889BA",
       "cached_at": "2026-11-06T08:57:55.175131+00:00",
       "photo_file_id": "AgACAgUAAxUHau2Wkp4N7NTNfAlBpTq3lN5HmEMAAskSaxvghWhXEGEYP2ybb10BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-02119": {
+      "audio_file_id": "CQACAgUAAxUHazTIRYWfoIVpMbMcFQZiK7JT5Y4AAoIoAAKhfqhVIc14j9Shy9o9BA",
+      "cached_at": "2026-12-30T09:00:54.671305+00:00",
+      "photo_file_id": "AgACAgUAAxUHazTIRvXKRaUetXGZUni3cUTZck0AAuwTaxuhfqhV-i4kCXOwnpcBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-02121": {
@@ -36380,6 +36723,12 @@
       "photo_file_id": "AgACAgUAAxUHasSzPV55h4vkyG9nvAY63o1WU08AAlYTaxv07iFWzLM0i5k5-dIBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02692": {
+      "audio_file_id": "CQACAgUAAxUHazTIUyfeldCEP1YnX6K9dsmkaK0AAocoAAKhfqhVPd7nP4_QUnw9BA",
+      "cached_at": "2026-12-30T09:01:07.970352+00:00",
+      "photo_file_id": "AgACAgUAAxUHazTIUwNS2y8CD0k0EWp20KANkXgAAvYTaxuhfqhVi12Ydiw0W7MBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02696": {
       "audio_file_id": "CQACAgUAAxUHatm33wGIJ0MocgQPFs21L0DN5gcAAqghAAK63NBWwa4XGgZOvLw9BA",
       "cached_at": "2026-10-22T07:14:39.634418+00:00",
@@ -36845,6 +37194,12 @@
       "audio_file_id": "CQACAgUAAxUHawABFnVrQEo2bRKa9I4hQ9vrE5FJAAKyJAAC4-MBVL6oopDsCqDHPQQ",
       "cached_at": "2026-11-20T09:44:22.362133+00:00",
       "photo_file_id": "AgACAgUAAxUHawABFnUHZqdqVWh2w6VbLznLPAewAAIWF2sb4-MBVDhRkRWhT4zRAQADAgADcwADPQQ",
+      "version": "1.2.5"
+    },
+    "v-03877": {
+      "audio_file_id": "CQACAgUAAxUHazTIT_YUITc2zbW_F6o-XAw9q9IAAoYoAAKhfqhVRItCfEzNcDs9BA",
+      "cached_at": "2026-12-30T09:01:03.761544+00:00",
+      "photo_file_id": "AgACAgUAAxUHazTIT8bijfL2JY9-YWR8336hlawAAvQTaxuhfqhVJshnX4NhxcIBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-03881": {
@@ -37512,6 +37867,12 @@
       "last_cycle": 1,
       "last_message_id": 544,
       "published_at": "2026-12-29T09:09:39.818137+00:00"
+    },
+    "v-00553": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 549,
+      "published_at": "2026-12-30T09:00:57.882767+00:00"
     },
     "v-00555": {
       "count": 1,
@@ -38724,6 +39085,12 @@
       "published_at": "2026-09-25T16:13:08.961108+00:00",
       "quiz_message_id": 46
     },
+    "v-01773": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 550,
+      "published_at": "2026-12-30T09:01:00.883731+00:00"
+    },
     "v-01774": {
       "count": 1,
       "last_cycle": 1,
@@ -39018,6 +39385,12 @@
       "last_cycle": 1,
       "last_message_id": 285,
       "published_at": "2026-11-06T08:57:55.175183+00:00"
+    },
+    "v-02119": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 548,
+      "published_at": "2026-12-30T09:00:54.671338+00:00"
     },
     "v-02121": {
       "count": 1,
@@ -39517,6 +39890,12 @@
       "last_message_id": 133,
       "published_at": "2026-10-06T08:37:17.824011+00:00"
     },
+    "v-02692": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 552,
+      "published_at": "2026-12-30T09:01:07.970379+00:00"
+    },
     "v-02696": {
       "count": 1,
       "last_cycle": 1,
@@ -39991,6 +40370,12 @@
       "last_message_id": 355,
       "published_at": "2026-11-20T09:44:22.362158+00:00"
     },
+    "v-03877": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 551,
+      "published_at": "2026-12-30T09:01:03.761575+00:00"
+    },
     "v-03881": {
       "count": 1,
       "last_cycle": 1,
@@ -40180,11 +40565,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-02119",
-    "v-00553",
-    "v-01773",
-    "v-03877",
-    "v-02692",
     "v-02251",
     "v-01179",
     "v-00207",
@@ -43165,41 +43545,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261129T095400Z-73e3fd22": {
-      "completed_at": "2026-11-29T09:54:34.469745+00:00",
-      "created_at": "2026-11-29T09:54:00.804783+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-02082"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01316"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00721"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00455"
-        },
-        {
-          "cycle": 1,
-          "id": "v-04271"
-        }
-      ],
-      "published_ids": [
-        "v-02082",
-        "v-01316",
-        "v-00721",
-        "v-00455",
-        "v-04271"
-      ],
-      "status": "completed"
-    },
     "20261130T110859Z-700607ec": {
       "completed_at": "2026-11-30T11:09:16.384652+00:00",
       "created_at": "2026-11-30T11:08:59.951602+00:00",
@@ -44214,46 +44559,44 @@
         "v-02356"
       ],
       "status": "completed"
-    }
-  },
-  "runs": [
-    {
-      "completed_at": "2026-09-26T12:25:25.700919+00:00",
-      "created_at": "2026-09-26T12:25:25.305331+00:00",
-      "failed_ids": [
-        "v-02022",
-        "v-00337",
-        "v-02423",
-        "v-02467",
-        "v-01553"
-      ],
+    },
+    "20261230T090049Z-e20c2a64": {
+      "completed_at": "2026-12-30T09:01:08.013317+00:00",
+      "created_at": "2026-12-30T09:00:49.790806+00:00",
+      "failed_ids": [],
       "items": [
         {
           "cycle": 1,
-          "id": "v-02022"
+          "id": "v-02119"
         },
         {
           "cycle": 1,
-          "id": "v-00337"
+          "id": "v-00553"
         },
         {
           "cycle": 1,
-          "id": "v-02423"
+          "id": "v-01773"
         },
         {
           "cycle": 1,
-          "id": "v-02467"
+          "id": "v-03877"
         },
         {
           "cycle": 1,
-          "id": "v-01553"
+          "id": "v-02692"
         }
       ],
-      "published_ids": [],
-      "run_id": "20260926T122525Z-9867f635",
-      "status": "completed",
-      "unknown_ids": []
-    },
+      "published_ids": [
+        "v-02119",
+        "v-00553",
+        "v-01773",
+        "v-03877",
+        "v-02692"
+      ],
+      "status": "completed"
+    }
+  },
+  "runs": [
     {
       "completed_at": "2026-09-26T12:40:15.754893+00:00",
       "created_at": "2026-09-26T12:40:00.833915+00:00",
@@ -47914,6 +48257,43 @@
         "v-02356"
       ],
       "run_id": "20261229T090932Z-52beaef5",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-30T09:01:08.013317+00:00",
+      "created_at": "2026-12-30T09:00:49.790806+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-02119"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00553"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01773"
+        },
+        {
+          "cycle": 1,
+          "id": "v-03877"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02692"
+        }
+      ],
+      "published_ids": [
+        "v-02119",
+        "v-00553",
+        "v-01773",
+        "v-03877",
+        "v-02692"
+      ],
+      "run_id": "20261230T090049Z-e20c2a64",
       "status": "completed",
       "unknown_ids": []
     }
