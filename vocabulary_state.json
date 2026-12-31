@@ -1293,6 +1293,72 @@
         }
       ]
     },
+    "v-00147": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "4f2dc91352188a6d1c5031ed7dc69c589326aeffb7fa811acba4614ac10070a4",
+      "antonyms": [
+        {
+          "meaning": "removing a request",
+          "word": "withdrawal"
+        },
+        {
+          "meaning": "refusal",
+          "word": "rejection"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "job application",
+        "college application",
+        "online application",
+        "application form",
+        "application deadline"
+      ],
+      "common_mistake_correct": "Use \"application\" as a noun; the verb is \"apply\"",
+      "common_mistake_wrong": "application can be used as a verb meaning \"to apply\"",
+      "definition_en": "A formal request, usually written, to be considered for a job, position, or permission.",
+      "example_bn": "তিনি সময়সীমার আগে স্কলারশিপের জন্য তার দরখাস্ত জমা দিয়েছেন।",
+      "example_en": "She submitted her application for the scholarship before the deadline.",
+      "memory_hook": "Think of filling out an \"app\" – you are making an application.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "a tool",
+        "a request",
+        "a celebration",
+        "a recipe"
+      ],
+      "quiz_question": "What does \"application\" usually mean?",
+      "short_meaning_en": "request",
+      "synonyms": [
+        {
+          "meaning": "asking for something",
+          "word": "request"
+        },
+        {
+          "meaning": "the act of submitting",
+          "word": "submission"
+        },
+        {
+          "meaning": "suggested plan",
+          "word": "proposal"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "apply"
+        },
+        {
+          "type": "noun",
+          "word": "applicant"
+        },
+        {
+          "type": "adjective",
+          "word": "applicable"
+        }
+      ]
+    },
     "v-00160": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "10c36697a965f2a660d5b35d9500a3efd1c6753488ee1ce9c87aa45f13d9d38b",
@@ -1748,6 +1814,64 @@
         {
           "type": "noun",
           "word": "assigner"
+        }
+      ]
+    },
+    "v-00207": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "e4bca6b597fae40ac6ea8d411d8537905354f47fb36b1a098e938bd9df9d0199",
+      "antonyms": [
+        {
+          "meaning": "person receiving legal services",
+          "word": "client"
+        },
+        {
+          "meaning": "person being defended",
+          "word": "defendant"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "attorney at law",
+        "attorney general",
+        "private attorney",
+        "attorney fees",
+        "attorney client"
+      ],
+      "common_mistake_correct": "Use \"attorney\" as a noun; the verb is \"appoint\" or \"assign\"",
+      "common_mistake_wrong": "attorney is a verb meaning \"to appoint\"",
+      "definition_en": "A professional who is qualified to give legal advice and represent clients in court.",
+      "example_bn": "অ্যাটর্নি চুক্তিটি প্রস্তুত করে ক্লায়েন্টকে শর্তগুলো ব্যাখ্যা করেছেন।",
+      "example_en": "The attorney prepared the contract and explained the terms to the client.",
+      "memory_hook": "Think of an \"attorney\" as someone who \"attends\" to legal matters.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "doctor",
+        "lawyer",
+        "engineer",
+        "teacher"
+      ],
+      "quiz_question": "Who is an attorney?",
+      "short_meaning_en": "lawyer",
+      "synonyms": [
+        {
+          "meaning": "legal professional",
+          "word": "lawyer"
+        },
+        {
+          "meaning": "legal adviser",
+          "word": "counsel"
+        },
+        {
+          "meaning": "lawyer in some jurisdictions",
+          "word": "solicitor"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "attorneyship"
         }
       ]
     },
@@ -7684,6 +7808,68 @@
         }
       ]
     },
+    "v-00905": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "4767725cecc610a088004212eb583d9fead7397ed4c65f1b01139a9420759613",
+      "antonyms": [
+        {
+          "meaning": "tiredness",
+          "word": "fatigue"
+        },
+        {
+          "meaning": "lack of energy",
+          "word": "laziness"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "renewable energy",
+        "energy level",
+        "energy drink",
+        "energy source",
+        "energy consumption"
+      ],
+      "common_mistake_correct": "Use \"energy\" as a noun; the verb form is \"energize\"",
+      "common_mistake_wrong": "energy can be used as a verb meaning \"to energize\"",
+      "definition_en": "The capacity to do work or produce activity, especially physical or mental effort.",
+      "example_bn": "তার অনেক শক্তি আছে এবং তিনি ঘণ্টার পর ঘণ্টা দৌড়ে ক্লান্ত হন না।",
+      "example_en": "She has a lot of energy and can run for hours without getting tired.",
+      "memory_hook": "Think of \"energy\" as the \"engine\" that powers everything.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "energy",
+        "silence",
+        "weight",
+        "color"
+      ],
+      "quiz_question": "Which word describes the power to do work?",
+      "short_meaning_en": "vitality",
+      "synonyms": [
+        {
+          "meaning": "strength",
+          "word": "vigor"
+        },
+        {
+          "meaning": "endurance",
+          "word": "stamina"
+        },
+        {
+          "meaning": "power",
+          "word": "force"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "energetic"
+        },
+        {
+          "type": "adverb",
+          "word": "energetically"
+        }
+      ]
+    },
     "v-00908": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "1aef20338137e2d7b9f56c1f576adc748417dd226b342fb125355e9ed2dd1596",
@@ -10487,6 +10673,68 @@
         {
           "type": "adjective",
           "word": "gifted"
+        },
+        {
+          "type": "noun",
+          "word": "giftedness"
+        }
+      ]
+    },
+    "v-01179": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "b7bf7f384aa29802786d68338c723c9c4e85aa78839ae628226bbb90579da4c2",
+      "antonyms": [
+        {
+          "meaning": "lacking skill",
+          "word": "unskilled"
+        },
+        {
+          "meaning": "clumsy",
+          "word": "inept"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "gifted child",
+        "gifted student",
+        "gifted artist",
+        "gifted musician",
+        "gifted writer"
+      ],
+      "common_mistake_correct": "Use \"gifted\" as an adjective; the verb form is \"gave\" or \"presented\"",
+      "common_mistake_wrong": "gifted is a verb meaning \"gave a gift\"",
+      "definition_en": "Having exceptional natural ability or talent.",
+      "example_bn": "তিনি এক গুণসম্পন্ন পিয়ানিস্ট, যিনি সহজে জটিল রচনা বাজাতে পারেন।",
+      "example_en": "She is a gifted pianist who can play complex pieces effortlessly.",
+      "memory_hook": "Imagine a child receiving a \"gift\" of talent – they are gifted.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "unskilled",
+        "talented",
+        "lazy",
+        "ordinary"
+      ],
+      "quiz_question": "What does \"gifted\" mean?",
+      "short_meaning_en": "talented",
+      "synonyms": [
+        {
+          "meaning": "having natural skill",
+          "word": "talented"
+        },
+        {
+          "meaning": "competent",
+          "word": "skilled"
+        },
+        {
+          "meaning": "highly proficient",
+          "word": "adept"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "gift"
         },
         {
           "type": "noun",
@@ -20667,6 +20915,72 @@
         }
       ]
     },
+    "v-02251": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "b0142d9a4805c2aafa6355b8e23866ea06708eac169963321678a5468d6ec31f",
+      "antonyms": [
+        {
+          "meaning": "lack of restriction",
+          "word": "freedom"
+        },
+        {
+          "meaning": "allowance",
+          "word": "permission"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "travel restriction",
+        "restriction on trade",
+        "restriction period",
+        "restriction clause",
+        "restriction policy"
+      ],
+      "common_mistake_correct": "Use \"restrict\" as the verb, \"restriction\" as the noun",
+      "common_mistake_wrong": "restriction can be used as a verb",
+      "definition_en": "A rule or law that limits what people can do.",
+      "example_bn": "শহরটি মধ্যরাতের পরে পার্কিংয়ে সীমাবদ্ধতা আরোপ করেছে।",
+      "example_en": "The city imposed a restriction on parking after midnight.",
+      "memory_hook": "Think of a \"re-STRIKE\" that stops you from moving forward – it restricts you.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 0,
+      "quiz_options": [
+        "restriction",
+        "permission",
+        "freedom",
+        "choice"
+      ],
+      "quiz_question": "Which word means a rule that limits something?",
+      "short_meaning_en": "limit",
+      "synonyms": [
+        {
+          "meaning": "a boundary",
+          "word": "limit"
+        },
+        {
+          "meaning": "a restriction",
+          "word": "constraint"
+        },
+        {
+          "meaning": "a ban",
+          "word": "prohibition"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "restrict"
+        },
+        {
+          "type": "adjective",
+          "word": "restricted"
+        },
+        {
+          "type": "adjective",
+          "word": "restrictive"
+        }
+      ]
+    },
     "v-02254": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "05e311b15223509bcb02ef6ed5a378e278e156ca43ad1f95b37a09cf73ba60f8",
@@ -30481,6 +30795,14 @@
       "source_fingerprint": "7842570b06fe3a554ffe1864a067241bc76e8331a4cbf1c515fe7e72ca0a9d95",
       "status": "corrected"
     },
+    "v-00147": {
+      "audited_at": "2026-12-31T08:59:19.603703+00:00",
+      "confidence": 0.98,
+      "meaning_bn": "দরখাস্ত",
+      "reason": "'দরখাস্ত' is an appropriate Bengali translation for the noun sense of 'application' meaning a request or form.",
+      "source_fingerprint": "4f2dc91352188a6d1c5031ed7dc69c589326aeffb7fa811acba4614ac10070a4",
+      "status": "valid"
+    },
     "v-00160": {
       "audited_at": "2026-11-17T10:15:45.828045+00:00",
       "confidence": 0.95,
@@ -30544,6 +30866,14 @@
       "reason": "The meaning correctly corresponds to the noun 'assignment' meaning a specific task assigned to someone.",
       "source_fingerprint": "fe376345fa594bb85998f1c61a73daa5718b1101c0854f55c992e09fdbe27c62",
       "status": "valid"
+    },
+    "v-00207": {
+      "audited_at": "2026-12-31T08:59:19.603635+00:00",
+      "confidence": 0.97,
+      "meaning_bn": "আইনজীবী • অ্যাটর্নি",
+      "reason": "'ন্যায়বাদী' is not the standard Bengali translation for 'attorney'; the correct term is 'আইনজীবী' (lawyer).",
+      "source_fingerprint": "e3087b917cbd140e940682642a80c448d55980cf020d07bae00e2a16829e12a4",
+      "status": "corrected"
     },
     "v-00208": {
       "audited_at": "2026-11-19T09:56:09.771266+00:00",
@@ -31281,6 +31611,14 @@
       "source_fingerprint": "d108f563f0d63a22574fa5a846b946704818fdef01cd444a69c4631b052fb981",
       "status": "valid"
     },
+    "v-00905": {
+      "audited_at": "2026-12-31T08:59:19.603672+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "কর্মশক্তি, শক্তি বা তেজ",
+      "reason": "The meaning accurately reflects the common senses of 'energy'.",
+      "source_fingerprint": "4767725cecc610a088004212eb583d9fead7397ed4c65f1b01139a9420759613",
+      "status": "valid"
+    },
     "v-00908": {
       "audited_at": "2026-10-28T07:57:26.411398+00:00",
       "confidence": 0.99,
@@ -31639,6 +31977,14 @@
       "meaning_bn": "উপহার, দান",
       "reason": "Accurate Bangla equivalents for the noun 'gift'.",
       "source_fingerprint": "be8b368d03738013061f6f2a12ccfe8d96bfe1547760e6c216e02aef19fad739",
+      "status": "valid"
+    },
+    "v-01179": {
+      "audited_at": "2026-12-31T08:59:19.603595+00:00",
+      "confidence": 0.98,
+      "meaning_bn": "সহজাত, গুণসম্পন্ন",
+      "reason": "The meaning correctly captures the sense of 'gifted' as naturally talented or possessing good qualities.",
+      "source_fingerprint": "b7bf7f384aa29802786d68338c723c9c4e85aa78839ae628226bbb90579da4c2",
       "status": "valid"
     },
     "v-01182": {
@@ -32959,6 +33305,14 @@
       "meaning_bn": "রেস্টুরেন্ট • খাবার খাওয়ার স্থান",
       "reason": "The supplied Bangla meaning 'বিশ্রাম, ঘুম।' (rest, sleep) does not correspond to the English word 'restaurant', which refers to a place where meals are served.",
       "source_fingerprint": "13361656ab5e1f925b58fa8ea719ceb306da8ce0ba40544f3cad32916b94832d",
+      "status": "corrected"
+    },
+    "v-02251": {
+      "audited_at": "2026-12-31T08:59:19.603525+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "সীমাবদ্ধতা • নিষেধ",
+      "reason": "The supplied meaning 'পুনরুদ্ধার, সারা।' does not correspond to the English word 'restriction', which means limitation or prohibition.",
+      "source_fingerprint": "42dbb828020501a996f92ce0b63ad956f750df77aadf6be0994c056b8c55253d",
       "status": "corrected"
     },
     "v-02254": {
@@ -34381,6 +34735,12 @@
       "photo_file_id": "AgACAgUAAxUHas8qpQMScZxdFmyWetTP8wm06oQAAt0QaxsBiXlWkjhBkhhZ1v8BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-00147": {
+      "audio_file_id": "CQACAgUAAxUHazYZdwif5YrB-JoiK54fSE0t0n8AAnogAALmB7hVuza_79LCqT89BA",
+      "cached_at": "2026-12-31T08:59:36.190590+00:00",
+      "photo_file_id": "AgACAgUAAxUHazYZdwKukQn6uzinHFu8nSx55zsAAuEWaxvmB7hVPfDdQWrZQ9cBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-00160": {
       "audio_file_id": "CQACAgUAAxUHavwpVRxd9FXzd1VabBOsQBlglicAAhwkAAKkzOBXF6Ol4qQlLSU9BA",
       "cached_at": "2026-11-17T10:15:50.220702+00:00",
@@ -34427,6 +34787,12 @@
       "audio_file_id": "CQACAgUAAxUHatRuct2Vva3tjctdMhH43iKJ_vYAArIhAAKNqKlWS1T-gyT5oiw9BA",
       "cached_at": "2026-10-18T07:00:02.885278+00:00",
       "photo_file_id": "AgACAgUAAxUHatRucn-ypcxgy9gjDZ9omZ6X8e0AArQTaxuNqKlWRBEo6vlk81sBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-00207": {
+      "audio_file_id": "CQACAgUAAxUHazYZcbAG13bmrfzXrr9aqM_ywQsAAnggAALmB7hVWbiSjL7WHQY9BA",
+      "cached_at": "2026-12-31T08:59:30.124060+00:00",
+      "photo_file_id": "AgACAgUAAxUHazYZccVHdXij3JzGOMyg1OIF5vsAAt8WaxvmB7hVjByCrqhzdtEBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-00208": {
@@ -35035,6 +35401,12 @@
       "photo_file_id": "AgACAgUAAxUHar9kSZHC3juKS_vCxHVIwhzTV1wAAtIRaxuXRvhVnyhEJ4ICcy4BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-00905": {
+      "audio_file_id": "CQACAgUAAxUHazYZdF9BphLFg4UHIeti7AABhy9ZAAJ5IAAC5ge4VbN9s3HEJT9nPQQ",
+      "cached_at": "2026-12-31T08:59:33.313648+00:00",
+      "photo_file_id": "AgACAgUAAxUHazYZdNde4n5oscPGEbcGumgLYT0AAuAWaxvmB7hVZXD4kJkS99gBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-00908": {
       "audio_file_id": "CQACAgUAAxUHauGq8udSekjrW7cCqlhr699ZYsgAAuklAAIz9xBXoOGeQGJc63c9BA",
       "cached_at": "2026-10-28T07:57:39.349506+00:00",
@@ -35314,6 +35686,12 @@
       "audio_file_id": "CQACAgUAAxUHauRQV6EKuSuIzNWaCRxB1cEy5v8AAmcgAALv5yBXCsNAlENFCLc9BA",
       "cached_at": "2026-10-30T08:07:52.454054+00:00",
       "photo_file_id": "AgACAgUAAxUHauRQV0gl5AfccrogpeEK8gvav8EAAqISaxvv5yBXXInkVgEcB-UBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01179": {
+      "audio_file_id": "CQACAgUAAxUHazYZbp6PRdEoDAaIxeTxj5rsVpcAAncgAALmB7hVpEv27crqu7A9BA",
+      "cached_at": "2026-12-31T08:59:26.994127+00:00",
+      "photo_file_id": "AgACAgUAAxUHazYZbsRvaobM8wGldXf6Z8vOrO0AAt4WaxvmB7hVvHncrcIkliQBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01182": {
@@ -36361,6 +36739,12 @@
       "audio_file_id": "CQACAgUAAxUHayGt9iVGlTUBHlE4BQN1ScP5AWcAArQhAAInHhBVRqiuhzwjb_Q9BA",
       "cached_at": "2026-12-15T21:15:35.021155+00:00",
       "photo_file_id": "AgACAgUAAxUHayGt9kxhvu6ma4isFqB7O6amPrgAAnMTaxsnHhBV20W845ESlk0BAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-02251": {
+      "audio_file_id": "CQACAgUAAxUHazYZa4qoCFfbvullTJykFPhvJ34AAnUgAALmB7hVy-VvC_uqHDw9BA",
+      "cached_at": "2026-12-31T08:59:24.121191+00:00",
+      "photo_file_id": "AgACAgUAAxUHazYZa25DhPTK6AsZ8IB_-Il0SqwAAt0WaxvmB7hVaw6TTMMWLDABAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-02254": {
@@ -37531,6 +37915,12 @@
       "last_message_id": 176,
       "published_at": "2026-10-14T07:09:25.582043+00:00"
     },
+    "v-00147": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 557,
+      "published_at": "2026-12-31T08:59:36.190615+00:00"
+    },
     "v-00160": {
       "count": 1,
       "last_cycle": 1,
@@ -37578,6 +37968,12 @@
       "last_cycle": 1,
       "last_message_id": 189,
       "published_at": "2026-10-18T07:00:02.885308+00:00"
+    },
+    "v-00207": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 555,
+      "published_at": "2026-12-31T08:59:30.124086+00:00"
     },
     "v-00208": {
       "count": 1,
@@ -38189,6 +38585,12 @@
       "last_message_id": 113,
       "published_at": "2026-10-02T07:59:06.300538+00:00"
     },
+    "v-00905": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 556,
+      "published_at": "2026-12-31T08:59:33.313676+00:00"
+    },
     "v-00908": {
       "count": 1,
       "last_cycle": 1,
@@ -38472,6 +38874,12 @@
       "last_cycle": 1,
       "last_message_id": 251,
       "published_at": "2026-10-30T08:07:52.454078+00:00"
+    },
+    "v-01179": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 554,
+      "published_at": "2026-12-31T08:59:26.994157+00:00"
     },
     "v-01182": {
       "count": 1,
@@ -39530,6 +39938,12 @@
       "last_message_id": 473,
       "published_at": "2026-12-15T21:15:35.021182+00:00"
     },
+    "v-02251": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 553,
+      "published_at": "2026-12-31T08:59:24.121243+00:00"
+    },
     "v-02254": {
       "count": 1,
       "last_cycle": 1,
@@ -40565,11 +40979,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-02251",
-    "v-01179",
-    "v-00207",
-    "v-00905",
-    "v-00147",
     "v-01891",
     "v-01120",
     "v-01123",
@@ -43545,41 +43954,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261130T110859Z-700607ec": {
-      "completed_at": "2026-11-30T11:09:16.384652+00:00",
-      "created_at": "2026-11-30T11:08:59.951602+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-01646"
-        },
-        {
-          "cycle": 1,
-          "id": "v-03921"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01472"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01792"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01037"
-        }
-      ],
-      "published_ids": [
-        "v-01646",
-        "v-03921",
-        "v-01472",
-        "v-01792",
-        "v-01037"
-      ],
-      "status": "completed"
-    },
     "20261201T184824Z-6d9fedd0": {
       "completed_at": "2026-12-01T18:48:38.840832+00:00",
       "created_at": "2026-12-01T18:48:24.425653+00:00",
@@ -44594,46 +44968,44 @@
         "v-02692"
       ],
       "status": "completed"
-    }
-  },
-  "runs": [
-    {
-      "completed_at": "2026-09-26T12:40:15.754893+00:00",
-      "created_at": "2026-09-26T12:40:00.833915+00:00",
+    },
+    "20261231T085919Z-6f2c7b3a": {
+      "completed_at": "2026-12-31T08:59:36.248353+00:00",
+      "created_at": "2026-12-31T08:59:19.057827+00:00",
       "failed_ids": [],
       "items": [
         {
           "cycle": 1,
-          "id": "v-01553"
+          "id": "v-02251"
         },
         {
           "cycle": 1,
-          "id": "v-02467"
+          "id": "v-01179"
         },
         {
           "cycle": 1,
-          "id": "v-02423"
+          "id": "v-00207"
         },
         {
           "cycle": 1,
-          "id": "v-00337"
+          "id": "v-00905"
         },
         {
           "cycle": 1,
-          "id": "v-02022"
+          "id": "v-00147"
         }
       ],
       "published_ids": [
-        "v-01553",
-        "v-02467",
-        "v-02423",
-        "v-00337",
-        "v-02022"
+        "v-02251",
+        "v-01179",
+        "v-00207",
+        "v-00905",
+        "v-00147"
       ],
-      "run_id": "20260926T124000Z-8f28b998",
-      "status": "completed",
-      "unknown_ids": []
-    },
+      "status": "completed"
+    }
+  },
+  "runs": [
     {
       "completed_at": "2026-09-26T23:32:18.372991+00:00",
       "created_at": "2026-09-26T23:32:05.600988+00:00",
@@ -48294,6 +48666,43 @@
         "v-02692"
       ],
       "run_id": "20261230T090049Z-e20c2a64",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2026-12-31T08:59:36.248353+00:00",
+      "created_at": "2026-12-31T08:59:19.057827+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-02251"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01179"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00207"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00905"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00147"
+        }
+      ],
+      "published_ids": [
+        "v-02251",
+        "v-01179",
+        "v-00207",
+        "v-00905",
+        "v-00147"
+      ],
+      "run_id": "20261231T085919Z-6f2c7b3a",
       "status": "completed",
       "unknown_ids": []
     }
