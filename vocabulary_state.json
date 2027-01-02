@@ -6845,6 +6845,68 @@
         }
       ]
     },
+    "v-00803": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "dfa8d9b591e559a0a529b4bff8138424401c14887b6c3dca5c72b695eed2a14c",
+      "antonyms": [
+        {
+          "meaning": "all the same",
+          "word": "uniform"
+        },
+        {
+          "meaning": "alike",
+          "word": "similar"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "diverse range",
+        "diverse backgrounds",
+        "diverse opinions",
+        "diverse group",
+        "diverse cultures"
+      ],
+      "common_mistake_correct": "diverse",
+      "common_mistake_wrong": "diversify",
+      "definition_en": "Showing a wide variety or many different types.",
+      "example_bn": "সেমিনারে বিভিন্ন দেশের বহু অংশগ্রহণকারী উপস্থিত ছিলেন।",
+      "example_en": "The conference attracted a diverse audience from many countries.",
+      "memory_hook": "\"Diverse\" contains \"verse\" – many verses mean many different parts.",
+      "part_of_speech": "adjective",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "a single tone",
+        "a varied collection",
+        "a strict rule",
+        "a simple design"
+      ],
+      "quiz_question": "Which phrase best fits the meaning of \"diverse\"?",
+      "short_meaning_en": "varied",
+      "synonyms": [
+        {
+          "meaning": "having many different forms",
+          "word": "varied"
+        },
+        {
+          "meaning": "mixed together",
+          "word": "assorted"
+        },
+        {
+          "meaning": "composed of unlike parts",
+          "word": "heterogeneous"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "diversity"
+        },
+        {
+          "type": "adverb",
+          "word": "diversely"
+        }
+      ]
+    },
     "v-00817": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "f35efa17f267ea6c78a965481e14f4deb1a4782a7ef6072c594f49e0c02089e6",
@@ -13940,6 +14002,64 @@
         }
       ]
     },
+    "v-01470": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "4f88dd551078cdb340d329113dff2d538c141bd123a1ea997d732958e9f9a10a",
+      "antonyms": [
+        {
+          "meaning": "a grown‑up",
+          "word": "adult"
+        }
+      ],
+      "cefr": "A2",
+      "collocations": [
+        "kid brother",
+        "kid sister",
+        "kid goat",
+        "kid around",
+        "kidnap victim"
+      ],
+      "common_mistake_correct": "kid",
+      "common_mistake_wrong": "kidney",
+      "definition_en": "A child or a young goat, often used informally to refer to a small person.",
+      "example_bn": "ছেলেমেয়েরা বাগানে খেলছিল।",
+      "example_en": "The kids were playing in the garden.",
+      "memory_hook": "Think of a baby goat – a \"kid\" – to remember the meaning.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 1,
+      "quiz_options": [
+        "She will kid you later.",
+        "The kid laughed loudly.",
+        "He will kid the ball into the net.",
+        "Kids are playing soccer."
+      ],
+      "quiz_question": "Which sentence uses \"kid\" as a noun meaning a child?",
+      "short_meaning_en": "child",
+      "synonyms": [
+        {
+          "meaning": "a young human",
+          "word": "child"
+        },
+        {
+          "meaning": "a young person",
+          "word": "youngster"
+        },
+        {
+          "meaning": "a small child",
+          "word": "tot"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "kidder"
+        },
+        {
+          "type": "verb",
+          "word": "kidding"
+        }
+      ]
+    },
     "v-01471": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "5d0a388889b7642ad8491c51807686d481af207b2ba815e0395b87b646d71b0c",
@@ -14561,6 +14681,64 @@
         {
           "type": "noun",
           "word": "leatherwork"
+        }
+      ]
+    },
+    "v-01524": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "4b0a79d372439c13c18ddc632d86ab65ba9f1b0185f7b3fee90ad245e1b09f82",
+      "antonyms": [
+        {
+          "meaning": "a heavy responsibility",
+          "word": "burden"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "family legacy",
+        "cultural legacy",
+        "leave a legacy",
+        "legacy of",
+        "legacy project"
+      ],
+      "common_mistake_correct": "legacy",
+      "common_mistake_wrong": "legally",
+      "definition_en": "Something handed down from previous generations, such as property, ideas, or reputation.",
+      "example_bn": "তিনি ভবিষ্যৎ লেখকদের জন্য একটি সাহিত্যিক উত্তরাধিকার রেখে গেছেন।",
+      "example_en": "He left a literary legacy for future writers.",
+      "memory_hook": "Legacy starts with \"leg\" – imagine passing a baton from one leg to the next.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "a legal case",
+        "a type of music",
+        "something inherited",
+        "a new invention"
+      ],
+      "quiz_question": "What does \"legacy\" most closely mean?",
+      "short_meaning_en": "inheritance",
+      "synonyms": [
+        {
+          "meaning": "property passed on",
+          "word": "inheritance"
+        },
+        {
+          "meaning": "cultural inheritance",
+          "word": "heritage"
+        },
+        {
+          "meaning": "gift left in a will",
+          "word": "bequest"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "noun",
+          "word": "legacies"
+        },
+        {
+          "type": "noun",
+          "word": "legacy's"
         }
       ]
     },
@@ -23728,6 +23906,72 @@
         }
       ]
     },
+    "v-02518": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "30611cc7d4bd7689ec5d7ee1b690b1e9dc7402aa7f65180dddc0c0760fc71394",
+      "antonyms": [
+        {
+          "meaning": "drop down",
+          "word": "fall"
+        },
+        {
+          "meaning": "go down",
+          "word": "sink"
+        }
+      ],
+      "cefr": "B1",
+      "collocations": [
+        "spring into action",
+        "spring up",
+        "spring from",
+        "spring board",
+        "spring clean"
+      ],
+      "common_mistake_correct": "spring (to jump)",
+      "common_mistake_wrong": "spring (the season)",
+      "definition_en": "To move or jump upward quickly, especially after being compressed.",
+      "example_bn": "বিড়ালটি জানালার সিলের ওপর লাফিয়ে উঠল।",
+      "example_en": "The cat sprang onto the windowsill.",
+      "memory_hook": "Imagine a coil spring pushing you up – you \"spring\" forward.",
+      "part_of_speech": "verb",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "Spring flowers bloom early.",
+        "She will spring the trap tomorrow.",
+        "The rabbit will spring over the fence.",
+        "Spring is my favorite season."
+      ],
+      "quiz_question": "Which sentence uses \"spring\" as a verb meaning to jump?",
+      "short_meaning_en": "jump",
+      "synonyms": [
+        {
+          "meaning": "jump suddenly",
+          "word": "leap"
+        },
+        {
+          "meaning": "spring back",
+          "word": "bounce"
+        },
+        {
+          "meaning": "jump a short distance",
+          "word": "hop"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "verb",
+          "word": "springing"
+        },
+        {
+          "type": "adjective",
+          "word": "sprung"
+        },
+        {
+          "type": "noun",
+          "word": "springs"
+        }
+      ]
+    },
     "v-02531": {
       "_content_version": "1.2.4",
       "_meaning_fingerprint": "13f95d6927026b27e2c9334b3cc6fa20ac08b078c46f509aa660a8cccfca9165",
@@ -24282,6 +24526,60 @@
         {
           "type": "adjective",
           "word": "surviving"
+        }
+      ]
+    },
+    "v-02622": {
+      "_content_version": "1.2.4",
+      "_meaning_fingerprint": "797ba59de280c91a04f5ecf9730150f68a763c92bcdfda630c361073f99d9797",
+      "antonyms": [
+        {
+          "meaning": "trusted person",
+          "word": "confidant"
+        }
+      ],
+      "cefr": "B2",
+      "collocations": [
+        "prime suspect",
+        "suspect list",
+        "suspect in a crime",
+        "suspect behavior",
+        "suspect identification"
+      ],
+      "common_mistake_correct": "suspect",
+      "common_mistake_wrong": "suspense",
+      "definition_en": "A person who is believed to have committed a crime, or the act of doubting something.",
+      "example_bn": "পুলিশ চুরি মামলায় একজন সন্দেহজনক ব্যক্তিকে চিহ্নিত করেছে।",
+      "example_en": "The police have identified a suspect in the robbery.",
+      "memory_hook": "Think of a detective \"suspecting\" a suspect – the words sound alike.",
+      "part_of_speech": "noun",
+      "quiz_correct_index": 2,
+      "quiz_options": [
+        "a detective",
+        "a victim",
+        "a person suspected of a crime",
+        "a witness"
+      ],
+      "quiz_question": "In the sentence \"The suspect was arrested,\" what does \"suspect\" mean?",
+      "short_meaning_en": "person of doubt",
+      "synonyms": [
+        {
+          "meaning": "someone under investigation",
+          "word": "person of interest"
+        },
+        {
+          "meaning": "one charged with a crime",
+          "word": "accused"
+        },
+        {
+          "meaning": "someone not trusted",
+          "word": "doubtful person"
+        }
+      ],
+      "word_family": [
+        {
+          "type": "adjective",
+          "word": "suspicious"
         }
       ]
     },
@@ -31796,6 +32094,14 @@
       "source_fingerprint": "071da4ddb186c5c8ee86c94b15184996f431a44bc7434f85d30f06275c31996e",
       "status": "valid"
     },
+    "v-00803": {
+      "audited_at": "2027-01-02T08:50:07.869177+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "বিভিন্ন, বিচিত্র, নানাবিধ",
+      "reason": "The meanings accurately reflect the adjective ‘diverse’.",
+      "source_fingerprint": "dfa8d9b591e559a0a529b4bff8138424401c14887b6c3dca5c72b695eed2a14c",
+      "status": "valid"
+    },
     "v-00817": {
       "audited_at": "2026-10-01T08:22:36.860536+00:00",
       "confidence": 0.99,
@@ -32716,6 +33022,14 @@
       "source_fingerprint": "6b54435e432beece6b23883c66f233b4d25620572e227691c0321754ef829b4f",
       "status": "valid"
     },
+    "v-01470": {
+      "audited_at": "2027-01-02T08:50:07.869023+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "ছেঁটে ছোট ছেলেমেয়ে, দুষ্টামি করতে, ছাগলছানা",
+      "reason": "All three Bengali senses correspond to the noun ‘kid’ (young child, to kid = tease) and the animal meaning (young goat).",
+      "source_fingerprint": "4f88dd551078cdb340d329113dff2d538c141bd123a1ea997d732958e9f9a10a",
+      "status": "valid"
+    },
     "v-01471": {
       "audited_at": "2026-10-02T07:58:58.833766+00:00",
       "confidence": 0.99,
@@ -32802,6 +33116,14 @@
       "meaning_bn": "চামড়া",
       "reason": "The meaning correctly translates the English word 'leather'.",
       "source_fingerprint": "eddd0b7ac78fbadf590b5b6dd06baa84c744cec0d8c0fa75b8985f2e71c29950",
+      "status": "valid"
+    },
+    "v-01524": {
+      "audited_at": "2027-01-02T08:50:07.869101+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "উত্তরাধিকার",
+      "reason": "The supplied meaning matches the noun ‘legacy’.",
+      "source_fingerprint": "4b0a79d372439c13c18ddc632d86ab65ba9f1b0185f7b3fee90ad245e1b09f82",
       "status": "valid"
     },
     "v-01539": {
@@ -33988,6 +34310,14 @@
       "source_fingerprint": "52e63a93e63700bb245bdf5869026c9d161953b6ed20f6e556213844c0689656",
       "status": "corrected"
     },
+    "v-02518": {
+      "audited_at": "2027-01-02T08:50:07.869141+00:00",
+      "confidence": 0.99,
+      "meaning_bn": "লাফিয়ে ওঠা, উদ্ভূত হওয়া",
+      "reason": "Both Bengali senses correctly describe the verb ‘to spring’ (to jump, to arise).",
+      "source_fingerprint": "30611cc7d4bd7689ec5d7ee1b690b1e9dc7402aa7f65180dddc0c0760fc71394",
+      "status": "valid"
+    },
     "v-02531": {
       "audited_at": "2026-12-16T13:13:18.076264+00:00",
       "confidence": 0.99,
@@ -34059,6 +34389,14 @@
       "reason": "The Bangla meaning correctly captures the verb 'survive'.",
       "source_fingerprint": "5de9ab46c626d4f8a40266d5759a09a30b3db55588d5510866a0c9095c01c7fb",
       "status": "valid"
+    },
+    "v-02622": {
+      "audited_at": "2027-01-02T08:50:07.869213+00:00",
+      "confidence": 0.96,
+      "meaning_bn": "সন্দেহজনক ব্যক্তি • সন্দেহ করা",
+      "reason": "‘উত্তরজীবী’ does not correspond to the English word ‘suspect’; the correct Bengali meanings are ‘সন্দেহজনক ব্যক্তি’ or the verb sense ‘সন্দেহ করা’.",
+      "source_fingerprint": "6693427962f9bdd8df9e4f46be3e7c13c397a61fe8af856921a9e99b4714c0f3",
+      "status": "corrected"
     },
     "v-02630": {
       "audited_at": "2026-10-27T07:22:16.063318+00:00",
@@ -35650,6 +35988,12 @@
       "photo_file_id": "AgACAgUAAxUHayuE7zRxiI2_aPE-WIOMhwJJhe0AAk8XaxvfCmBVhnJgEB4_cBABAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-00803": {
+      "audio_file_id": "CQACAgUAAxUHazi6TcrNEg61Qm2zjgzQwHWgpCkAAyIAAvUQyVUGkM8UBBN03T0E",
+      "cached_at": "2027-01-02T08:50:21.948306+00:00",
+      "photo_file_id": "AgACAgUAAxUHazi6TSgqGBkMMjrs7rX43a-XzGwAAo4Taxv1EMlVr4SukHqr7yEBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-00817": {
       "audio_file_id": "CQACAgUAAxUHar4YUjJ5sTLCcZc2gfahzO2TsZ0AAqAhAAKXRvBVMHNBXerN9Yw9BA",
       "cached_at": "2026-10-01T08:22:42.965141+00:00",
@@ -36369,6 +36713,12 @@
       "photo_file_id": "AgACAgUAAxUHawlcsajA2zSpt8u3Ecr56tcLyU8AAnAXaxuwrUlUcjq16fTNuO4BAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-01470": {
+      "audio_file_id": "CQACAgUAAxUHazi6RFhVmcZIfEsjBYqgMaWkOsUAAv0hAAL1EMlVNwizAcGB86E9BA",
+      "cached_at": "2027-01-02T08:50:13.189289+00:00",
+      "photo_file_id": "AgACAgUAAxUHazi6RHStiJrl6ZmC6_hn6BHDZhUAAosTaxv1EMlVNZO8TZZ01bMBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-01471": {
       "audio_file_id": "CQACAgUAAxUHar9kU0z26rpjEhGauJh46nG8zscAAhQhAAKXRvhVCN6c_5XxNm49BA",
       "cached_at": "2026-10-02T07:59:16.358305+00:00",
@@ -36433,6 +36783,12 @@
       "audio_file_id": "CQACAgUAAxUHasSzQux77sJRtNlS8Cba3FRgqjgAAsUhAAL07iFWF3aecBNnMs09BA",
       "cached_at": "2026-10-06T08:37:22.493263+00:00",
       "photo_file_id": "AgACAgUAAxUHasSzQUR9RxKRKjC-WTipoozumNcAAlgTaxv07iFWO2r4DYz-iOYBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-01524": {
+      "audio_file_id": "CQACAgUAAxUHazi6R5OOT3aoLFtYOfn_bw8enOcAAv4hAAL1EMlVG4XHDRUoemo9BA",
+      "cached_at": "2027-01-02T08:50:16.170834+00:00",
+      "photo_file_id": "AgACAgUAAxUHazi6R_Cs6Q6B8vv9rUs5bdjBT3cAAowTaxv1EMlVd1YaVtk63GIBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-01539": {
@@ -37368,6 +37724,12 @@
       "photo_file_id": "AgACAgUAAxUHaxaSPCOBshN1aQXT-KkF7xlQENwAAl8VaxtPsbFUQ6T1-9jv6ToBAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
+    "v-02518": {
+      "audio_file_id": "CQACAgUAAxUHazi6SiW4M4cynt4QNHxhUz-4NdQAAv8hAAL1EMlVB1W6MXtkEdY9BA",
+      "cached_at": "2027-01-02T08:50:19.259870+00:00",
+      "photo_file_id": "AgACAgUAAxUHazi6SmF7JZnVLDnx-Z_AIrSa9J0AAo0Taxv1EMlVQDCXTYyTt1QBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
     "v-02531": {
       "audio_file_id": "CQACAgUAAxUHayKOcTBL5aId7HFsupQ8_8RV7WAAAkAoAAKFPBFVYAnQoJ_PD2I9BA",
       "cached_at": "2026-12-16T13:13:22.518029+00:00",
@@ -37420,6 +37782,12 @@
       "audio_file_id": "CQACAgUAAxUHarjIH9nXRpMzn0cdPzfGHYOQZjwAAsQiAAKcC8lVhw1nTx2EaMQ9BA",
       "cached_at": "2026-09-27T07:39:12.169260+00:00",
       "photo_file_id": "AgACAgUAAxUHarjIH_9gVhLSttQsv-GqAjEq8_MAApUUaxucC8lVtzd4Y4WHV-IBAAMCAANzAAM9BA",
+      "version": "1.2.5"
+    },
+    "v-02622": {
+      "audio_file_id": "CQACAgUAAxUHazi6UMpOwnS0gWrti_xoGEgPGu4AAgEiAAL1EMlVz0yXddVZXOM9BA",
+      "cached_at": "2027-01-02T08:50:24.864762+00:00",
+      "photo_file_id": "AgACAgUAAxUHazi6UNoDMDZFGRwHLOXeKVAl_ToAAo8Taxv1EMlVTK3sBacbaBABAAMCAANzAAM9BA",
       "version": "1.2.5"
     },
     "v-02630": {
@@ -38863,6 +39231,12 @@
       "last_message_id": 513,
       "published_at": "2026-12-23T08:23:11.967589+00:00"
     },
+    "v-00803": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 566,
+      "published_at": "2027-01-02T08:50:21.948329+00:00"
+    },
     "v-00817": {
       "count": 1,
       "last_cycle": 1,
@@ -39588,6 +39962,12 @@
       "last_message_id": 389,
       "published_at": "2026-11-27T10:34:25.690487+00:00"
     },
+    "v-01470": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 563,
+      "published_at": "2027-01-02T08:50:13.189315+00:00"
+    },
     "v-01471": {
       "count": 1,
       "last_cycle": 1,
@@ -39653,6 +40033,12 @@
       "last_cycle": 1,
       "last_message_id": 135,
       "published_at": "2026-10-06T08:37:22.493291+00:00"
+    },
+    "v-01524": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 564,
+      "published_at": "2027-01-02T08:50:16.170860+00:00"
     },
     "v-01539": {
       "count": 1,
@@ -40595,6 +40981,12 @@
       "last_message_id": 433,
       "published_at": "2026-12-07T11:02:21.306494+00:00"
     },
+    "v-02518": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 565,
+      "published_at": "2027-01-02T08:50:19.259896+00:00"
+    },
     "v-02531": {
       "count": 1,
       "last_cycle": 1,
@@ -40648,6 +41040,12 @@
       "last_cycle": 1,
       "last_message_id": 90,
       "published_at": "2026-09-27T07:39:12.169280+00:00"
+    },
+    "v-02622": {
+      "count": 1,
+      "last_cycle": 1,
+      "last_message_id": 567,
+      "published_at": "2027-01-02T08:50:24.864787+00:00"
     },
     "v-02630": {
       "count": 1,
@@ -41384,11 +41782,6 @@
   },
   "queue_initialized": true,
   "remaining_ids": [
-    "v-01470",
-    "v-01524",
-    "v-02518",
-    "v-00803",
-    "v-02622",
     "v-00772",
     "v-00671",
     "v-02591",
@@ -44354,41 +44747,6 @@
     "v-00604"
   ],
   "reserved_runs": {
-    "20261202T235618Z-a7c42388": {
-      "completed_at": "2026-12-02T23:56:32.894516+00:00",
-      "created_at": "2026-12-02T23:56:18.439831+00:00",
-      "failed_ids": [],
-      "items": [
-        {
-          "cycle": 1,
-          "id": "v-02419"
-        },
-        {
-          "cycle": 1,
-          "id": "v-04257"
-        },
-        {
-          "cycle": 1,
-          "id": "v-02470"
-        },
-        {
-          "cycle": 1,
-          "id": "v-01738"
-        },
-        {
-          "cycle": 1,
-          "id": "v-00278"
-        }
-      ],
-      "published_ids": [
-        "v-02419",
-        "v-04257",
-        "v-02470",
-        "v-01738",
-        "v-00278"
-      ],
-      "status": "completed"
-    },
     "20261204T025447Z-55ad69b0": {
       "completed_at": "2026-12-04T02:55:02.002361+00:00",
       "created_at": "2026-12-04T02:54:47.028700+00:00",
@@ -45403,46 +45761,44 @@
         "v-00962"
       ],
       "status": "completed"
-    }
-  },
-  "runs": [
-    {
-      "completed_at": "2026-09-26T23:58:33.428170+00:00",
-      "created_at": "2026-09-26T23:58:19.835118+00:00",
+    },
+    "20270102T085007Z-37a9ffd4": {
+      "completed_at": "2027-01-02T08:50:24.929829+00:00",
+      "created_at": "2027-01-02T08:50:07.292393+00:00",
       "failed_ids": [],
       "items": [
         {
           "cycle": 1,
-          "id": "v-01539"
+          "id": "v-01470"
         },
         {
           "cycle": 1,
-          "id": "v-01552"
+          "id": "v-01524"
         },
         {
           "cycle": 1,
-          "id": "v-02336"
+          "id": "v-02518"
         },
         {
           "cycle": 1,
-          "id": "v-00414"
+          "id": "v-00803"
         },
         {
           "cycle": 1,
-          "id": "v-00426"
+          "id": "v-02622"
         }
       ],
       "published_ids": [
-        "v-01539",
-        "v-01552",
-        "v-02336",
-        "v-00414",
-        "v-00426"
+        "v-01470",
+        "v-01524",
+        "v-02518",
+        "v-00803",
+        "v-02622"
       ],
-      "run_id": "20260926T235819Z-68cfebaf",
-      "status": "completed",
-      "unknown_ids": []
-    },
+      "status": "completed"
+    }
+  },
+  "runs": [
     {
       "completed_at": "2026-09-27T00:36:01.634755+00:00",
       "created_at": "2026-09-27T00:35:49.746299+00:00",
@@ -49103,6 +49459,43 @@
         "v-00962"
       ],
       "run_id": "20270101T092131Z-a2db0ca1",
+      "status": "completed",
+      "unknown_ids": []
+    },
+    {
+      "completed_at": "2027-01-02T08:50:24.929829+00:00",
+      "created_at": "2027-01-02T08:50:07.292393+00:00",
+      "failed_ids": [],
+      "items": [
+        {
+          "cycle": 1,
+          "id": "v-01470"
+        },
+        {
+          "cycle": 1,
+          "id": "v-01524"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02518"
+        },
+        {
+          "cycle": 1,
+          "id": "v-00803"
+        },
+        {
+          "cycle": 1,
+          "id": "v-02622"
+        }
+      ],
+      "published_ids": [
+        "v-01470",
+        "v-01524",
+        "v-02518",
+        "v-00803",
+        "v-02622"
+      ],
+      "run_id": "20270102T085007Z-37a9ffd4",
       "status": "completed",
       "unknown_ids": []
     }
